@@ -100,25 +100,25 @@ BadgeTextPointers:
 	dw EarthBadgeText
 
 EarthBadgeText:
-	db "グリーン@"
+	db "绿色@"
 
 VolcanoBadgeText:
-	db "クリムゾン@"
+	db "深红@"
 
 MarshBadgeText:
-	db "ゴールド@"
+	db "金色@"
 
 SoulBadgeText:
-	db "ピンク@"
+	db "粉红@"
 
 RainbowBadgeText:
-	db "レインボー@"
+	db "彩虹@"
 
 ThunderBadgeText:
-	db "オレンジ@"
+	db "橙色@"
 
 CascadeBadgeText:
-	db "ブルー@"
+	db "蓝色@"
 
 Route23MovePlayerDownScript:
 	ld a, $1
@@ -227,19 +227,19 @@ Route23PrintOhThatsTheBadgeTextScript: ; unreferenced
 	jp PrintText
 
 Route23YouDontHaveTheBadgeYetText:
-	text "ここから　さきは<⋯>"
+	text "前方只有携带"
 	line "@"
 	text_ram wNameBuffer
-	text "　バッジを"
-	cont "もった　もの　だけが　すすめる<!>"
+	text "徽章的人"
+	cont "才能通行！"
 
-	para "きみは　まだ"
+	para "你并没有携带"
 	line "@"
 	text_ram wNameBuffer
-	text "　バッジを　もって　いない"
+	text "徽章。"
 
-	para "#　リーグを　めざす　なら"
-	line "でなおして　きなさい@"
+	para "如果你要前往#联盟，"
+	line "就请你重新来过吧。@"
 	text_asm
 	ld a, SFX_DENIED
 	call PlaySoundWaitForCurrent

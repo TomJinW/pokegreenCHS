@@ -4,7 +4,7 @@ PrizeDifferentMenuPtrs:
 	dw PrizeMenuTMsEntries,  PrizeMenuTMsCost
 
 NoThanksText:
-	db "いらない@"
+	db "还是算了@"
 
 PrizeMenuMon1Entries:
 	db ABRA

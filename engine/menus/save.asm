@@ -464,17 +464,17 @@ ChooseABoxText:
 	text_end
 
 BoxNames:
-	db   "ボックス１"
-	next "ボックス２"
-	next "ボックス３"
-	next "ボックス４"
-	next "ボックス５"
-	next "ボックス６"
-	next "ボックス７"
-	next "ボックス８@"
+	db   "盒子１"
+	next "盒子２"
+	next "盒子３"
+	next "盒子４"
+	next "盒子５"
+	next "盒子６"
+	next "盒子７"
+	next "盒子８@"
 
 BoxNoText:
-	db "いまのボックス@"
+	db "当前盒子@"
 
 EmptyAllSRAMBoxes:
 ; marks all boxes in SRAM as empty (initialisation for the first time the

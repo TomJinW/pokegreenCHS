@@ -52,13 +52,13 @@ FuchsiaGoodRodHouseFishingGuruText:
 	text_end
 
 .UnusedText:
-	para "つり　こそ"
-	line "おとこの　ロマン　だ<!>"
+	para "钓鱼才是"
+	line "男人的浪漫！"
 
-	para "へぼいつりざおは"
-	line "コイキングしか　つれ　なんだが"
-	line "この　いいつりざおなら"
-	line "もっと　いいもんが　つれるんじゃ<!>"
+	para "破旧钓竿只能"
+	line "钓到鲤鱼王，"
+	line "但是用这个好钓竿"
+	line "就能钓到更好的东西了！"
 	done
 
 .ThatsSoDisappointingText:

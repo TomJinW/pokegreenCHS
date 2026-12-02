@@ -18,29 +18,29 @@ TwoOptionMenuStrings:
 	assert_table_length NUM_TWO_OPTION_MENUS
 
 .NoYesMenu:
-	db   "いいえ"
-	next "はい@"
+	db   "否"
+	next "是@"
 
 .YesNoMenu:
-	db   "はい"
-	next "いいえ@"
+	db   "是"
+	next "否@"
 
 .NorthWestMenu:
-	db   "きた"
-	next "にし@"
+	db   "北"
+	next "西@"
 
 .SouthEastMenu:
-	db   "みなみ"
-	next "ひがし@"
+	db   "南"
+	next "东@"
 
 .NorthEastMenu:
-	db   "きた"
-	next "ひがし@"
+	db   "北"
+	next "东@"
 
 .TradeCancelMenu:
-	db   "こうかん"
-	next "やめる@"
+	db   "交换"
+	next "取消@"
 
 .HealCancelMenu:
-	db   "あずける"
-	next "やめる@"
+	db   "治疗"
+	next "取消@"

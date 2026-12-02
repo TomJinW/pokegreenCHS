@@ -72,26 +72,28 @@ MtMoonPokecenterMagikarpSalesmanText:
 	jp TextScriptEnd
 
 .IGotADealText
-	text "おじさん『ぼっちゃん"
-	line "あ·な·た·だけに<⋯><!>"
-	cont "いい　おはなしが　ありまして"
+	text "大叔：嘿！小朋友！"
+	line "有个秘密"
+	cont "我只告～诉～你……！"
 
-	para "ひみつの　#　コイキングが"
-	line "なんと　たったの　５００円！"
-	cont "どうだい　かうかね<?>"
+	para "事情是这样的。"
+	line "秘密的#——鲤鱼王，"
+	cont "现在买的话只收你５００円！"
+	cont "怎么样？你要不要买？"
 	done
 
 .NoText
-	text "そお<?>　ざんねんだねえ<⋯>"
+	text "你不要？"
+	line "那真是太遗憾了……"
 	done
 
 .NoMoneyText
-	text "おかね　たりない　みたいだねえ"
+	text "你的钱好像不够啊！"
 	done
 
 .NoRefundsText
-	text "おじさん『そうそう　#の"
-	line "へんぴんは　おことわり　だからな"
+	text "大叔：对了对了！"
+	line "#是不能退货的喔！"
 	done
 
 MtMoonPokecenterClipboardText:

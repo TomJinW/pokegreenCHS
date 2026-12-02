@@ -134,8 +134,8 @@ LoadTownMap_Nest:
 	ld [hl], a
 	ret
 
-MonsNestText:
-	db "の　すみか@"
+MonsNestText: ; CHS: the name alone (with "的分布" a 5-hanzi name would not fit)
+	db "@"
 
 LoadTownMap_Fly::
 	call ClearSprites
@@ -172,10 +172,9 @@ LoadTownMap_Fly::
 	hlcoord 1, 0
 	ld de, FourSpacesText
 	call PlaceString
-	hlcoord 3, 1
-	ld a, '　'
-	ld [hli], a
-	ld [hl], a
+	hlcoord 1, 1 ; CHS: clear the lower row too (was two tiles at 3, 1)
+	ld de, FourSpacesText
+	call PlaceString
 	pop hl
 	ld a, [hl]
 	ld b, BIRD_BASE_TILE
@@ -251,11 +250,11 @@ LoadTownMap_Fly::
 	ld hl, wFlyLocationsList + NUM_CITY_MAPS
 	jr .pressedDown
 
-ToText:
-	db "へ　とぶ@"
+ToText: ; CHS: the town name alone (飞往 + 石英高原 would reach the arrows)
+	db "@"
 
-FourSpacesText:
-	db "　　　　@"
+FourSpacesText: ; CHS: eight (hanzi names are up to 6 tiles wide and two rows high)
+	db "　　　　　　　　@"
 
 BuildFlyLocationsList:
 	ld hl, wFlyAnimUsingCoordList
@@ -425,7 +424,7 @@ DisplayWildLocations:
 	jp CopyData
 
 AreaUnknownText:
-	db "　せいそくち　ふめい@"
+	db "　栖息地不明@"
 
 TownMapCoordsToOAMCoords:
 ; in: lower nybble of a = x, upper nybble of a = y

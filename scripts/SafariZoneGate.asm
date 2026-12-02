@@ -146,11 +146,12 @@ SafariZoneGateSafariZoneWorker1Text:
 	text_end
 
 SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
-	text "この　ひろい　サファリで"
-	line "いろんな　#　とりほうだいの"
-	cont "ゲームが　たった　５００円！"
+	text "只要花５００円"
+	line "就能在这片广阔的狩猎地带"
+	cont "享受尽情捕捉#的"
+	cont "狩猎游戏！"
 
-	para "さっそく　やりますか<?>@"
+	para "要不要参加呢？@"
 	text_asm
 	ld a, MONEY_BOX
 	ld [wTextBoxID], a
@@ -213,34 +214,35 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	jp TextScriptEnd
 
 .MakePaymentText
-	text "それでは<⋯><!>"
-	line "５００円　いただきまーす！"
+	text "那么……！"
+	line "收您５００円！"
 
-	para "ここでは　サファリ　せんようの"
-	line "モンスターボールを　つかいます<!>"
-	cont "<⋯>　これです<!>"
+	para "在这里只能使用狩猎专用的"
+	line "精灵球进行捕捉！"
+	cont "……这些是给您的！"
 
-	para "<PLAYER>は　うけつけ　から"
-	line "サファリボール　３０こ　もらった<!>@"
+	para "<PLAYER>从前台那里"
+	line "得到了３０个狩猎球！@"
 	sound_get_item_1
 	text_start
 
-	para "のこり　じかんが　なくなるか<!>"
-	line "サファリボールが　なくなったら"
-	cont "メガホンで　しらせます<!>"
-	cont "では<⋯><!>　ぐっど　らっく<!>"
+	para "剩余时间没有了，"
+	line "或是狩猎球用完的话"
+	cont "我们会用扩音器通知您的！"
+	cont "那么……！祝您好运！"
 	done
 
 .PleaseComeAgainText
-	text "そうか<⋯><!>　また　きて　ください"
+	text "是吗……！"
+	line "欢迎下次再来。"
 	done
 
 .NotEnoughMoneyText
-	text "あッ　おかねが　たりない<!>"
+	text "啊，钱不够！"
 	done
 
 SafariZoneGateSafariZoneWorker1LeavingEarlyText:
-	text "もう　おわりに　する<?>@"
+	text "已经要结束了吗？@"
 	text_asm
 	call YesNoChoice
 	ld a, [wCurrentMenuItem]
@@ -273,12 +275,12 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	jp TextScriptEnd
 
 .ReturnSafariBallsText
-	text "サファリボールの"
-	line "のこりは　ぜんぶ　ひきとります<!>"
+	text "那么请将剩下的狩猎球"
+	line "全部交给我们吧！"
 	done
 
 .GoodLuckText
-	text "では　がんばって<!>"
+	text "那么，加油吧！"
 	done
 
 SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText:
@@ -300,25 +302,25 @@ SafariZoneGateSafariZoneWorker2Text:
 	jp TextScriptEnd
 
 .FirstTimeHereText
-	text "こんちわ<!>"
-	line "サファリ　ゲームは　はじめて<?>"
+	text "你好！"
+	line "是初次参加狩猎游戏吗？"
 	done
 
 .SafariZoneExplanationText
-	text "サファリ　ゲームは"
-	line "４つの　ゾーンに　わかれてます<!>"
+	text "狩猎游戏"
+	line "是分成４个地带的！"
 
-	para "それぞれに　めずらしい　#が"
-	line "せいそく　してますから"
-	cont "せんようの　サファリボールで"
-	cont "つかまえて　ください<!>"
+	para "每个地带都分别有"
+	line "不同种类的稀有#"
+	cont "栖息着，请使用专用的"
+	cont "狩猎球去捕获它们！"
 
-	para "ただし　じかんが　なくなるか"
-	line "サファリボールを　ぜんぶ　なげたら"
-	cont "ゲームは　おわり　だよ<!>"
+	para "但是，当时间到了或是"
+	line "狩猎球全部投光了的话，"
+	cont "游戏就结束了哦！"
 	done
 
 .YoureARegularHereText
-	text "おっと　しつれい<!>"
-	line "じょうれん　さん　だったね<!>"
+	text "哎哟，失礼了！"
+	line "原来是常客啊！"
 	done

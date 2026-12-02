@@ -2582,10 +2582,12 @@
 	charmap "藉", $21, $43
 	charmap "蚀", $21, $44
 	charmap "蜇", $21, $45
-	charmap "<PP多>", $21, $46
-	charmap "<多项>", $21, $47
-	charmap "<全补>", $21, $48
-	charmap "<补剂>", $21, $49
-	charmap "<PP单>", $21, $4a
-	charmap "<单项>", $21, $60
-	charmap "<小补>", $21, $61
+	charmap "谬", $21, $46
+	charmap "揉", $21, $47
+	charmap "<PP多>", $21, $48
+	charmap "<多项>", $21, $49
+	charmap "<全补>", $21, $4a
+	charmap "<补剂>", $21, $60
+	charmap "<PP单>", $21, $61
+	charmap "<单项>", $21, $62
+	charmap "<小补>", $21, $63

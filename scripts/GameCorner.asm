@@ -473,11 +473,11 @@ GameCornerPosterText:
 	jp TextScriptEnd
 
 .SwitchBehindPosterText:
-	text "あ<!>"
+	text "啊！"
 
-	para "ポスターの　うらに"
-	line "ひみつの　スイッチを　みつけた"
-	cont "おしてみよう<!>　<⋯>ポチッとな<!>@"
+	para "在海报的背面"
+	line "发现了秘密开关！"
+	cont "按一下试试吧！……啪嗒！@"
 	text_asm
 	ld a, SFX_SWITCH
 	call PlaySound
@@ -492,12 +492,12 @@ GameCornerDrawCoinBox:
 	ld hl, wStatusFlags5
 	set BIT_NO_TEXT_DELAY, [hl]
 	hlcoord 11, 0
-	ld b, 5
+	ld b, 6 ; CHS: one more row, as hanzi are two rows high (was 5)
 	ld c, 7
 	call TextBoxBorder
 	call UpdateSprites
 	hlcoord 12, 1
-	ld b, 4
+	ld b, 6 ; CHS (was 4)
 	ld c, 7
 	call ClearScreenArea
 	hlcoord 12, 2
@@ -510,13 +510,13 @@ GameCornerDrawCoinBox:
 	ld de, wPlayerMoney
 	ld c, 3 | LEADING_ZEROES
 	call PrintBCDNumber
-	hlcoord 12, 4
+	hlcoord 12, 5 ; CHS (was 12, 4)
 	ld de, GameCornerCoinText
 	call PlaceString
-	hlcoord 12, 5
+	hlcoord 12, 6 ; CHS (was 12, 5)
 	ld de, GameCornerCoinCounterText
 	call PlaceString
-	hlcoord 13, 5
+	hlcoord 13, 6 ; CHS (was 13, 5)
 	ld de, wPlayerCoins
 	ld c, 2 | LEADING_ZEROES
 	call PrintBCDNumber
@@ -525,16 +525,16 @@ GameCornerDrawCoinBox:
 	ret
 
 GameCornerMoneyText:
-	db "おこづかい@"
+	db "零花钱@"
 
 GameCornerCoinText:
-	db "コイン@"
+	db "代币@"
 
 GameCornerYenText:
 	db "　　　　　　円@"
 
 GameCornerCoinCounterText:
-	db "　　　　　まい@"
+	db "　　　　　枚@"
 
 Has9990Coins:
 	ld a, $99

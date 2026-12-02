@@ -514,10 +514,10 @@ PrintNoEffectText:
 	jp PrintText
 
 MonsStatsRoseText:
-	text "<USER>の"
+	text "<USER>的"
 	line "@"
 	text_ram wStringBuffer
-	text "が@"
+	text "@"
 	text_asm
 	ld hl, GreatlyRoseText
 	ldh a, [hWhoseTurn]
@@ -533,7 +533,7 @@ MonsStatsRoseText:
 
 GreatlyRoseText:
 	text_pause
-	text "<SCROLL>ぐーんと@"
+	text "<SCROLL>大幅@"
 ; fallthrough
 RoseText:
 	text_far _RoseText
@@ -719,10 +719,10 @@ MoveMissed:
 	jp ConditionalPrintButItFailed
 
 MonsStatsFellText:
-	text "<TARGET>の"
+	text "<TARGET>的"
 	line "@"
 	text_ram wStringBuffer
-	text "が@"
+	text "@"
 	text_asm
 	ld hl, FellText
 	ldh a, [hWhoseTurn]
@@ -741,7 +741,7 @@ MonsStatsFellText:
 
 GreatlyFellText:
 	text_pause
-	text "<SCROLL>がくっと@"
+	text "<SCROLL>大幅@"
 ; fallthrough
 FellText:
 	text_far _FellText

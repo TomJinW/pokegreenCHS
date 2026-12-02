@@ -82,7 +82,7 @@ PokemonFanClubPikachuText:
 	jp TextScriptEnd
 
 .Text
-	text "ピカチュウ『ちゅー　ぴかちゅ"
+	text "皮卡丘：丘～皮卡丘～"
 	done
 
 PokemonFanClubSeelText:

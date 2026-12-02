@@ -1770,8 +1770,8 @@ FluteWokeUpText:
 	text_end
 
 PlayedFluteHadEffectText:
-	text "<PLAYER>は"
-	line "#のふえを　ふいてみた<!>@"
+	text "<PLAYER>吹响了"
+	line "#之笛！@"
 	text_promptbutton
 	text_asm
 	ld a, [wIsInBattle]

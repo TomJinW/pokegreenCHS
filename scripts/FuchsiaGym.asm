@@ -19,10 +19,10 @@ FuchsiaGym_Script:
 	ret
 
 .CityName:
-	db "セキチク@"
+	db "浅红@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "キョウ@"
+	db "阿桔@"
 
 FuchsiaGymResetScripts:
 	xor a ; SCRIPT_FUCHSIAGYM_DEFAULT

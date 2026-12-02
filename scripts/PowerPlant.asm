@@ -98,7 +98,7 @@ PowerPlantVoltorbBattleText:
 	text_end
 
 PowerPlantZapdosBattleText:
-	text "ギヤーオ<!>@"
+	text "啸——！@"
 	text_asm
 	ld a, ZAPDOS
 	call PlayCry

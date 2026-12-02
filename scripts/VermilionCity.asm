@@ -222,7 +222,8 @@ VermilionCityGambler2Text:
 	text_end
 
 VermilionCityMachopText:
-	text "ワンリキー『ごおーっ　ごごごー@"
+	text "腕力：嚎喔～～"
+	line "嚎嚎嚎～～@"
 	text_asm
 	ld a, MACHOP
 	call PlayCry

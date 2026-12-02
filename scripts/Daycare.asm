@@ -243,7 +243,7 @@ DaycareGentlemanText:
 	text_end
 
 .AllRightThenText:
-	text "そうか　それじゃ"
+	text "是吗，那么"
 	line "@"
 .ComeAgainText:
 	text_far _DaycareGentlemanComeAgainText

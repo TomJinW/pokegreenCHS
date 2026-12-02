@@ -246,7 +246,7 @@ SafariSteps:
 	db "／５００@"
 
 SafariBallText:
-	db "ボール　　　こ@"
+	db "球×@"
 
 GetTileAndCoordsInFrontOfPlayer:
 	call GetPredefRegisters

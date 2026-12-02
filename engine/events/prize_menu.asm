@@ -157,11 +157,13 @@ PrintPrizePrice:
 	call PrintBCDNumber
 	ret
 
-.CoinString:
-	db "コイン@"
+.CoinString: ; CHS: on the box border (row 0): 8x8 glyphs only
+PUSHC CHS8
+	db "持有@"
+POPC
 
 .CoinCounterString:
-	db "　　　　まい@"
+	db "　　　　@" ; CHS: no unit (枚 would draw over the border)
 
 LoadCoinsToSubtract:
 	ld a, [wWhichPrize]

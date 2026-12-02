@@ -8,8 +8,8 @@ PrintStrengthText:
 
 UsedStrengthText:
 	text_ram wNameBuffer
-	text "は"
-	line "かいりきを　はっきした<!>@"
+	text "使用了"
+	line "怪力。@"
 	text_asm
 	ld a, [wCurPartySpecies]
 	call PlayCry

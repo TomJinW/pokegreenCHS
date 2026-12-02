@@ -21,10 +21,10 @@ HiddenItems:
 INCLUDE "data/events/hidden_item_coords.asm"
 
 FoundHiddenItemText::
-	text "<PLAYER>は"
+	text "<PLAYER>找到了"
 	line "@"
 	text_ram wNameBuffer
-	text "を　みつけた<!>@"
+	text "！@"
 	text_asm
 	ld a, [wHiddenEventFunctionArgument] ; item ID
 	ld b, a

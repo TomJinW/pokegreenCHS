@@ -196,17 +196,17 @@ NamePointers2:
 	dw wDayCareMonName
 
 TypesIDNoOTText:
-	db   "タイプ１／"
-	next "タイプ２／"
+	db   "属性1／"
+	next "属性2／"
 	next "<ID>№／"
-	next "おや／"
+	next "初训／"
 	next "@"
 
 StatusText:
-	db "じょうたい／@"
+	db "状态／@"
 
 OKText:
-	db "ふつう@"
+	db "正常@"
 
 ; Draws a line starting from hl high b and wide c
 DrawLineBox:
@@ -274,10 +274,10 @@ PrintStatsBox:
 	ret
 
 .StatsText:
-	db   "こうげき"
-	next "ぼうぎょ"
-	next "すばやさ"
-	next "とくしゅ@"
+	db   "攻击"
+	next "防御"
+	next "速度"
+	next "特殊@"
 
 StatusScreen2:
 	ldh a, [hTileAnimations]
@@ -451,8 +451,8 @@ CalcExpToLevelUp:
 	ret
 
 StatusScreenExpText:
-	db   "けいけんち／"
-	next "あと@"
+	db   "经验值／"
+	next "还有@"
 
 StatusScreen_ClearName:
 	ld bc, NAME_LENGTH - 1

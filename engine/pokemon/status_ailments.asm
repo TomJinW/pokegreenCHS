@@ -10,17 +10,29 @@ PrintStatusAilment::
 	jr nz, .par
 	and SLP_MASK
 	ret z
-	ld_hli_a_string "ねむり"
-	ret
+	ld de, .SlpText ; CHS: hanzi are placed by PlaceString (was ld_hli_a_string)
+	jr .place
 .psn
-	ld_hli_a_string "<do>く"
-	ret
+	ld de, .PsnText
+	jr .place
 .brn
-	ld_hli_a_string "やけ<do>"
-	ret
+	ld de, .BrnText
+	jr .place
 .frz
-	ld_hli_a_string "こおり"
-	ret
+	ld de, .FrzText
+	jr .place
 .par
-	ld_hli_a_string "まひ"
+	ld de, .ParText
+.place
+	call PlaceString
+	ld a, 1
+	and a ; nz: a status was printed
 	ret
+
+PUSHC CHS8
+.SlpText: db "睡眠@"
+.PsnText: db "中毒@"
+.BrnText: db "灼伤@"
+.FrzText: db "冰冻@"
+.ParText: db "麻痹@"
+POPC

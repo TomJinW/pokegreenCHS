@@ -45,10 +45,10 @@ CeladonMansion3FGameDesignerText:
 	text_end
 
 .CompletedDexText:
-	text "わあ　すごい<!>"
-	line "#ずかん　ぜんぶの　ページ"
-	cont "とうとう　あつめたんだね<!>"
-	cont "おめでとう<!>"
+	text "哇～厉害了！"
+	line "看来你已经把#图鉴"
+	cont "全部集齐了啊！"
+	cont "祝贺你啊！"
 	cont "<⋯><⋯>@"
 	text_promptbutton
 	text_asm

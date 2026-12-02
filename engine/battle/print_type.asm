@@ -48,12 +48,14 @@ PrintType:
 ; erase "タイプ２／" if the mon only has 1 type
 EraseType2Text:
 	ld a, '　'
-	ld bc, SCREEN_WIDTH - 3
-	add hl, bc
-	ld [hl], a ; erase the Handakuten in  タイプ
-	inc bc ; SCREEN_WIDTH - 2
-	add hl, bc
-	ld bc, CHARLEN("タイプ２／")
+	; CHS: "属性2／" is two tile rows high: erase the row above it too
+	ld bc, SCREEN_WIDTH - 5
+	add hl, bc ; the row above the text
+	ld bc, 5
+	call FillMemory
+	ld bc, SCREEN_WIDTH - 5
+	add hl, bc ; the text
+	ld bc, 5
 	jp FillMemory
 
 PrintMoveType:

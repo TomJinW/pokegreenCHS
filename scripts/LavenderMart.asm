@@ -25,15 +25,17 @@ LavenderMartCooltrainerMText:
 	jp TextScriptEnd
 
 .ReviveText
-	text "げんきのかけらは　かった<?>"
-	line "ひんしじょうたいの　#を"
-	cont "げんきに　する　べんりな　どうぐさ"
+	text "你买活力碎片了吗？"
+	line "这种方便的道具可以让"
+	cont "处于濒死状态的#"
+	cont "重获生机哦！"
 	done
 
 .NuggetText
-	text "この　あいだ　やまおくで"
-	line "きんのたまを　ひろい　ましてね<!>"
+	text "我在这附近的山上"
+	line "捡到了一颗金珠！"
 
-	para "つかえない　しなもの　ですが"
-	line "うったら　なんと　５０００円でした"
+	para "我本来以为这东西"
+	line "没什么用的，没想到"
+	cont "居然卖了５０００円呐！"
 	done

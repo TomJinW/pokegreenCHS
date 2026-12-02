@@ -148,9 +148,9 @@ MainSlotMachineLoop:
 	jp MainSlotMachineLoop
 
 CoinMultiplierSlotMachineText:
-	db   "３まい"
-	next "２まい"
-	next "１まい@"
+	db   "３枚"
+	next "２枚"
+	next "１枚@"
 
 OutOfCoinsSlotMachineText:
 	text_far _OutOfCoinsSlotMachineText

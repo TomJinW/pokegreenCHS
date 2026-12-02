@@ -17,10 +17,10 @@ PewterGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "ニビ@"
+	db "深灰@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "タケシ@"
+	db "小刚@"
 
 PewterGymResetScripts:
 	xor a ; SCRIPT_PEWTERGYM_DEFAULT

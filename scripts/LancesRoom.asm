@@ -165,25 +165,25 @@ LancesRoomLanceEndBattleText:
 	text_end
 
 LancesRoomLanceAfterBattleText:
-	text "ドラゴン　ぐんだんが"
-	line "まける　なんて　しんじられない"
-	cont "<PLAYER>！"
+	text "我的龙之军团"
+	line "居然会输给你，"
+	cont "简直太难以置信了！"
 
-	para "これからは　きみが"
-	line "#　リーグ　チャンピオンだ<!>"
-	cont "<⋯>　<⋯>　<⋯>"
-	cont "<⋯>　と　いいたい　とこだが"
+	para "从这一刻起，你就是"
+	line "#联盟的冠军了！"
+	cont "………………"
+	cont "……你以为我会这么说吗？"
 
-	para "じつは　きみは　もう　ひとり"
-	line "たたかわなくては　ならない<!>"
-	cont "その　<TRAINER>の　なまえは<⋯>"
+	para "其实你必须"
+	line "再与一个人对决！"
+	cont "这个训练家的名字就是……"
 
-	para "<RIVAL>だ<!>"
-	line "かれは<⋯>　きみ　よりも　はやく<!>"
-	cont "おれたち　してんのうに　かった<!>"
+	para "当然就是<RIVAL>了！"
+	line "他呢……比你更早就"
+	cont "战胜了我们四天王！"
 
-	para "いまや　かれこそ　#　リーグ"
-	line "しんの　チャンピオン　なのだ<!>@"
+	para "现在他才是#联盟"
+	line "真正的冠军！@"
 	text_asm
 	SetEvent EVENT_BEAT_LANCE
 	jp TextScriptEnd

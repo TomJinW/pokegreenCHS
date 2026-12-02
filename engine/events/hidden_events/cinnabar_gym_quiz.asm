@@ -118,9 +118,9 @@ CinnabarGymQuiz_AskQuestion:
 
 CinnabarGymQuizCorrectText:
 	sound_get_item_1
-	text "あたり　です<!>"
+	text "答对了！"
 
-	para "さきへ　すすんで　いいです@"
+	para "请往前走～@"
 	text_promptbutton
 	text_asm
 	ldh a, [hBackupGymGateIndex]

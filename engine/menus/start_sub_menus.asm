@@ -192,8 +192,8 @@ StartMenu_Pokemon::
 	call GBPalWhiteOutWithDelay3
 	jp .goBackToMap
 .flashLightsAreaText
-	text "まばゆい　ひかりが"
-	line "あたりを　あかるく　てらす<⋯>"
+	text "炫目的光芒"
+	line "照亮了四周……"
 	prompt
 .dig
 	ld a, ESCAPE_ROPE
@@ -228,20 +228,20 @@ StartMenu_Pokemon::
 	call GBPalWhiteOutWithDelay3
 	jp .goBackToMap
 .warpToLastPokemonCenterText
-	text "さいごに　やすんだ"
-	line "#センターへ　とびます<!>"
+	text "返回最后到访过的"
+	line "#中心。"
 	done
 .cannotUseTeleportNowText
-	text "ここでは　@"
+	text "这里无法使用@"
 	text_ram wNameBuffer
-	text "で"
-	line "テレポートすることは　できません<!>"
+	text "的"
+	line "瞬间移动！"
 	prompt
 .cannotFlyHereText
-	text "ここでは　@"
+	text "这里无法使用@"
 	text_ram wNameBuffer
-	text "で"
-	line "そらを　とぶことは　できません<!>"
+	text "的"
+	line "飞翔！"
 	prompt
 .softboiled
 	ld hl, wPartyMon1MaxHP
@@ -280,7 +280,7 @@ StartMenu_Pokemon::
 	call PrintText
 	jp .loop
 .notHealthyEnoughText
-	text "たいりょくが　たりません<!>"
+	text "体力不足。"
 	prompt
 .goBackToMap
 	call RestoreScreenTilesAndReloadTilePatterns
@@ -290,8 +290,8 @@ StartMenu_Pokemon::
 	call PrintText
 	jp .loop
 .newBadgeRequiredText
-	text "あたらしい　バッジを　てにするまで"
-	line "まだ　つかえません<!>"
+	text "直到得到新的徽章以前"
+	line "无法使用！"
 	prompt
 
 ; writes a blank tile to all possible menu cursor positions on the party menu
@@ -581,9 +581,9 @@ TrainerInfo_FarCopyData:
 	jp FarCopyData2
 
 TrainerInfo_NameMoneyTimeText:
-	db   "なまえ／"
-	next "おこづかい／"
-	next "プレイじかん／@"
+	db   "名字／"
+	next "零花钱／"
+	next "游戏时间／@"
 
 ; $76 is a circle tile
 TrainerInfo_BadgesText:

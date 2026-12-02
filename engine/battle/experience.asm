@@ -341,7 +341,7 @@ BoostExp:
 
 GainedText:
 	text_ram wNameBuffer
-	text "は@"
+	text "获得了@"
 	text_asm
 	ld a, [wBoostExpByExpAll]
 	ld hl, WithExpAllText
@@ -355,13 +355,13 @@ GainedText:
 	ret
 
 WithExpAllText:
-	text "　がくしゅうそうちで@"
+	text "用学习装置得到的@"
 	text_asm
 	ld hl, ExpPointsText
 	ret
 
 BoostedText:
-	text "　おおめに@"
+	text "较多的@"
 
 ExpPointsText:
 	text_far _ExpPointsText

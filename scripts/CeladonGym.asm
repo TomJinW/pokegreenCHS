@@ -17,10 +17,10 @@ CeladonGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "タマムシ@"
+	db "玉虹@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "エリカ@"
+	db "莉佳@"
 
 CeladonGymResetScripts:
 	xor a ; SCRIPT_CELADONGYM_DEFAULT

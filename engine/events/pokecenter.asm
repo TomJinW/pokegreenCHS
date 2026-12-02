@@ -51,8 +51,8 @@ PokemonCenterWelcomeText:
 
 ShallWeHealYourPokemonText:
 	text_pause
-	text "モンスターボールを　"
-	line "おあずけに　なりますか<?>"
+	text "要让你的#"
+	line "休息一下吗？"
 	done
 
 NeedYourPokemonText:
@@ -65,6 +65,5 @@ PokemonFightingFitText:
 
 PokemonCenterFarewellText:
 	text_pause
-	text "またの"
-	line "ごりようを　おまちしてます<!>"
+	text "欢迎下次再来！"
 	done

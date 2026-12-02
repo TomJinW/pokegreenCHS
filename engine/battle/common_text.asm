@@ -138,23 +138,23 @@ PrintSendOutMonMessage:
 	jp PrintText
 
 GoText:
-	text "ゆけっ<!>　@"
+	text "上吧！@"
 	text_asm
 	jr PrintPlayerMon1Text
 
 DoItText:
-	text "いってこい<!>　@"
+	text "看你的了！@"
 	text_asm
 	jr PrintPlayerMon1Text
 
 GetmText:
-	text "がんばれ<!>　@"
+	text "加油！@"
 	text_asm
 	jr PrintPlayerMon1Text
 
 EnemysWeakText:
-	text "あいてが　よわっている<!>"
-	line "チャンスだ<!>　@"
+	text "对手变弱了！"
+	line "机会来了！@"
 	text_asm
 
 PrintPlayerMon1Text:
@@ -171,7 +171,7 @@ RetreatMon:
 
 PlayerMon2Text:
 	text_ram wBattleMonNick
-	text "　@"
+	text "，@"
 	text_asm
 	push de
 	push bc
@@ -222,17 +222,17 @@ PlayerMon2Text:
 	ret
 
 EnoughText:
-	text "もういい<!>@"
+	text "好了！@"
 	text_asm
 	jr PrintComeBackText
 
 OKExclamationText:
-	text "いいぞ<!>@"
+	text "很好！@"
 	text_asm
 	jr PrintComeBackText
 
 GoodText:
-	text "よくやった<!>@"
+	text "漂亮！@"
 	text_asm
 	jr PrintComeBackText
 

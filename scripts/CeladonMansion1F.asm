@@ -14,7 +14,7 @@ CeladonMansion1_PlayCryScript:
 	jp TextScriptEnd
 
 CeladonMansion1FMeowthText:
-	text "ニャース『にゃーご<!>@"
+	text "喵喵：喵～～呜！@"
 	text_asm
 	ld a, MEOWTH
 	jp CeladonMansion1_PlayCryScript
@@ -24,13 +24,13 @@ CeladonMansion1FGrannyText:
 	text_end
 
 CeladonMansion1FClefairyText:
-	text "ピッピ『ぴ　ぴっぴ<!>@"
+	text "皮皮：皮～皮皮～～！@"
 	text_asm
 	ld a, CLEFAIRY
 	jp CeladonMansion1_PlayCryScript
 
 CeladonMansion1FNidoranFText:
-	text "ニドラン『きゃ　きゃう<!>@"
+	text "尼多兰：啾～啾唔～！@"
 	text_asm
 	ld a, NIDORAN_F
 	jp CeladonMansion1_PlayCryScript

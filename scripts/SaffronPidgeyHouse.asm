@@ -13,7 +13,7 @@ SaffronPidgeyHouseBrunetteGirlText:
 	text_end
 
 SaffronPidgeyHousePidgeyText:
-	text "ポッポ『クルックー@"
+	text "波波：咕噜咕～@"
 	text_asm
 	ld a, PIDGEY
 	call PlayCry

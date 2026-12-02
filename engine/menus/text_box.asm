@@ -451,9 +451,9 @@ DisplayFieldMoveMonMenu:
 INCLUDE "data/moves/field_move_names.asm"
 
 PokemonMenuEntries:
-	db   "つよさをみる"
-	next "ならびかえ"
-	next "キャンセル@"
+	db   "查看能力"
+	next "调换"
+	next "取消@"
 
 GetMonFieldMoves:
 	ld a, [wWhichPokemon]

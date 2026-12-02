@@ -11,10 +11,10 @@ ViridianGym_Script:
 	ret
 
 .CityName:
-	db "トキワ@"
+	db "常青@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "サカキ@"
+	db "坂木@"
 
 ViridianGymResetScripts:
 	xor a

@@ -102,9 +102,9 @@ RedrawPartyMenu_::
 	inc c
 	jp .loop
 .ableToLearnMoveText
-	db "おぼえられる@"
+	db "能学习！@"
 .notAbleToLearnMoveText
-	db "おぼえられない@"
+	db "不能学@"
 .evolutionStoneMenu
 	push hl
 	ld hl, EvosMovesPointerTable
@@ -159,9 +159,9 @@ RedrawPartyMenu_::
 	pop hl
 	jr .printLevel
 .ableToEvolveText
-	db "つかえる@"
+	db "能使用！@"
 .notAbleToEvolveText
-	db "つかえない@"
+	db "不能使用@"
 .afterDrawingMonEntries
 	ld b, SET_PAL_PARTY_MENU
 	call RunPaletteCommand

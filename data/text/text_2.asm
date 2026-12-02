@@ -817,24 +817,24 @@ _MoveIsDisabledText::
 	text "！"
 	prompt
 
-_EndUsedMove1Text::
-	text " "
+_EndUsedMove1Text:: ; CHS: "<USER>" / "使出了<MOVE>！" (MoveNameText)
+	text "！"
 	done
 
-_EndUsedMove2Text::
-	text " "
+_EndUsedMove2Text:: ; CHS: "<USER>" / "使出了<MOVE>！" (MoveNameText)
+	text "！"
 	done
 
-_EndUsedMove3Text::
-	text " "
+_EndUsedMove3Text:: ; CHS: "<USER>" / "使出了<MOVE>！" (MoveNameText)
+	text "！"
 	done
 
-_EndUsedMove4Text::
-	text " "
+_EndUsedMove4Text:: ; CHS: "<USER>" / "使出了<MOVE>！" (MoveNameText)
+	text "！"
 	done
 
-_EndUsedMove5Text::
-	text " "
+_EndUsedMove5Text:: ; CHS: "<USER>" / "使出了<MOVE>！" (MoveNameText)
+	text "！"
 	done
 
 _AttackMissedText::

@@ -85,12 +85,12 @@ DisplayPCMainMenu::
 	ldh [hAutoBGTransferEnabled], a
 	ret
 
-SomeonesPCText:   db "だれかの　<PC>@"
-BillsPCText:      db "マサキの　<PC>@"
-PlayersPCText:    db "の　<PC>@"
-OaksPCText:       db "オーキドの　<PC>@"
-PKMNLeaguePCText: db "ポケモン　リーグ@"
-LogOffPCText:     db "スイッチを　きる@"
+SomeonesPCText:   db "某人的<PC>@"
+BillsPCText:      db "正辉的<PC>@"
+PlayersPCText:    db "的<PC>@"
+OaksPCText:       db "大木的<PC>@"
+PKMNLeaguePCText: db "#联盟@"
+LogOffPCText:     db "关机@"
 
 BillsPC_::
 	ld hl, wStatusFlags5
@@ -320,14 +320,14 @@ DisplayMonListMenu:
 	ret
 
 BillsPCMenuText:
-	db   "#を　つれていく"
-	next "#を　あずける"
-	next "#を　にがす"
-	next "ボックスを　かえる"
-	next "さようなら@"
+	db   "取出#"
+	next "寄放#"
+	next "放生#"
+	next "更换盒子"
+	next "再见@"
 
 BoxNoPCText:
-	db "いまのボックス@"
+	db "当前盒子@"
 
 KnowsHMMove::
 ; returns whether mon with party index [wWhichPokemon] knows an HM move
@@ -425,11 +425,11 @@ DisplayDepositWithdrawMenu:
 	call LoadGBPal
 	jr .loop
 
-DepositPCText:  db "あずける@"
-WithdrawPCText: db "ひきとる@"
+DepositPCText:  db "寄放@"
+WithdrawPCText: db "取出@"
 StatsCancelPCText:
-	db   "つよさをみる"
-	next "キャンセル@"
+	db   "查看能力"
+	next "取消@"
 
 SwitchOnText:
 	text_far _SwitchOnText

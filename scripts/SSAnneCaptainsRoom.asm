@@ -41,15 +41,15 @@ SSAnneCaptainsRoomCaptainText:
 	jp TextScriptEnd
 
 SSAnneCaptainsRoomRubCaptainsBackText:
-	text "せんちょう『おえー<⋯><!>"
-	line "ふなよいで<⋯>　すっかり　ダウンだ"
-	cont "くるしい<⋯>　<⋯>　うえ<!>"
+	text "船长：呕……！"
+	line "一晕船……"
+	cont "状态就不好唷……呕！"
 
-	para "<PLAYER>は　せんちょうの"
-	line "せなかを　さすって　あげた<!>"
+	para "<PLAYER>帮船长"
+	line "揉了揉背！"
 
-	para "すりすり<⋯>　すりすり<⋯>"
-	line "すりすり<⋯>　すりすり<⋯>@"
+	para "揉来揉去……揉来揉去……"
+	line "揉来揉去……揉来揉去……@"
 	text_asm
 	ld a, [wAudioROMBank]
 	cp BANK("Audio Engine 3")

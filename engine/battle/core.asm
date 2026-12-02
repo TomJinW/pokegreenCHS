@@ -207,10 +207,10 @@ StartBattle:
 	jr EnemyRan ; if b was greater than the random value, the enemy runs
 
 .outOfSafariBallsText
-	text "アナウンス『ピンポーン<!>"
+	text "广播：『叮咚！"
 
-	para "サファリ　ボールを"
-	line "ぜんぶ　なげました<!>"
+	para "狩猎球"
+	line "已经全部用完了！』"
 	prompt
 
 .playerSendOutFirstMon
@@ -2081,7 +2081,7 @@ DisplayBattleMenu::
 	ld bc, NAME_LENGTH
 	call CopyData
 ; the following simulates the keystrokes by drawing menus on screen
-	hlcoord 10, 14
+	hlcoord 9, 14 ; CHS: was 10, 14
 	ld [hl], '▶'
 	ld c, 80
 	call DelayFrames
@@ -2094,7 +2094,7 @@ DisplayBattleMenu::
 	ld a, $2 ; select the "ITEM" menu
 	jp .upperLeftMenuItemWasNotSelected
 .oldManName
-	db "おじいさん@"
+	db "ぇおじい@" ; CHS: name token (老爷爷), as wPlayerName holds 6 bytes
 .handleBattleMenuInput
 	ld a, [wBattleAndStartSavedMenuItem]
 	ld [wCurrentMenuItem], a
@@ -2113,7 +2113,7 @@ DisplayBattleMenu::
 ; put cursor in left column for normal battle menu (i.e. when it's not a Safari battle)
 	ldcoord_a 15, 14 ; clear upper cursor position in right column
 	ldcoord_a 15, 16 ; clear lower cursor position in right column
-	ld b, $a ; top menu item X
+	ld b, $9 ; top menu item X ; CHS: the battle menu is one tile wider (was $a)
 	jr .leftColumn_WaitForInput
 .safariLeftColumn
 	ldcoord_a 12, 14
@@ -2144,8 +2144,8 @@ DisplayBattleMenu::
 	ld a, '　'
 	jr z, .safariRightColumn
 ; put cursor in right column for normal battle menu (i.e. when it's not a Safari battle)
-	ldcoord_a 10, 14 ; clear upper cursor position in left column
-	ldcoord_a 10, 16 ; clear lower cursor position in left column
+	ldcoord_a 9, 14 ; clear upper cursor position in left column ; CHS: was 10, 14
+	ldcoord_a 9, 16 ; clear lower cursor position in left column ; CHS: was 10, 16
 	ld b, $f ; top menu item X
 	jr .rightColumn_WaitForInput
 .safariRightColumn
@@ -2690,8 +2690,8 @@ MoveDisabledText:
 	text_end
 
 WhichTechniqueString:
-	db   "どのわざを"
-	next "ものまねする<?>@"
+	db   "要模仿"
+	next "哪个招式？@"
 
 SelectMenuItem_CursorUp:
 	ld a, [wCurrentMenuItem]
@@ -2912,10 +2912,10 @@ PrintMenuItem:
 	jp Delay3
 
 DisabledText:
-	db "ふうじられている<!>@"
+	db "被封住了！@"
 
 TypeText:
-	db "わざタイプ@"
+	db "招式属性@"
 
 SelectEnemyMove:
 	ld a, [wLinkState]
@@ -6755,7 +6755,7 @@ InitWildBattle:
 	ld [hli], a   ; write front sprite pointer
 	ld [hl], b
 	ld hl, wEnemyMonNick  ; set name to "ゆうれい"
-	ld_hli_a_string "ゆうれい@"
+	ld_hli_a_string "ぇゆうれ@" ; CHS: name token (幽灵)
 	ld a, [wCurPartySpecies]
 	push af
 	ld a, MON_GHOST

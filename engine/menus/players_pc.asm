@@ -241,10 +241,10 @@ PlayerPCToss:
 	jp .loop
 
 PlayersPCMenuEntries:
-	db   "どうぐを　ひきだす"
-	next "どうぐを　あずける"
-	next "どうぐを　すてる"
-	next "スイッチを　きる@"
+	db   "取出道具"
+	next "寄放道具"
+	next "丢弃道具"
+	next "关机@"
 
 TurnedOnPC2Text:
 	text_far _TurnedOnPC2Text

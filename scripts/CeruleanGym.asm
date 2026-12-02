@@ -17,10 +17,10 @@ CeruleanGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "ハナダ@"
+	db "华蓝@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "カスミ@"
+	db "小霞@"
 
 CeruleanGymResetScripts:
 	xor a ; SCRIPT_CERULEANGYM_DEFAULT

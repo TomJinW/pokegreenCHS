@@ -92,7 +92,7 @@ AnimateHallOfFame:
 	ret
 
 HallOfFameText:
-	db "でんどう　いり　おめでとう<!>@"
+	db "恭喜登入名人堂！@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen
@@ -178,9 +178,9 @@ HoFDisplayMonInfo:
 	jp PlayCry
 
 HoFMonInfoText:
-	db   "　レベル／"
-	next "タイプ１／"
-	next "タイプ２／@"
+	db   "　等级／"
+	next "属性1／"
+	next "属性2／@"
 
 HoFLoadPlayerPics:
 	ld de, RedPicFront
@@ -261,10 +261,10 @@ HoFPrintTextAndDelay:
 ;		ret
 
 HoFPlayTimeText:
-	db "プレイじかん@"
+	db "游戏时间@"
 
 HoFMoneyText:
-	db "のこった　おこづかい@"
+	db "剩下的零花钱@"
 
 DexSeenOwnedText:
 	text_far _DexSeenOwnedText

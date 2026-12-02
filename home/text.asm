@@ -198,7 +198,7 @@ NullChar::
 
 TextIDErrorText:: ; "[hTextID] ERROR."
 	text_decimal hTextID, 1, 2
-	text "エラー"
+	text " 出错。"
 	done
 
 MACRO print_name
@@ -249,13 +249,13 @@ PlaceCommandCharacter::
 	inc de
 	jp PlaceNextChar
 
-TMCharText::      db "わざマシン@"
-TrainerCharText:: db "トレーナー@"
-PCCharText::      db "パソコン@"
-RocketCharText::  db "ロケットだん@"
+TMCharText::      db "招式学习器@"
+TrainerCharText:: db "训练家@"
+PCCharText::      db "电脑@"
+RocketCharText::  db "火箭队@"
 PlacePOKeText::   db "宝可梦@" ; CHS
 SixDotsCharText:: db "⋯⋯@"
-EnemyText::       db "てきの　@"
+EnemyText::       db "敌方@"
 
 ContText::
 	push de

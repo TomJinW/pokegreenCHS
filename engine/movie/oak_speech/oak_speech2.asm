@@ -185,7 +185,7 @@ DisplayIntroNameTextBox:
 	jp HandleMenuInput
 
 .namestring
-	db "なまえこうほ@"
+	db "@" ; CHS: on the box border (row 0), where a 12x12 hanzi cannot go (as pokeredCHS)
 
 INCLUDE "data/player/names.asm"
 

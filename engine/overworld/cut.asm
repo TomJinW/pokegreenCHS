@@ -22,8 +22,8 @@ UsedCut:
 	jp PrintText
 
 .NothingToCutText
-	text "いあいぎりで"
-	line "きれそうな　ものが　ありません<!>"
+	text "眼前没有"
+	line "能砍断的东西！"
 	prompt
 
 .canCut

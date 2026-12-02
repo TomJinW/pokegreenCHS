@@ -28,7 +28,7 @@ TextBoxTextAndCoordTable:
 	text_box_text USE_TOSS_MENU_TEMPLATE,            14, 10, 19, 14, UseTossText,             16, 11
 	text_box_text JP_SAVE_MESSAGE_MENU_TEMPLATE,      0,  0,  7,  5, SaveMessageText,          2,  2
 	text_box_text JP_SPEED_OPTIONS_MENU_TEMPLATE,     0,  6,  5, 10, SpeedOptionsText,         2,  7
-	text_box_text BATTLE_MENU_TEMPLATE,               9, 12, 19, 17, BattleMenuText,          11, 14
+	text_box_text BATTLE_MENU_TEMPLATE,               8, 12, 19, 17, BattleMenuText,          10, 14 ; CHS: was 9, 11
 	text_box_text SAFARI_BATTLE_MENU_TEMPLATE,        0, 12, 19, 17, SafariZoneBattleMenuText, 2, 14
 	text_box_text SWITCH_STATS_CANCEL_MENU_TEMPLATE, 11, 11, 19, 17, SwitchStatsCancelText,   13, 12
 	text_box_text BUY_SELL_QUIT_MENU_TEMPLATE,        0,  0, 10,  6, BuySellQuitText,          2,  1
@@ -37,52 +37,54 @@ TextBoxTextAndCoordTable:
 	text_box_text JP_POKEDEX_MENU_TEMPLATE,          11,  8, 19, 17, PokedexMenuText,         12, 10
 
 BuySellQuitText:
-	db   "かいに　きた"
-	next "うりに　きた"
-	next "べつに　いいです@"
+	db   "购买"
+	next "出售"
+	next "不用了@"
 
 	db "@" ; unused
 
 UseTossText:
-	db   "つかう"
-	next "すてる@"
+	db   "使用"
+	next "丢弃@"
 
 SaveMessageText:
-	db   "きろく"
-	next "メッセージ@"
+	db   "记录"
+	next "信息@"
 
 SpeedOptionsText:
-	db   "はやい"
-	next "おそい@"
+	db   "快"
+	next "慢@"
 
-MoneyText:
-	db "おかね@"
+MoneyText: ; CHS: on the box border (row 0): 8x8 glyphs only
+PUSHC CHS8
+	db "持有@"
+POPC
 
 MochimonoText:
-	db "もちもの@"
+	db "道具@"
 
 MainMenuText:
-	db   "つづきから"
-	next "さいしょから@"
+	db   "继续游戏"
+	next "从头开始@"
 
 BattleMenuText:
-	db   "たたかう　どうぐ"
-	next "#　にげる@"
+	db   "战斗　　　道具"
+	next "#　逃走@"
 
 SafariZoneBattleMenuText:
-	db   "サファリボール×　　　エサをなげる"
-	next "いしをなげる　　　　　にげる@"
+	db   "狩猎球×　　　　　诱饵"
+	next "石块　　　　　　　　逃走@"
 
 SwitchStatsCancelText:
-	db   "とりかえる"
-	next "つよさをみる"
-	next "キャンセル@"
+	db   "替换"
+	next "查看能力"
+	next "取消@"
 
 AhText:
-	db "アッ<!>@"
+	db "啊！@"
 
 PokedexMenuText:
-	db   "データをみる"
-	next "なきごえ"
-	next "ぶんぷをみる"
-	next "キャンセル@"
+	db   "资料"
+	next "叫声"
+	next "分布"
+	next "取消@"

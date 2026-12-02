@@ -335,20 +335,20 @@ ENDC
 IF DEF(_REV0)
 .DataCorruptedText
 	text_ram wStringBuffer
-	text "の　データが"
-	line "こわれています<!>"
-	_cnt "でんげんを　きって"
-	scrl "やりなおしてください<。>"
+	text "的数据"
+	line "已经损坏！"
+	_cnt "请关闭电源"
+	scrl "重新开始。"
 	done
 
 .MyString
-	db "じぶん@"
+	db "自己@"
 .PartnersString
-	db "あいて@"
+	db "对方@"
 ENDC
 
 PleaseWaitString:
-	db "つうしんじゅんびちゅう<!>@"
+	db "请您稍等……@"
 
 CallCurrentTradeCenterFunction:
 	ld hl, TradeCenterPointerTable
@@ -565,7 +565,7 @@ TradeCenter_SelectMon:
 	ld [wTradeCenterPointerTableIndex], a
 	jp CallCurrentTradeCenterFunction
 .statsTrade
-	db "ステイタスをみる　　こうかんにだす@"
+	db "查看能力　　　　交换@"
 .selectedCancelMenuItem
 	ld a, [wCurrentMenuItem]
 	ld b, a
@@ -641,7 +641,7 @@ TradeCenter_DrawCancelBox:
 	jp PlaceString
 
 CancelTextString:
-	db "こうかんちゅうし@"
+	db "取消交换@"
 
 TradeCenter_PlaceSelectedEnemyMonMenuCursor:
 	ld a, [wSerialSyncAndExchangeNybbleReceiveData]
@@ -909,11 +909,11 @@ WillBeTradedText:
 	text_end
 
 TradeCompleted:
-	db "こうかんしゅうりょう<!>@"
+	db "交换完成！@"
 
 TradeCanceled:
-	db   "ざんねんながら"
-	next "こうかんは　キャンセルされました@"
+	db   "非常抱歉，"
+	next "交换已取消！@"
 
 TradeCenterPointerTable:
 	dw TradeCenter_SelectMon

@@ -119,7 +119,7 @@ SSAnne1FRoomsLittleGirlText:
 	text_end
 
 SSAnne1FRoomsWigglytuffText:
-	text "プクリン『ぷう　ぷぷうー@"
+	text "胖可丁：胖～胖胖～～@"
 	text_asm
 	ld a, WIGGLYTUFF
 	call PlayCry

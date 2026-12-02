@@ -113,7 +113,7 @@ LeaguePCShowMon:
 	farjp HoFDisplayMonInfo
 
 HallOfFameNoText:
-	db "だい　　　かい　でんどういり@"
+	db "第　　　次入名人堂@"
 
 AccessedHoFPCText:
 	text_far _AccessedHoFPCText

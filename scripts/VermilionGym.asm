@@ -22,10 +22,10 @@ VermilionGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "クチバ@"
+	db "枯叶@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "マチス@"
+	db "ぇマチス@" ; CHS: name token (马志士): wGymLeaderName holds NAME_LENGTH bytes
 
 VermilionGymSetDoorTile:
 	CheckEvent EVENT_2ND_LOCK_OPENED

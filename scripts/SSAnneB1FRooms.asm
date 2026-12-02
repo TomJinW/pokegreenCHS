@@ -149,7 +149,7 @@ SSAnneB1FRoomsSuperNerdText:
 	text_end
 
 SSAnneB1FRoomsMachokeText:
-	text "ゴーリキー『ごおー　ごごごー@"
+	text "豪力：豪～豪豪豪～@"
 	text_asm
 	ld a, MACHOKE
 	call PlayCry

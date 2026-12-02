@@ -49,8 +49,8 @@ BillsHouseMonitorText::
 	text_end
 
 BillsHouseInitiatedText::
-	text "<PLAYER>は　てんそうマシンの"
-	line "ぶんり　プログラムを　きどう　した<!>@"
+	text "<PLAYER>启动了传送装置的"
+	line "分离程序！@"
 	text_promptbutton
 	text_asm
 	ld a, SFX_STOP_ALL_MUSIC
@@ -124,11 +124,11 @@ BillsHousePokemonListText1:
 	text_end
 
 BillsMonListText:
-	db   "イーブイ"
-	next "ブースター"
-	next "サンダース"
-	next "シャワーズ"
-	next "みるのを　やめる@"
+	db   "伊布"
+	next "火伊布"
+	next "雷伊布"
+	next "水伊布"
+	next "不观看@"
 
 BillsHousePokemonListText2:
 	text_far _BillsHousePokemonListText2

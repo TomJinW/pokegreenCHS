@@ -350,9 +350,9 @@ NewGameText:
 	next "更改设置@"
 
 CableClubOptionsText:
-	db   "トレードセンター"
-	next "コロシアム"
-	next "やめる@"
+	db   "交换中心"
+	next "圆形竞技场"
+	next "取消@"
 
 DisplayContinueGameInfo:
 	xor a
@@ -585,19 +585,19 @@ DisplayOptionMenu:
 	jp .eraseOldMenuCursor
 
 TextSpeedOptionText:
-	db   "はなしの　はやさ"
-	next "　はやい　　　　ふつう　　　　おそい@"
+	db   "语速"
+	next "　快　　　　　普通　　　　慢@"
 
 BattleAnimationOptionText:
-	db   "せんとう　アニメーション"
-	next "　じっくり　みる　　とばして　みる@"
+	db   "对战动画"
+	next "　看　　　　　　　不看@"
 
 BattleStyleOptionText:
-	db   "しあいの　ルール"
-	next "　いれかえタイプ　　かちぬきタイプ@"
+	db   "比赛规则"
+	next "　替换　　　　　　连战@"
 
 OptionMenuCancelText:
-	db "おわり@"
+	db "结束@"
 
 ; sets the options variable according to the current placement of the menu cursors in the options menu
 SetOptionsFromCursorPositions:

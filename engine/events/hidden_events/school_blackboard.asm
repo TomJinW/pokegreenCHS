@@ -68,10 +68,10 @@ LinkCableHelpText2:
 	text_end
 
 HowToLinkText:
-	db   "ケーブルで　あそぶには"
-	next "コロシアム"
-	next "トレード　センター"
-	next "よむ　の　やめる@"
+	db   "如何连接"
+	next "圆形竞技场"
+	next "交换中心"
+	next "不读了@"
 
 LinkCableInfoTexts:
 	dw LinkCableInfoText1
@@ -185,14 +185,14 @@ ViridianSchoolBlackboardText2:
 	text_end
 
 StatusAilmentText1:
-	db   "　ねむり"
-	next "　どく"
-	next "　マヒ@"
+	db   "　睡眠"
+	next "　中毒"
+	next "　麻痹@"
 
 StatusAilmentText2:
-	db   "　やけど"
-	next "　こおり"
-	next "　やめる@"
+	db   "　灼伤"
+	next "　冰冻"
+	next "　退出@"
 
 	db "@" ; unused
 

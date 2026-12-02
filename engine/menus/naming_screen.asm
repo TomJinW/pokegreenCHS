@@ -444,12 +444,15 @@ PrintNamingText:
 	call GetMonName
 	hlcoord 4, 1
 	call PlaceString
-	ld hl, $1
-	add hl, bc
-	ld [hl], 'の'
+	ld h, b ; CHS: 的 right after the name (was の one tile after it)
+	ld l, c
+	ld de, .NoText
+	call PlaceString
 	hlcoord 4, 3
 	ld de, NicknameTextString
 	jr .placeString
+.NoText:
+	db "的@"
 .notNickname
 	call PlaceString
 	ld l, c
@@ -459,13 +462,13 @@ PrintNamingText:
 	jp PlaceString
 
 YourTextString:
-	db "あなた@"
+	db "你@"
 
 RivalsTextString:
-	db "ライバル@"
+	db "劲敌@"
 
 NameTextString:
-	db "のなまえは<?>@"
+	db "的名字？@"
 
 NicknameTextString:
-	db "ニックネームは<?>@"
+	db "昵称？@"

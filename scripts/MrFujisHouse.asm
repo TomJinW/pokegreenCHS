@@ -54,14 +54,14 @@ MrFujisHouseLittleGirlText:
 	text_end
 
 MrFujisHousePsyduckText:
-	text "コダック『ぐわっぱ<!>@"
+	text "可达鸭：呱～啪！@"
 	text_asm
 	ld a, PSYDUCK
 	call PlayCry
 	jp TextScriptEnd
 
 MrFujisHouseNidorinoText:
-	text "ニドリーノ『がぉーっ<!>@"
+	text "尼多力诺：嘎噢～！@"
 	text_asm
 	ld a, NIDORINO
 	call PlayCry

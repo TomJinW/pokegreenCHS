@@ -77,12 +77,11 @@ Route22GateGuardText:
 	jp TextScriptEnd
 
 Route22GateGuardNoBoulderbadgeText:
-	text "ここから　さきは"
-	line "ほんとうに　つよい"
-	cont "#<TRAINER>だけ　とおれます"
+	text "前方只有真正实力雄厚的"
+	line "训练家才可以通行。"
 
-	para "あなたは　まだ"
-	line "グレーバッジを　もって　ませんね<!>@"
+	para "你还并没有"
+	line "携带灰色徽章！@"
 	text_asm
 	ld a, SFX_DENIED
 	call PlaySoundWaitForCurrent

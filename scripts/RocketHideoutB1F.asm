@@ -138,7 +138,7 @@ RocketHideoutB1FRocket5BattleText:
 	text_end
 
 RocketHideoutB1FRocket5EndBattleText:
-	text "なんで　じゃ@"
+	text "为什么……？@"
 	text_asm
 	SetEvent EVENT_BEAT_ROCKET_HIDEOUT_1_TRAINER_4
 	ld hl, .prompt_end

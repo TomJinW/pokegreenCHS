@@ -16,7 +16,7 @@ CopycatsHouse1FMiddleAgedManText:
 	text_end
 
 CopycatsHouse1FChanseyText:
-	text "ラッキー『ラッ　きぃ<!>@"
+	text "吉利蛋：吉～利～！@"
 	text_asm
 	ld a, CHANSEY
 	call PlayCry

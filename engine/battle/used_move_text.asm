@@ -37,12 +37,12 @@ UsedMoveText:
 	ret
 
 UserNoText:
-	text "の　@"
+	text "@" ; CHS (was の)
 	text_asm
 	jr UsedMoveText_CheckObedience
 
 UserWaText:
-	text "は　@"
+	text "@" ; CHS (was は)
 	text_asm
 	; fall through
 
@@ -56,7 +56,7 @@ UsedMoveText_CheckObedience:
 	ret
 
 .UsedInsteadText:
-	text "めいれいをむしして@"
+	text "不听指挥，@"
 	text_asm
 	; fall through
 
@@ -66,7 +66,7 @@ UsedMoveText_CheckObedience:
 
 MoveNameText:
 	text_start
-	line "@"
+	line "使出了@" ; CHS: the move ends in "！" (_EndUsedMove*Text)
 	text_ram wStringBuffer
 	text_asm
 	ld hl, .endusedmovetexts

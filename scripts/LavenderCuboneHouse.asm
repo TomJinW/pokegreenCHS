@@ -8,7 +8,7 @@ LavenderCuboneHouse_TextPointers:
 	dw_const LavenderCuboneHouseBrunetteGirlText, TEXT_LAVENDERCUBONEHOUSE_BRUNETTE_GIRL
 
 LavenderCuboneHouseCuboneText:
-	text "カラカラ『きゃるぐうーっ@"
+	text "卡拉卡拉：卡拉咕——@"
 	text_asm
 	ld a, CUBONE
 	call PlayCry

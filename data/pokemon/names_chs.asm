@@ -362,4 +362,19 @@ JPNameTokens:
 ; characters, so a token fits a name field) and their Chinese names: all of
 ; pokegoldjpn's, so that the same bytes show the same name in both games
 INCLUDE "data/pokemon/jp_name_tokens.asm"
+	; Gen 1 only: names whose Chinese does not fit their buffer
+	jp_name_token "おじい", "老爷爷" ; the old man (wPlayerName, NAME_LENGTH)
+	jp_name_token "マチス", "马志士" ; Lt. Surge (wGymLeaderName, NAME_LENGTH)
+	jp_name_token "ゆうれ", "幽灵" ; the ghost (wEnemyMonNick)
+	; in-game trade nicknames (data/events/trades.asm), saved like any nickname
+	jp_name_token "テリー", "特瑞"
+	jp_name_token "バリバリ", "魔魔"
+	jp_name_token "ピピん", "皮平"
+	jp_name_token "パウーン", "啪呜"
+	jp_name_token "おしょう", "阿翔"
+	jp_name_token "なめぞう", "舔藏"
+	jp_name_token "まさこ", "正子"
+	jp_name_token "おマル", "阿顽"
+	jp_name_token "リンダ", "琳达"
+	jp_name_token "チャッピ", "恰皮"
 	db -1 ; end

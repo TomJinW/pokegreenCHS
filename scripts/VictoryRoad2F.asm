@@ -190,7 +190,7 @@ VictoryRoad2FMoltresText:
 	jp TextScriptEnd
 
 VictoryRoad2FMoltresBattleText:
-	text "ギヤーオ<!>@"
+	text "啸——！@"
 	text_asm
 	ld a, MOLTRES
 	call PlayCry

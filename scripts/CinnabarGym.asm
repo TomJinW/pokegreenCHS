@@ -24,10 +24,10 @@ CinnabarGymSetMapAndTiles:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "グレン@"
+	db "红莲@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "カツラ@"
+	db "夏伯@"
 
 CinnabarGymResetScripts:
 	xor a ; SCRIPT_CINNABARGYM_DEFAULT

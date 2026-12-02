@@ -319,9 +319,15 @@ PrintStatusCondition::
 	pop de
 	jr nz, PrintStatusConditionNotFainted
 ; if the pokemon's HP is 0, print "FNT"
-	ld_hli_a_string "ひんし"
-	and a
+	ld de, FaintedText ; CHS: hanzi are placed by PlaceString (was ld_hli_a_string)
+	call PlaceString
+	ld a, 1
+	and a ; nz
 	ret
+
+PUSHC CHS8
+FaintedText: db "濒死@"
+POPC
 
 PrintStatusConditionNotFainted::
 	homecall_sf PrintStatusAilment

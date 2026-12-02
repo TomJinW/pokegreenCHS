@@ -145,17 +145,17 @@ CableClubNPCPleaseWaitText:
 CableClubNPCLinkClosedBecauseOfInactivityText:
 	vc_patch Change_link_closed_inactivity_message
 IF DEF(_RED_VC) || DEF(_GREEN_VC)
-	text "それでは　また　おこしください"
+	text "欢迎您下次再来！"
 	done
-	text "けを　ちゅうし　いたします<!>"
+	text "接已停止。"
 ELSE
-	text "まち　じかんが　ながいので"
-	line "うけつけを　ちゅうし　いたします<!>"
+	text "等待的时间过长，"
+	line "连接已停止。"
 ENDC
 	vc_patch_end
 
-	para "ともだちと　れんらくを　とって"
-	line "もういちど　おこし　ください<!>"
+	para "和朋友联系之后，"
+	line "请再次尝试吧！"
 	done
 
 CableClubNPCPleaseComeAgainText:

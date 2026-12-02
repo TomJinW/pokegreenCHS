@@ -130,13 +130,13 @@ GymTrashCans:
 	db 2, 11, 13,  0,  0 ; 14
 
 VermilionGymTrashSuccessText1::
-	text "ガサゴソ<⋯><!>"
-	line "おっと<!>　ゴミばこの　そこに"
-	cont "スイッチが　あった<!>"
-	cont "おして　みよう<!>　<⋯>　ポチッとな"
+	text "我翻我翻……！"
+	line "嘿哟！垃圾箱底"
+	cont "有一个开关！"
+	cont "按一下试试吧！……啪嗒！"
 
-	para "でんどうドアの"
-	line "だい１　ロックが　はずれた<!>@"
+	para "电动门"
+	line "第１道锁已被解除！@"
 	text_asm
 	call WaitForSoundToFinish
 	ld a, SFX_SWITCH
@@ -159,11 +159,11 @@ VermilionGymTrashSuccessPlaySfx:
 	jp TextScriptEnd
 
 VermilionGymTrashSuccessText3::
-	text "でんどうドアの"
-	line "だい２　ロックが　はずれた<!>"
+	text "电动门"
+	line "第２道锁已被解除！"
 
-	para "おおきな　でんどうドアが"
-	line "かんぜんに　ひらいた<!>@"
+	para "电动门"
+	line "已经完全打开了！@"
 	text_asm
 	call WaitForSoundToFinish
 	ld a, SFX_GO_INSIDE
@@ -172,10 +172,10 @@ VermilionGymTrashSuccessText3::
 	jp TextScriptEnd
 
 VermilionGymTrashFailText::
-	text "ガサゴソ<⋯><!>"
-	line "なかは　ゴミ　ばっかり<!>"
-	cont "あッ<!>　でんどうドアの"
-	cont "ロックが　もどって　しまった<!>@"
+	text "我翻我翻……！"
+	line "垃圾箱里只有垃圾！"
+	cont "啊！"
+	cont "电动门又上锁了！@"
 	text_asm
 	call WaitForSoundToFinish
 	ld a, SFX_DENIED

@@ -82,10 +82,10 @@ VendingMachineText1:
 	text_end
 
 DrinkText:
-	db   "おいしいみず　２００円"
-	next "サイコソーダ　３００円"
-	next "ミックスオレ　３５０円"
-	next "いらない@"
+	db   "美味之水　２００円"
+	next "劲爽汽水　３００円"
+	next "果汁牛奶　３５０円"
+	next "还是算了@"
 
 VendingMachineText4:
 	text_far _VendingMachineText4

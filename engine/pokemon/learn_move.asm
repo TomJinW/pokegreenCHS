@@ -201,7 +201,7 @@ TryingToLearnText:
 	text_end
 
 OneTwoAndText:
-	text "１　２の　<⋯>@"
+	text "１，２……@"
 	text_pause
 	text_asm
 	ld a, SFX_SWAP

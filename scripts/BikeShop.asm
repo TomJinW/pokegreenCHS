@@ -77,8 +77,8 @@ BikeShopClerkText:
 	jp TextScriptEnd
 
 BikeShopMenuText:
-	db   "じてんしゃ　１００００００円"
-	next "かわない@"
+	db   "自行车　１００００００円"
+	next "还是算了@"
 
 BikeShopClerkWelcomeText:
 	text_far _BikeShopClerkWelcomeText

@@ -321,42 +321,43 @@ SilphCo7FSilphWorkerM1Text:
 	jp TextScriptEnd
 
 .HaveThisPokemonText
-	text "あ<⋯>　ひとだ<!>"
-	line "<ROCKET>　じゃ　ないね"
-	cont "きみ<⋯>"
-	cont "たすけに　きてくれたのか<!>"
-	cont "おお　ありがとう<!>"
+	text "完了……有人来了！"
+	line "哦，你不是火箭队的人啊！"
+	cont "你……是来救我的吗？"
+	cont "天啊！真的太感谢你了！"
 
-	para "そうだ<!>"
-	line "たすけに　きて　くれた　きみに"
-	cont "この　#を　わたそう<!>"
+	para "这样吧！"
+	line "为了报答你来救我，就把"
+	cont "这只#送给你好了！"
 	prompt
 
 .LaprasDescriptionText
-	text "こいつは　ラプラスと　いって"
-	line "とても　あたまのいい　#だ<!>"
+	text "它叫拉普拉斯，是一种"
+	line "头脑非常聪明的#！"
 
-	para "シルフの　けんきゅうしつで"
-	line "かっていたが<⋯>"
-	cont "ここに　いる　よりは"
-	cont "ずっと　いい　はずだ<!>"
+	para "我本来是在西尔佛的"
+	line "研究室里养育它的……"
+	cont "与其让它待在这里，"
+	cont "不如就把它交给你吧！"
 
-	para "きみなら　かわいがって　くれそうだし"
-	line "ラプラスも　よろこぶ　だろう<!>"
+	para "我觉得你一定会"
+	line "细心照料拉普拉斯，"
+	cont "它也会很高兴的吧！"
 
-	para "およぎが　とくい　だから"
-	line "うえに　のって"
-	cont "うみを　すすんでも　いいぞ<!>"
+	para "这家伙游泳可厉害了！"
+	line "就算是渡过大海，"
+	cont "对它来说也是轻而易举呢！"
 	done
 
 .IsOurPresidentOkText
-	text "さっき　<ROCKET>の　ボスが"
-	line "しゃちょうしつに　あがってったが"
-	cont "<⋯>　しゃちょうが　しんぱいだ<!>"
+	text "刚才看到火箭队的老大"
+	line "进入社长室了！"
+	cont "……社长他没事吧？"
 	done
 
 .SavedText
-	text "たすかったよ　ありがと<!>"
+	text "终于得救了……"
+	line "谢谢你！"
 	done
 
 SilphCo7FSilphWorkerM2Text:
@@ -373,16 +374,15 @@ SilphCo7FSilphWorkerM2Text:
 	jp TextScriptEnd
 
 .AfterTheMasterBallText
-	text "<ROCKET>の　ねらいは"
-	line "#が　かならず　とれる"
-	cont "モンスターボール<!>"
-	cont "<⋯>　マスターボール　だろう"
+	text "我猜火箭队是盯上了"
+	line "能捉到任何#的"
+	cont "大师球！"
 	done
 
 .CancelledTheMasterBallText
-	text "じけんの　せいで<⋯>"
-	line "マスターボールは"
-	cont "はつばい　ちゅうしに　なったよ"
+	text "因为这次的事件……"
+	line "本来要发售的大师球"
+	cont "也取消发售了。"
 	done
 
 SilphCo7FSilphWorkerM3Text:
@@ -399,15 +399,16 @@ SilphCo7FSilphWorkerM3Text:
 	jp TextScriptEnd
 
 .ItWouldBeBadText
-	text "シルフも　#も<⋯>"
-	line "<ROCKET>の　いいなりに"
-	cont "なったら　やだなあ"
+	text "不管是西尔佛"
+	line "还是#……"
+	cont "要是被火箭队掌控了，"
+	cont "那后果真是不堪设想啊。"
 	done
 
 .YouChasedOffTeamRocketText
-	text "すごいなあ<!>"
-	line "<ROCKET>の　れんちゅうを"
-	cont "おっぱらったんだって<?>"
+	text "好厉害啊！"
+	line "听说是你赶走了"
+	cont "火箭队那群人吗？"
 	done
 
 SilphCo7FSilphWorkerM4Text:
@@ -424,14 +425,14 @@ SilphCo7FSilphWorkerM4Text:
 	jp TextScriptEnd
 
 .ItsReallyDangerousHereText
-	text "あなた<⋯><!>"
-	cont "ここは　あぶないわよ<!>"
-	cont "たすけに　きた<?>"
-	cont "<⋯>　だめよ"
+	text "喂……！"
+	line "这里很危险的！"
+	cont "什么？你是来救我的？一个"
+	cont "小孩子是救不了我的……"
 	done
 
 .SafeAtLastText
-	text "たすかったわ　ありがと<!>"
+	text "终于得救了……谢谢你！"
 	done
 
 SilphCo7FRocket1Text:

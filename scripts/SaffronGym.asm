@@ -17,10 +17,10 @@ SaffronGym_Script:
 	jp LoadGymLeaderAndCityName
 
 .CityName:
-	db "ヤマブキ@"
+	db "金黄@" ; CHS: GYM_CITY_LENGTH bytes at most
 
 .LeaderName:
-	db "ナツメ@"
+	db "娜姿@"
 
 SaffronGymResetScripts:
 	xor a ; SCRIPT_SAFFRONGYM_DEFAULT

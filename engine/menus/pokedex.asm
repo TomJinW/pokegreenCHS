@@ -342,19 +342,19 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "みつけたかず@"
+	db "发现@"
 
 PokedexOwnText:
-	db "つかまえたかず@"
+	db "捉到@"
 
 PokedexContentsText:
-	db "もくじ@"
+	db "目录@"
 
 PokedexMenuItemsText:
-	db   "データをみる"
-	next "なきごえ"
-	next "ぶんぷをみる"
-	next "やめる@"
+	db   "资料"
+	next "叫声"
+	next "分布"
+	next "退出@"
 
 ; tests if a pokemon's bit is set in the seen or owned pokemon bit fields
 ; INPUT:
@@ -569,8 +569,8 @@ ShowPokedexDataInternal:
 	ret
 
 HeightWeightText:
-	db   "たかさ　　<?><?><?>ｍ"
-	next "おもさ　　<?><?><?>ｋｇ@"
+	db   "身高　　　<?><?><?>ｍ"
+	next "体重　　　<?><?><?>ｋｇ@"
 
 PokeText:
 	db "#@"

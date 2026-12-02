@@ -156,7 +156,7 @@ SeafoamIslandsB4FArticunoText:
 	jp TextScriptEnd
 
 SeafoamIslandsB4FArticunoBattleText:
-	text "ギヤーオ<!>@"
+	text "啸——！@"
 	text_asm
 	ld a, ARTICUNO
 	call PlayCry
