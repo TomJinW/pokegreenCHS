@@ -399,6 +399,7 @@ PrintSaveScreenText:
 	call PrintNumOwnedMons
 	hlcoord 13, 8
 	call PrintPlayTime
+	callfar DFSStaticizeSaveInfo ; CHS: frees DFS cache entries for the question and the yes/no box
 	ld a, 1
 	ldh [hAutoBGTransferEnabled], a
 	ld c, 30

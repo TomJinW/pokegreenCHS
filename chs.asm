@@ -5,6 +5,7 @@ INCLUDE "home/dfs.asm"
 
 INCLUDE "engine/dfs/dfs.asm"
 INCLUDE "engine/dfs/moves_string.asm"
+INCLUDE "engine/dfs/staticize.asm"
 INCLUDE "gfx/chs_font.asm"
 
 INCLUDE "data/pokemon/names_chs.asm"
