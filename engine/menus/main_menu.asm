@@ -442,31 +442,28 @@ SaveScreenInfoText:
 	next "游戏时间@"
 
 DisplayOptionMenu:
-	; CHS: hanzi are two rows high, so each title is one row below its box's
-	; top border: the three boxes share their borders (rows 0, 5, 10, 15) and
-	; every line and cursor row is one lower than in the Japanese game
 	hlcoord 0, 0
-	ld b, 4 ; was 3
+	ld b, 3
 	ld c, 18
 	call TextBoxBorder
 	hlcoord 0, 5
-	ld b, 4 ; was 3
+	ld b, 3
 	ld c, 18
 	call TextBoxBorder
 	hlcoord 0, 10
-	ld b, 4 ; was 3
+	ld b, 3
 	ld c, 18
 	call TextBoxBorder
-	hlcoord 1, 2 ; was 1, 1
+	hlcoord 1, 1
 	ld de, TextSpeedOptionText
 	call PlaceString
-	hlcoord 1, 7 ; was 1, 6
+	hlcoord 1, 6
 	ld de, BattleAnimationOptionText
 	call PlaceString
-	hlcoord 1, 12 ; was 1, 11
+	hlcoord 1, 11
 	ld de, BattleStyleOptionText
 	call PlaceString
-	hlcoord 2, 17 ; was 2, 16
+	hlcoord 2, 16
 	ld de, OptionMenuCancelText
 	call PlaceString
 	xor a
@@ -476,7 +473,7 @@ DisplayOptionMenu:
 	inc a ; 1 << BIT_FAST_TEXT_DELAY
 	ld [wLetterPrintingDelayFlags], a
 	ld [wOptionsCancelCursorX], a
-	ld a, 4 ; text speed cursor Y coordinate ; CHS (was 3)
+	ld a, 3 ; text speed cursor Y coordinate
 	ld [wTopMenuItemY], a
 	call SetCursorPositionsFromOptions
 	ld a, [wOptionsTextSpeedCursorX] ; text speed cursor X coordinate
@@ -501,7 +498,7 @@ DisplayOptionMenu:
 	jr z, .checkDirectionKeys
 ; A was pressed
 	ld a, [wTopMenuItemY]
-	cp 17 ; CHS (was 16) ; is the cursor on Cancel?
+	cp 16 ; is the cursor on Cancel?
 	jr nz, .loop
 .exitMenu
 	ld a, SFX_PRESS_AB
@@ -517,40 +514,40 @@ DisplayOptionMenu:
 	jr nz, .downPressed
 	bit B_PAD_UP, b
 	jr nz, .upPressed
-	cp 9 ; CHS (was 8) ; cursor in Battle Animation section?
+	cp 8 ; cursor in Battle Animation section?
 	jr z, .cursorInBattleAnimation
-	cp 14 ; CHS (was 13) ; cursor in Battle Style section?
+	cp 13 ; cursor in Battle Style section?
 	jr z, .cursorInBattleStyle
-	cp 17 ; CHS (was 16) ; cursor on Cancel?
+	cp 16 ; cursor on Cancel?
 	jr z, .loop
 ; cursor in Text Speed
 	bit B_PAD_LEFT, b
 	jp nz, .pressedLeftInTextSpeed
 	jp .pressedRightInTextSpeed
 .downPressed
-	cp 17 ; CHS (was 16)
+	cp 16
 	ld b, -13
 	ld hl, wOptionsTextSpeedCursorX
 	jr z, .updateMenuVariables
 	ld b, 5
-	cp 4 ; CHS (was 3)
+	cp 3
 	inc hl
 	jr z, .updateMenuVariables
-	cp 9 ; CHS (was 8)
+	cp 8
 	inc hl
 	jr z, .updateMenuVariables
 	ld b, 3
 	inc hl
 	jr .updateMenuVariables
 .upPressed
-	cp 9 ; CHS (was 8)
+	cp 8
 	ld b, -5
 	ld hl, wOptionsTextSpeedCursorX
 	jr z, .updateMenuVariables
-	cp 14 ; CHS (was 13)
+	cp 13
 	inc hl
 	jr z, .updateMenuVariables
-	cp 17 ; CHS (was 16)
+	cp 16
 	ld b, -3
 	inc hl
 	jr z, .updateMenuVariables
