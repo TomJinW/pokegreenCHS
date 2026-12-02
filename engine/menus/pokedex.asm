@@ -81,7 +81,7 @@ HandlePokedexSideMenu:
 	ld hl, wTopMenuItemY
 	ld a, 10
 	ld [hli], a ; top menu item Y
-	ld a, 12
+	ld a, 15 ; CHS: 3 tiles right (was 12)
 	ld [hli], a ; top menu item X
 	xor a
 	ld [hli], a ; current menu item ID
@@ -148,40 +148,42 @@ HandlePokedexSideMenu:
 HandlePokedexListMenu:
 	xor a
 	ldh [hAutoBGTransferEnabled], a
-	hlcoord 11, 8
+	; CHS: the list is 3 tiles wider for 5-hanzi names: the line and the
+	; right side are 3 tiles right, the menu box 3 tiles narrower
+	hlcoord 14, 8 ; was 11, 8
 	ld b, 8
-	ld c, 7
+	ld c, 4 ; was 7
 	call TextBoxBorder
-	hlcoord 10, 0
+	hlcoord 13, 0 ; was 10, 0
 	ld [hl], $71 ; vertical line tile
-	hlcoord 10, 1
+	hlcoord 13, 1 ; was 10, 1
 	call DrawPokedexVerticalLine
-	hlcoord 10, 9
+	hlcoord 13, 9 ; was 10, 9
 	call DrawPokedexVerticalLine
 	ld hl, wPokedexSeen
 	ld b, wPokedexSeenEnd - wPokedexSeen
 	call CountSetBits
 	ld de, wNumSetBits
-	hlcoord 16, 3
+	hlcoord 17, 3 ; CHS: at the right edge (was 16, 3)
 	lb bc, 1, 3
 	call PrintNumber ; print number of seen pokemon
 	ld hl, wPokedexOwned
 	ld b, wPokedexOwnedEnd - wPokedexOwned
 	call CountSetBits
 	ld de, wNumSetBits
-	hlcoord 16, 6
+	hlcoord 17, 6 ; CHS: at the right edge (was 16, 6)
 	lb bc, 1, 3
 	call PrintNumber ; print number of owned pokemon
-	hlcoord 12, 2
+	hlcoord 15, 2 ; CHS (was 12, 2)
 	ld de, PokedexSeenText
 	call PlaceString
-	hlcoord 12, 5
+	hlcoord 15, 5 ; CHS (was 12, 5)
 	ld de, PokedexOwnText
 	call PlaceString
 	hlcoord 1, 1
 	ld de, PokedexContentsText
 	call PlaceString
-	hlcoord 13, 10
+	hlcoord 16, 10 ; CHS (was 13, 10)
 	ld de, PokedexMenuItemsText
 	call PlaceString
 ; find the highest pokedex number among the pokemon the player has seen
@@ -205,7 +207,7 @@ HandlePokedexListMenu:
 	xor a
 	ldh [hAutoBGTransferEnabled], a
 	hlcoord 5, 2
-	lb bc, 14, 5
+	lb bc, 14, 8 ; CHS: names up to 5 hanzi, 8 tiles (was 5)
 	call ClearScreenArea
 	hlcoord 1, 3
 	ld a, [wListScrollOffset]
