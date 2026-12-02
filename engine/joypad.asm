@@ -1,34 +1,23 @@
 ReadJoypad::
-; Poll joypad input.
-; Unlike the hardware register, button
-; presses are indicated by a set bit.
-
-	ld a, 1 << 5 ; select direction keys
-	ld c, 0
-
-	ldh [rJOYP], a
-REPT 6
-	ldh a, [rJOYP]
-ENDR
-	cpl
-	and %1111
-	swap a
+; CHS: the joypad as VBlank read it (SampleJoypadVBlank), not the hardware:
+; with one reader, the buttons pressed since the last call can be added to
+; hJoyPressed. A screen that takes frames to draw (the DFS) would otherwise
+; miss a tap, or take a release and press again for a held button and repeat
+; it (JoypadLowSensitivity). The two bytes are taken with interrupts off.
+	di
+	ldh a, [hJoyVBlankPressed]
+	ld c, a
+	xor a
+	ldh [hJoyVBlankPressed], a
+	ldh a, [hJoyVBlankLast]
 	ld b, a
+	ei
 
-	ld a, 1 << 4 ; select button keys
-	ldh [rJOYP], a
-REPT 10
-	ldh a, [rJOYP]
-ENDR
-	cpl
-	and %01001111
-
+	and %1111
 	cp PAD_BUTTONS ; soft reset
 	jr nz, .notSoftReset
 	jp TrySoftReset
 .notSoftReset
-	or b
-	ld b, a
 	ldh a, [hJoyLast]
 	ld e, a
 	xor b
@@ -37,9 +26,8 @@ ENDR
 	ldh [hJoyReleased], a
 	ld a, d
 	and b
+	or c ; CHS: and the presses VBlank saw since the last call
 	ldh [hJoyPressed], a
-	ld a, 1 << 4 + 1 << 5 ; deselect keys
-	ldh [rJOYP], a
 	ld a, b
 	ldh [hJoyLast], a
 

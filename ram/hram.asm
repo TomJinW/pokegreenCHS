@@ -333,7 +333,9 @@ hInteractedWithBookshelf::
 	db
 ENDU
 
-	ds 1
+; CHS: nonzero while the SGB is sent packets through rJOYP: VBlank does not
+; read the joypad (as in pokered), in a byte the Japanese layout leaves unused
+hDisableJoypadPolling:: db
 
 hBackupGymGateIndex::
 hUnlockedSilphCoDoors::
@@ -342,7 +344,11 @@ hUnlockedSilphCoDoors::
 ; the first tile ID in a sequence of tile IDs that increase by 1 each step
 hStartTileID:: db
 
-	ds 2
+; CHS: the joypad as VBlank reads it every frame (SampleJoypadVBlank), in 2
+; bytes the Japanese layout leaves unused: the buttons held, and the buttons
+; newly pressed since ReadJoypad last took them
+hJoyVBlankLast:: db
+hJoyVBlankPressed:: db
 
 hNewPartyLength:: db
 
@@ -380,7 +386,10 @@ hSavedMapTextPtr:: dw
 	ds 1
 ENDU
 
-	ds 4
+; CHS: frames left before VBlank drops the presses ReadJoypad has not taken
+; (hJoyVBlankPressed), in a byte the Japanese layout leaves unused
+hJoyVBlankAge:: db
+	ds 3
 
 hWhoseTurn:: db ; 0 on player's turn, 1 on enemy's turn
 

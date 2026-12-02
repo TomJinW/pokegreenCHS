@@ -35,6 +35,9 @@ VBlank::
 	; VBlank-sensitive operations end.
 
 	call Random
+	ldh a, [hDisableJoypadPolling] ; CHS
+	and a
+	call z, SampleJoypadVBlank ; CHS
 
 	ldh a, [hVBlankOccurred]
 	and a

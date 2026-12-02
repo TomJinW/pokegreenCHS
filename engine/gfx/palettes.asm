@@ -334,6 +334,9 @@ SendSGBPacket:
 .loop2
 ; save B for later use
 	push bc
+; CHS: VBlank must not read the joypad meanwhile (as in pokered)
+	ld a, 1
+	ldh [hDisableJoypadPolling], a
 ; send RESET signal (P14=LOW, P15=LOW)
 	xor a ; JOYP_SGB_START
 	ldh [rJOYP], a
@@ -374,6 +377,8 @@ SendSGBPacket:
 ; set P14=HIGH,P15=HIGH
 	ld a, JOYP_SGB_FINISH
 	ldh [rJOYP], a
+	xor a ; CHS
+	ldh [hDisableJoypadPolling], a
 ; wait for about 70000 cycles
 	call Wait7000
 ; restore (previously pushed) number of packets
@@ -444,6 +449,8 @@ CheckSGB:
 ; Returns whether the game is running on an SGB in carry.
 	ld hl, MltReq2Packet
 	call SendSGBPacket
+	ld a, 1 ; CHS: VBlank must not read the joypad meanwhile (as in pokered);
+	ldh [hDisableJoypadPolling], a ; SendMltReq1Packet ends it
 	call Wait7000
 	ldh a, [rJOYP]
 	and JOYP_SGB_MLT_REQ
