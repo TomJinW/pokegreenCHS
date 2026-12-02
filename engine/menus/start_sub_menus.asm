@@ -656,7 +656,6 @@ StartMenu_SaveReset::
 	jp nz, Init
 	predef SaveMenu
 	call LoadScreenTilesFromBuffer2
-	call LoadTextBoxTilePatterns ; CHS: DFSStaticizeSaveInfo used the text box tiles $60-$78
 	jp HoldTextDisplayOpen
 
 StartMenu_Option::

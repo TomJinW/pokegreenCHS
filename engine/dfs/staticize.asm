@@ -4,8 +4,10 @@
 ; Ａ-Ｍ letters, small kana, quotes and dots of font_extra, which such a screen
 ; does not show; $6d, the colon of the play time, is kept) and the tilemap
 ; points to the copies, so the cache entries are free again (the DFS marks as
-; used only the entries whose tiles are in wTileMap). LoadTextBoxTilePatterns
-; restores the tiles when the screen is left.
+; used only the entries whose tiles are in wTileMap). The save prompt needs no
+; restoring of its own (as in pokeredCHS): closing the start menu calls
+; LoadTextBoxTilePatterns, and the screens it opens meanwhile do not show
+; these tiles.
 
 DEF DFS_STATIC_FIRST EQU $60
 DEF DFS_STATIC_LAST  EQU $78
