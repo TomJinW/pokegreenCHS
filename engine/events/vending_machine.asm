@@ -82,9 +82,9 @@ VendingMachineText1:
 	text_end
 
 DrinkText:
-	db   "美味之水　２００円"
-	next "劲爽汽水　３００円"
-	next "果汁牛奶　３５０円"
+	db   "美味之水　¥２００"
+	next "劲爽汽水　¥３００"
+	next "果汁牛奶　¥３５０"
 	next "还是算了@"
 
 VendingMachineText4:

@@ -7,10 +7,12 @@ DEF TRAINER_NAME_LENGTH EQU 11
 DEF NAME_BUFFER_LENGTH  EQU 20
 
 ; PrintNumber, PrintBCDNumber
-	const_def 6
+	const_def 5
+	const BIT_MONEY_SIGN     ; 5 ; CHS: as in the English games (PrintBCDNumber)
 	const BIT_LEFT_ALIGN     ; 6
 	const BIT_LEADING_ZEROES ; 7
 
+DEF MONEY_SIGN     EQU 1 << BIT_MONEY_SIGN     ; $20
 DEF LEFT_ALIGN     EQU 1 << BIT_LEFT_ALIGN     ; $40
 DEF LEADING_ZEROES EQU 1 << BIT_LEADING_ZEROES ; $80
 

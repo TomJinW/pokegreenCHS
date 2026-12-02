@@ -77,7 +77,7 @@ BikeShopClerkText:
 	jp TextScriptEnd
 
 BikeShopMenuText:
-	db   "自行车　１００００００円"
+	db   "自行车　¥１００００００"
 	next "还是算了@"
 
 BikeShopClerkWelcomeText:

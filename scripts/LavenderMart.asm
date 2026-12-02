@@ -37,5 +37,5 @@ LavenderMartCooltrainerMText:
 
 	para "我本来以为这东西"
 	line "没什么用的，没想到"
-	cont "居然卖了５０００円呐！"
+	cont "居然卖了¥５０００呐！"
 	done

@@ -212,9 +212,7 @@ DisplayChooseQuantityMenu::
 	ld a, [wListMenuID]
 	cp PRICEDITEMLISTMENU
 	jr nz, .printInitialQuantity
-	ld a, '円'
-	ldcoord_a 18, 10
-	hlcoord 8, 10
+	hlcoord 8, 10 ; CHS: no 円 at 18, 10: the price has ¥ before it
 .printInitialQuantity
 	ld de, InitialQuantityText
 	call PlaceString
@@ -297,7 +295,7 @@ DisplayChooseQuantityMenu::
 	ld de, SpacesBetweenQuantityAndPriceText
 	call PlaceString
 	ld de, hMoney ; total price
-	ld c, 3 | LEADING_ZEROES
+	ld c, 3 | LEADING_ZEROES | MONEY_SIGN ; CHS: ¥ before the price
 	call PrintBCDNumber
 	hlcoord 9, 10
 .printQuantity
@@ -315,8 +313,8 @@ DisplayChooseQuantityMenu::
 InitialQuantityText::
 	db "×０１@"
 
-SpacesBetweenQuantityAndPriceText::
-	db "　　　　　　@"
+SpacesBetweenQuantityAndPriceText:: ; CHS: one more for the ¥
+	db "　　　　　　　@"
 
 ExitListMenu::
 	ld a, [wCurrentMenuItem]
@@ -417,9 +415,8 @@ PrintListMenuEntries::
 	pop hl
 	ld bc, 6 ; 6 columns right
 	add hl, bc
-	ld c, 3 | LEADING_ZEROES
+	ld c, 3 | LEADING_ZEROES | MONEY_SIGN ; CHS: ¥ before the price (was 円 after it)
 	call PrintBCDNumber
-	ld [hl], '円'
 .skipPrintingItemPrice
 	ld a, [wListMenuID]
 	and a ; PCPOKEMONLISTMENU?

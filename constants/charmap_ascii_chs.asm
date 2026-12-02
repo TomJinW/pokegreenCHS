@@ -65,7 +65,7 @@
 	; charmap ":", $01, $0b ; as "：" ; CHS: charmap.asm maps it
 	charmap " ", $7f ; ASCII space, as in pokegoldjpn (constants/charmap.asm)
 	charmap "…", $21, $df ; as in pokegoldjpn: CHSFont8's ellipsis (tile $75's glyph)
-	charmap "¥", $21, $f0 ; CHSFont8 (tile $f0 is 円 in the Japanese font)
+	charmap "¥", $f0 ; CHS: tile $f0 of the Japanese font is ¥ (was 円), as in the English games
 	charmap "0", $f6 ; as "０" (pokeredCHS texts)
 	charmap "1", $f7 ; as "１" (pokeredCHS texts)
 	charmap "2", $f8 ; as "２" (pokeredCHS texts)

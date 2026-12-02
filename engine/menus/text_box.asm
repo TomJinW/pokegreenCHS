@@ -142,14 +142,14 @@ DisplayMoneyBox:
 	call PlaceString
 	hlcoord 12, 1
 	ld de, wPlayerMoney
-	ld c, 3 | LEADING_ZEROES
+	ld c, 3 | LEADING_ZEROES | MONEY_SIGN ; CHS: ¥ before the amount (was 円 after it)
 	call PrintBCDNumber
 	ld hl, wStatusFlags5
 	res BIT_NO_TEXT_DELAY, [hl]
 	ret
 
-CurrencyString:
-	db "　　　　　　円@"
+CurrencyString: ; CHS: the ¥ goes before the amount (PrintBCDNumber)
+	db "　　　　　　　@"
 
 DoBuySellQuitMenu:
 	ld a, [wStatusFlags5]

@@ -237,9 +237,8 @@ HoFDisplayPlayerStats:
 	call PlaceString
 	hlcoord 4, 10
 	ld de, wPlayerMoney
-	ld c, 3 | LEADING_ZEROES
+	ld c, 3 | LEADING_ZEROES | MONEY_SIGN ; CHS: ¥ before the amount (was 円 after it)
 	call PrintBCDNumber
-	ld [hl], '円'
 	ld hl, DexSeenOwnedText
 	call HoFPrintTextAndDelay
 	ld hl, DexRatingText

@@ -6,13 +6,22 @@
 ;        if unset, print leading zeroes
 ; bit 6: if set, left-align the string (do not pad empty digits with spaces)
 ;        if unset, right-align the string
+; bit 5: if set, print the currency symbol before the first digit
+;        (CHS: as in the English games, amounts read ¥123 instead of 123円)
 ; bits 0-4: length of BCD number in bytes
-; Note that bit 7 is modified during execution. The above reflects
+; Note that bits 5 and 7 are modified during execution. The above reflects
 ; their meaning at the beginning of the functions's execution.
 PrintBCDNumber::
 	ld b, c ; save flags in b
 	res BIT_LEADING_ZEROES, c
-	res BIT_LEFT_ALIGN, c ; c now holds the length
+	res BIT_LEFT_ALIGN, c
+	res BIT_MONEY_SIGN, c ; c now holds the length
+	bit BIT_MONEY_SIGN, b
+	jr z, .loop
+	bit BIT_LEADING_ZEROES, b
+	jr nz, .loop
+	ld [hl], '¥'
+	inc hl
 .loop
 	ld a, [de]
 	swap a
@@ -29,6 +38,11 @@ PrintBCDNumber::
 	jr nz, .skipRightAlignmentAdjustment
 	dec hl ; if the string is right-aligned, it needs to be moved back one space
 .skipRightAlignmentAdjustment
+	bit BIT_MONEY_SIGN, b
+	jr z, .skipCurrencySymbol
+	ld [hl], '¥'
+	inc hl
+.skipCurrencySymbol
 	ld [hl], '０'
 	call PrintLetterDelay
 	inc hl
@@ -39,6 +53,15 @@ PrintBCDDigit::
 	and $f
 	and a
 	jr z, .zeroDigit
+	bit BIT_LEADING_ZEROES, b
+	jr z, .outputDigit
+; no digit has been printed yet
+	bit BIT_MONEY_SIGN, b
+	jr z, .skipCurrencySymbol
+	ld [hl], '¥'
+	inc hl
+	res BIT_MONEY_SIGN, b
+.skipCurrencySymbol
 	res BIT_LEADING_ZEROES, b ; unset to indicate that a nonzero digit has been reached
 .outputDigit
 	add '０'

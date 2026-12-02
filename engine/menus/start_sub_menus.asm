@@ -563,9 +563,8 @@ DrawTrainerInfo:
 	call PlaceString
 	hlcoord 8, 4
 	ld de, wPlayerMoney
-	ld c, 3 | LEADING_ZEROES | LEFT_ALIGN
+	ld c, 3 | LEADING_ZEROES | LEFT_ALIGN | MONEY_SIGN ; CHS: ¥ before the amount (was 円 after it)
 	call PrintBCDNumber
-	ld [hl], '円'
 	hlcoord 9, 6
 	ld de, wPlayTimeHours
 	lb bc, LEFT_ALIGN | 1, 3

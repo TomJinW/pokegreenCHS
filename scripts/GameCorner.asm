@@ -508,7 +508,7 @@ GameCornerDrawCoinBox:
 	call PlaceString
 	hlcoord 12, 3
 	ld de, wPlayerMoney
-	ld c, 3 | LEADING_ZEROES
+	ld c, 3 | LEADING_ZEROES | MONEY_SIGN ; CHS: ¥ before the amount
 	call PrintBCDNumber
 	hlcoord 12, 5 ; CHS (was 12, 4)
 	ld de, GameCornerCoinText
@@ -530,8 +530,8 @@ GameCornerMoneyText:
 GameCornerCoinText:
 	db "代币@"
 
-GameCornerYenText:
-	db "　　　　　　円@"
+GameCornerYenText: ; CHS: the ¥ goes before the amount (PrintBCDNumber)
+	db "　　　　　　　@"
 
 GameCornerCoinCounterText:
 	db "　　　　　枚@"

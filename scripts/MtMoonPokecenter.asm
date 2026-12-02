@@ -78,7 +78,7 @@ MtMoonPokecenterMagikarpSalesmanText:
 
 	para "事情是这样的。"
 	line "秘密的#——鲤鱼王，"
-	cont "现在买的话只收你５００円！"
+	cont "现在买的话只收你¥５００！"
 	cont "怎么样？你要不要买？"
 	done
 

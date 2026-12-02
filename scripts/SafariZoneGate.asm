@@ -146,7 +146,7 @@ SafariZoneGateSafariZoneWorker1Text:
 	text_end
 
 SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
-	text "只要花５００円"
+	text "只要花¥５００"
 	line "就能在这片广阔的狩猎地带"
 	cont "享受尽情捕捉#的"
 	cont "狩猎游戏！"
@@ -215,7 +215,7 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 
 .MakePaymentText
 	text "那么……！"
-	line "收您５００円！"
+	line "收您¥５００！"
 
 	para "在这里只能使用狩猎专用的"
 	line "精灵球进行捕捉！"
