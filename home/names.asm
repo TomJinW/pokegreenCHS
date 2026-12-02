@@ -116,11 +116,11 @@ GetMachineName::
 	add NUM_HMS
 	ld [wNamedObjectIndex], a
 	ld hl, HiddenPrefix ; points to "HM"
-	ld bc, 6
+	ld bc, 4 ; CHS: "HM" in the 8x8 font (was 6: ひでんマシン)
 	jr .WriteMachinePrefix
 .WriteTM
 	ld hl, TechnicalPrefix ; points to "TM"
-	ld bc, 5
+	ld bc, 4 ; CHS: "TM" in the 8x8 font (was 5: わざマシン)
 .WriteMachinePrefix
 	ld de, wNameBuffer
 	call CopyData
@@ -155,9 +155,9 @@ GetMachineName::
 	ret
 
 TechnicalPrefix::
-	db "わざマシン"
+	db "TM" ; CHS (was わざマシン)
 HiddenPrefix::
-	db "ひでんマシン"
+	db "HM" ; CHS (was ひでんマシン)
 
 ; sets carry if item is HM, clears carry if item is not HM
 ; Input: a = item ID

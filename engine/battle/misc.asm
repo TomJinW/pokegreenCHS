@@ -1,54 +1,18 @@
-; formats a string at wMovesString that lists the moves at wMoves
+; CHS: only sets wNumMovesMinusOne (the last known move); PlaceMovesString
+; places the names (four Chinese names do not fit in wMovesString)
 FormatMovesString:
 	ld hl, wMoves
-	ld de, wMovesString
-	ld b, $0
-.printMoveNameLoop
+	ld b, 0
+.loop
 	ld a, [hli]
 	and a ; end of move list?
-	jr z, .printDashLoop ; print dashes when no moves are left
-	push hl
-	ld [wNameListIndex], a
-	ld a, BANK(MoveNames)
-	ld [wPredefBank], a
-	ld a, MOVE_NAME
-	ld [wNameListType], a
-	call GetName
-	ld hl, wNameBuffer
-.copyNameLoop
-	ld a, [hli]
-	cp '@'
-	jr z, .doneCopyingName
-	ld [de], a
-	inc de
-	jr .copyNameLoop
-.doneCopyingName
+	ret z
 	ld a, b
 	ld [wNumMovesMinusOne], a
 	inc b
-	ld a, '<NEXT>'
-	ld [de], a
-	inc de
-	pop hl
 	ld a, b
 	cp NUM_MOVES
-	jr z, .done
-	jr .printMoveNameLoop
-.printDashLoop
-	ld a, 'ー'
-	ld [de], a
-	inc de
-	inc b
-	ld a, b
-	cp NUM_MOVES
-	jr z, .done
-	ld a, '<NEXT>'
-	ld [de], a
-	inc de
-	jr .printDashLoop
-.done
-	ld a, '@'
-	ld [de], a
+	jr nz, .loop
 	ret
 
 ; XXX this is called in a few places, but it doesn't appear to do anything useful

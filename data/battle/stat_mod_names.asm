@@ -3,13 +3,13 @@
 
 StatModTextStrings:
 	list_start STAT_NAME_LENGTH - 1
-	li "こうげきりょく"
-	li "ぼうぎょりょく"
-	li "すばやさ"
-	li "とくしゅのうりょく"
+	li "攻击"
+	li "防御"
+	li "速度"
+	li "特殊能力"
 	assert_list_length SPECIAL_DOWN_SIDE_EFFECT - ATTACK_DOWN_SIDE_EFFECT + 1
-	li "めいちゅうりつ"
-	li "かいひりつ"
+	li "命中率"
+	li "闪避率"
 	assert_list_length NUM_STAT_MODS - 2 ; two bytes are unused
 	assert_list_length EVASION_UP1_EFFECT - ATTACK_UP1_EFFECT + 1
 	assert_list_length EVASION_DOWN1_EFFECT - ATTACK_DOWN1_EFFECT + 1

@@ -2530,8 +2530,9 @@ MoveSelectionMenu:
 ; text coords for regular or mimic menu
 	hlcoord 12, 10
 .writemoves
-	ld de, wMovesString
-	call PlaceString
+	ld d, h ; CHS: PlaceMovesString places each name (de = where)
+	ld e, l
+	callfar PlaceMovesString
 	ld b, $1
 	ld a, [wMoveMenuType]
 	cp $2

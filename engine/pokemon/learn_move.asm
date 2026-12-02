@@ -125,8 +125,9 @@ TryingToLearn:
 	ld c, 8
 	call TextBoxBorder
 	hlcoord 12, 10
-	ld de, wMovesString
-	call PlaceString
+	ld d, h ; CHS: PlaceMovesString places each name (de = where)
+	ld e, l
+	callfar PlaceMovesString
 	ld hl, wTopMenuItemY
 	ld a, 10
 	ld [hli], a ; wTopMenuItemY

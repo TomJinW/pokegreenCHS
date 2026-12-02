@@ -303,8 +303,9 @@ StatusScreen2:
 	ld c, 18
 	call TextBoxBorder ; Draw move container
 	hlcoord 2, 10
-	ld de, wMovesString
-	call PlaceString ; Print moves
+	ld d, h ; CHS: PlaceMovesString places each name (de = where)
+	ld e, l
+	callfar PlaceMovesString ; Print moves
 	ld a, [wNumMovesMinusOne]
 	inc a
 	ld c, a ; number of known moves

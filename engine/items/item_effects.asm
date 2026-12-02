@@ -2178,10 +2178,12 @@ ItemUseTMHM:
 	ld [wPartyMenuTypeOrMessageID], a
 	call DisplayPartyMenu
 	push af
-	ld hl, wTempMoveNameBuffer
-	ld de, wStringBuffer
-	ld bc, MOVE_NAME_LENGTH
-	call CopyData
+	; CHS: get the move name again: Chinese names can be longer than the
+	; MOVE_NAME_LENGTH bytes wTempMoveNameBuffer keeps
+	ld a, [wMoveNum]
+	ld [wNamedObjectIndex], a
+	call GetMoveName
+	call CopyToStringBuffer
 	pop af
 	jr nc, .checkIfAbleToLearnMove
 ; if the player canceled teaching the move
