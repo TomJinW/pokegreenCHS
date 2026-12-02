@@ -436,7 +436,7 @@ PrintPlayTime:
 
 SaveScreenInfoText:
 	db   "主人公" ; CHS: as in pokeredCHS
-	next "持有徽章　　　　　　枚"
+	next "持有徽章　　　　　枚"
 	next "宝可梦图鉴　　　只"
 	next "游戏时间@"
 
