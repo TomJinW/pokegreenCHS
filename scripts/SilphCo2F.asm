@@ -137,7 +137,7 @@ SilphCo2FSilphWorkerFText:
 	prompt
 
 .ReceivedTM36Text:
-	text "<PLAYER>从船长那里"
+	text "<PLAYER>从姐姐那里"
 	line "得到了@"
 	text_ram wStringBuffer
 	text "！@"

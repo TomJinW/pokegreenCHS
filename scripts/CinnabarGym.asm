@@ -252,7 +252,7 @@ CinnabarGymBlaineVolcanoBadgeInfoText:
 	text_end
 
 CinnabarGymBlaineReceivedTM38Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从夏伯"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

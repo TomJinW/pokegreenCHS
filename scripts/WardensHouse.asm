@@ -82,7 +82,7 @@ WardensHouseWardenText:
 	text_end
 
 .ReceivedHM04Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从园长"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

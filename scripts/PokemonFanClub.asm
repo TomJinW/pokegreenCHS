@@ -143,7 +143,7 @@ PokemonFanClubChairmanText:
 	text_end
 
 .BikeVoucherText:
-	text "<PLAYER>从大木那里"
+	text "<PLAYER>从会长那里"
 	line "得到了@"
 	text_ram wBattleMenuCurrentPP
 	text "！@"

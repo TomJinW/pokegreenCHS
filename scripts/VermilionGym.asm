@@ -156,7 +156,7 @@ VermilionGymLTSurgeThunderBadgeInfoText:
 	text_end
 
 VermilionGymLTSurgeReceivedTM24Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从马志士"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

@@ -146,7 +146,7 @@ CeladonGymRainbowBadgeInfoText:
 	text_end
 
 CeladonGymReceivedTM21Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从莉佳"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

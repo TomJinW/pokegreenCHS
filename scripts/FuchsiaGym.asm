@@ -148,7 +148,7 @@ FuchsiaGymKogaSoulBadgeInfoText:
 	text_end
 
 FuchsiaGymKogaReceivedTM06Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从阿桔"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

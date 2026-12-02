@@ -69,7 +69,7 @@ CeladonCityGramps3Text:
 	text_end
 
 .ReceivedTM41Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从大叔"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

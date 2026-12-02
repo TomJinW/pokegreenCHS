@@ -37,7 +37,7 @@ CinnabarLabMetronomeRoomScientist1Text:
 	text_end
 
 .ReceivedTM35Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从研究员"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

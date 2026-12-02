@@ -95,7 +95,7 @@ MrFujisHouseMrFujiText:
 	text_end
 
 .ReceivedPokeFluteText:
-	text "<PLAYER>从大木那里"
+	text "<PLAYER>从富士那里"
 	line "得到了@"
 	text_ram wBattleMenuCurrentPP
 	text "！@"

@@ -149,7 +149,7 @@ CeladonMartRoofLittleGirlYayFreshWaterText:
 	text_end
 
 CeladonMartRoofLittleGirlReceivedTM13Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从女孩"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"
@@ -175,7 +175,7 @@ CeladonMartRoofLittleGirlYaySodaPopText:
 	text_end
 
 CeladonMartRoofLittleGirlReceivedTM48Text:
-	text "<PLAYER>从管理员"
+	text "<PLAYER>从女孩"
 	line "那里得到了@"
 	text_ram wStringBuffer
 	text "！@"

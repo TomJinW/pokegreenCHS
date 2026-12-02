@@ -149,8 +149,8 @@ Route24CooltrainerM1Text:
 	text_end
 
 .ReceivedNuggetText:
-	text "<PLAYER>从大木那里"
-	line "得到了@"
+	text "<PLAYER>从谜之训练家"
+	line "那里得到了@"
 	text_ram wBattleMenuCurrentPP
 	text "！@"
 	sound_get_item_1

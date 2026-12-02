@@ -54,7 +54,7 @@ CeladonDinerGymGuideText:
 	text_end
 
 .ReceivedCoinCaseText:
-	text "<PLAYER>从大木那里"
+	text "<PLAYER>从大叔那里"
 	line "得到了@"
 	text_ram wBattleMenuCurrentPP
 	text "！@"
