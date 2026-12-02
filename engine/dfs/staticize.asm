@@ -136,3 +136,20 @@ DFSStaticizePokedex::
 	hlcoord 16, 9 ; 资料 叫声 分布 退出
 	lb bc, 8, 3
 	jp DFSStaticize
+
+DFSStaticizeDexData::
+; The Pokédex data page (ShowPokedexDataInternal), before its text: the three
+; lines of up to 12 hanzi can need all 54 entries, so the labels, the
+; category and the name above the divider leave the cache (as pokeredCHS
+; does), in the tiles after the front picture ($00-$30).
+	ld a, DFS_DEX_STATIC_FIRST
+	ld e, DFS_DEX_STATIC_LAST
+	hlcoord 9, 5 ; 身高, 体重
+	lb bc, 4, 3
+	call DFSStaticize
+	hlcoord 9, 3 ; the category and 宝可梦
+	lb bc, 2, 10
+	call DFSStaticize
+	hlcoord 9, 1 ; the name
+	lb bc, 2, 10
+	jp DFSStaticize

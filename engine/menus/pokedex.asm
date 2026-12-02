@@ -451,6 +451,7 @@ ShowPokedexDataInternal:
 	ld d, [hl] ; de = address of pokedex entry
 
 	hlcoord 9, 4
+	call IncreaseDFSStack ; CHS: one string for the DFS, so 宝可梦 joins the category's last hanzi
 	call PlaceString ; print species name
 
 	ld h, b
@@ -458,6 +459,7 @@ ShowPokedexDataInternal:
 	push de
 	ld de, PokeText
 	call PlaceString ; print "ポケモン"
+	call DecreaseDFSStack ; CHS
 	ld a, [wPokedexNum]
 	push af
 	call IndexToPokedex

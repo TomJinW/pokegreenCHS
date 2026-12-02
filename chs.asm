@@ -23,6 +23,9 @@ INCLUDE "data/text/unused_names.asm"
 SECTION "Pokedex Text", ROMX
 PlaceDexText::
 ; de = the text (in this section)
+	push de
+	callfar DFSStaticizeDexData ; CHS: the three lines can need the whole DFS cache
+	pop de
 	hlcoord 1, 11
 	jp PlaceString
 
