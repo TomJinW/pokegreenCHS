@@ -10,6 +10,8 @@ DrawHP2:
 	ld a, $2
 
 DrawHP_:
+; CHS: the party menu (wHPBarType 2) has a 4-tile, 32-pixel bar with HP on
+; the line above it (pokeredCHS); elsewhere 6 tiles, 48 pixels, HP below
 	ld [wHPBarType], a
 	push hl
 	ld a, [wLoadedMonHP]
@@ -21,18 +23,27 @@ DrawHP_:
 	xor a
 	ld c, a
 	ld e, a
-	ld a, $6
-	ld d, a
-	jp .drawHPBarAndPrintFraction
+	jr .gotPixels
 .nonzeroHP
 	ld a, [wLoadedMonMaxHP]
 	ld d, a
 	ld a, [wLoadedMonMaxHP + 1]
 	ld e, a
+	ld a, [wHPBarType]
+	cp $2
+	jr z, .short
 	predef HPBarLength
-	ld a, $6
-	ld d, a
-	ld c, a
+	jr .gotLength
+.short
+	predef ShortHPBarLength
+.gotLength
+	ld c, $6 ; show at least a sliver
+.gotPixels
+	ld d, $6 ; tiles
+	ld a, [wHPBarType]
+	cp $2
+	jr nz, .drawHPBarAndPrintFraction
+	ld d, $4
 .drawHPBarAndPrintFraction
 	pop hl
 	push de
@@ -41,6 +52,11 @@ DrawHP_:
 	call DrawHPBar
 	pop hl
 	ld bc, SCREEN_WIDTH + 1 ; below bar
+	ld a, [wHPBarType]
+	cp $2
+	jr nz, .gotFractionCoord
+	ld bc, -SCREEN_WIDTH ; above the bar
+.gotFractionCoord
 	add hl, bc
 	ld de, wLoadedMonHP
 	lb bc, 2, 3

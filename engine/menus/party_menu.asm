@@ -29,7 +29,29 @@ RedrawPartyMenu_::
 	ld hl, wPartyMonNicks
 	call GetPartyMonName
 	pop hl
+	; CHS: the name starts half a tile in, after a 12x12 space placed at
+	; column 1 in the same DFS string (pokeredCHS), so that 5 hanzi end before
+	; the level at column 10
+	call IncreaseDFSStack
+	push hl
+	push de
+	dec hl
+	dec hl
+	ld de, .WideSpaceText
+	call PlaceString
+	ld h, b
+	ld l, c
+	pop de
 	call PlaceString ; print the pokemon's name
+	call DecreaseDFSStack
+	pop hl
+	dec hl
+	dec hl
+	ld a, '　' ; the space's own cell (column 1): plain blank tiles, so that
+	ld [hl], a ; it takes no DFS cache entry
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
+	ld [hl], a
 	farcall WriteMonPartySpriteOAMByPartyIndex ; place the appropriate pokemon icon
 	ldh a, [hPartyMonIndex]
 	ld [wWhichPokemon], a
@@ -62,13 +84,13 @@ RedrawPartyMenu_::
 	cp EVO_STONE_PARTY_MENU
 	jr z, .evolutionStoneMenu
 	push hl
-	ld bc, 5 - SCREEN_WIDTH ; 1 line up and 5 columns to the right
+	ld bc, 7 - SCREEN_WIDTH ; 1 line up and 7 columns to the right ; CHS: above the level (was 5)
 	add hl, bc
 	ld de, wLoadedMonStatus
 	call PrintStatusCondition
 	pop hl
 	push hl
-	ld bc, 8 - SCREEN_WIDTH ; 1 line up and 8 columns to the right
+	ld bc, 10 ; 10 columns to the right ; CHS: the bar on the name's line, HP above it (pokeredCHS; was 8 - SCREEN_WIDTH)
 	add hl, bc
 	predef DrawHP2 ; draw HP bar and prints current / max HP
 	call SetPartyMenuHPBarColor ; color the HP bar (on SGB)
@@ -85,12 +107,12 @@ RedrawPartyMenu_::
 	ld de, .notAbleToLearnMoveText
 .placeMoveLearnabilityString
 	push hl
-	ld bc, 9 ; 9 columns to the right
+	ld bc, 11 ; 11 columns to the right ; CHS: after the level (was 9)
 	add hl, bc
 	call PlaceString
 	pop hl
 .printLevel
-	ld bc, 5 ; 5 columns to the right
+	ld bc, 7 ; 7 columns to the right ; CHS: after a 5-hanzi name (was 5)
 	add hl, bc
 	call PrintLevel
 	pop hl
@@ -101,6 +123,8 @@ RedrawPartyMenu_::
 	pop bc
 	inc c
 	jp .loop
+.WideSpaceText:
+	db "<WSP>@"
 .ableToLearnMoveText
 	db "能学习！@"
 .notAbleToLearnMoveText
@@ -153,7 +177,7 @@ RedrawPartyMenu_::
 .placeEvolutionStoneString
 	pop hl
 	push hl
-	ld bc, 9 ; 9 columns to the right
+	ld bc, 11 ; 11 columns to the right ; CHS: after the level (was 9)
 	add hl, bc
 	call PlaceString
 	pop hl
@@ -296,9 +320,24 @@ SetPartyMenuHPBarColor:
 	ld c, a
 	ld b, 0
 	add hl, bc
-	call GetHealthBarColor
+	call GetShortHealthBarColor ; CHS: the party menu's bar is 32 pixels (was GetHealthBarColor)
 	ld b, SET_PAL_PARTY_MENU_HP_BARS
 	call RunPaletteCommand
 	ld hl, wWhichPartyMenuHPBar
 	inc [hl]
+	ret
+
+GetShortHealthBarColor:
+; CHS: GetHealthBarColor for the party menu's 32-pixel bar (pokeredCHS):
+; green from 18 pixels, yellow from 7, red below
+	ld a, e
+	cp 18
+	ld d, 0 ; green
+	jr nc, .gotColor
+	cp 7
+	inc d ; yellow
+	jr nc, .gotColor
+	inc d ; red
+.gotColor
+	ld [hl], d
 	ret

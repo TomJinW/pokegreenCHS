@@ -4,16 +4,26 @@ HPBarLength:
 ; calculates bc * 48 / de, the number of pixels the HP bar has
 ; the result is always at least 1
 GetHPBarLength:
+	ld a, $30
+	jr GetHPBarLengthCommon
+
+ShortHPBarLength:
+	call GetPredefRegisters
+
+; CHS: bc * 32 / de, for the party menu's 4-tile bar (pokeredCHS)
+GetShortHPBarLength:
+	ld a, 32
+
+GetHPBarLengthCommon:
 	push hl
+	ldh [hMultiplier], a
 	xor a
 	ldh [hMultiplicand], a
 	ld a, b
 	ldh [hMultiplicand + 1], a
 	ld a, c
 	ldh [hMultiplicand + 2], a
-	ld a, $30
-	ldh [hMultiplier], a
-	call Multiply      ; 48 * bc (hp bar is 48 pixels long)
+	call Multiply      ; 48 (or 32) * bc
 	ld a, d
 	and a
 	jr z, .maxHPSmaller256
@@ -141,13 +151,25 @@ UpdateHPBar_AnimateHPBar:
 	push af
 	push de
 	ld d, $6
+	ld a, [wHPBarType]
+	cp $2
+	jr nz, .gotTiles
+	ld d, $4 ; CHS: the party menu's bar is 4 tiles
+.gotTiles
 	call DrawHPBar
 	ld c, 2
 	call DelayFrames
 	pop de
+	ld a, [wHPBarType]
+	cp $2
+	ld a, $31
+	jr nz, .gotLimit
+	ld a, 32 + 1 ; CHS: 32 pixels
+.gotLimit
+	ld b, a
 	ld a, [wHPBarDelta] ; +1 or -1
 	add e
-	cp $31
+	cp b
 	jr nc, .barFilledUp
 	ld e, a
 	pop af
@@ -212,6 +234,11 @@ UpdateHPBar_PrintHPNumber:
 	ld [wHPBarTempHP], a
 	push hl
 	ld de, $15
+	ld a, [wHPBarType]
+	cp $2
+	jr nz, .gotNumberCoord
+	ld de, -SCREEN_WIDTH ; CHS: the party menu shows HP above its bar
+.gotNumberCoord
 	add hl, de
 	push hl
 	ld a, '　'
@@ -248,14 +275,21 @@ UpdateHPBar_CalcOldNewHPBarPixels:
 	ld l, a
 	push hl
 	push de
-	call GetHPBarLength ; calc num pixels for old HP
+	call UpdateHPBar_GetHPBarLength ; calc num pixels for old HP
 	ld a, e
 	pop de
 	pop bc
 	push af
-	call GetHPBarLength ; calc num pixels for new HP
+	call UpdateHPBar_GetHPBarLength ; calc num pixels for new HP
 	pop af
 	ld d, e
 	ld e, a
 	pop hl
 	ret
+
+UpdateHPBar_GetHPBarLength:
+; CHS: the party menu's bar is 32 pixels
+	ld a, [wHPBarType]
+	cp $2
+	jp z, GetShortHPBarLength
+	jp GetHPBarLength

@@ -1035,7 +1035,7 @@ ItemUseMedicine:
 	sbc b
 	ld [hl], a
 	ld [wHPBarNewHP + 1], a
-	hlcoord 11, 0
+	hlcoord 13, 1 ; CHS: the party menu HP bar (was 11, 0)
 	ld a, [wWhichPokemon]
 	ld bc, 2 * SCREEN_WIDTH
 	call AddNTimes ; calculate coordinates of HP bar of pokemon that used Softboiled
@@ -1159,7 +1159,7 @@ ItemUseMedicine:
 	xor a
 	ld [wBattleMonStatus], a ; remove the status ailment in the in-battle pokemon data
 .calculateHPBarCoords
-	hlcoord 11, -2
+	hlcoord 13, -1 ; CHS: the party menu HP bar (was 11, -2)
 	ld bc, 2 * SCREEN_WIDTH
 	inc d
 .calculateHPBarCoordsLoop
