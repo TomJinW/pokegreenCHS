@@ -122,11 +122,23 @@ LoadTownMap_Nest:
 	push hl
 	call DisplayWildLocations
 	call GetMonName
+	; CHS: "<name>的分布" as one string (pokeredCHS), in the label box that
+	; gfx/town_map/town_map.rle widens to 11 tiles; a 5-hanzi name (8 tiles)
+	; is followed by "分布" only
+	call IncreaseDFSStack
 	hlcoord 0, 1
 	call PlaceString
-	hlcoord 5, 1
+	ld h, b
+	ld l, c
+	ld de, MonsNestText2
+	ld a, c
+	sub LOW(wTileMap + SCREEN_WIDTH) ; tiles the name takes
+	cp 7
+	jr nc, .longName
 	ld de, MonsNestText
+.longName
 	call PlaceString
+	call DecreaseDFSStack
 	call WaitForTextScrollButtonPress
 	call ExitTownMap
 	pop hl
@@ -134,8 +146,12 @@ LoadTownMap_Nest:
 	ld [hl], a
 	ret
 
-MonsNestText: ; CHS: the name alone (with "的分布" a 5-hanzi name would not fit)
-	db "@"
+MonsNestText:
+	db "的"
+	; fallthrough
+MonsNestText2:
+	db "分布@"
+	ASSERT HIGH(wTileMap + SCREEN_WIDTH) == HIGH(wTileMap + SCREEN_WIDTH + 10), "LoadTownMap_Nest measures the name by the low byte"
 
 LoadTownMap_Fly::
 	call ClearSprites
