@@ -172,37 +172,37 @@ LoadTownMap_Fly::
 	push af
 	ld [hl], $ff
 	push hl
-	hlcoord 5, 1
+	; CHS: "飞往 <town>" as pokeredCHS, in the label box widened to 11 tiles
+	; (gfx/town_map/town_map.rle): 飞往 at 0, the town (up to 6 tiles) at 4,
+	; the arrows at 10
+	hlcoord 0, 1 ; was 5, 1
 	ld de, ToText
 	call PlaceString
 	ld a, [wCurMap]
 	ld b, $0
 	call DrawPlayerOrBirdSprite
 	ld hl, wFlyLocationsList
-	decoord 9, 1
+	decoord 10, 1 ; was 9, 1
 .townMapFlyLoop
 	ld a, '　'
 	ld [de], a
 	push hl
 	push hl
-	hlcoord 1, 0
-	ld de, FourSpacesText
-	call PlaceString
-	hlcoord 1, 1 ; CHS: clear the lower row too (was two tiles at 3, 1)
-	ld de, FourSpacesText
-	call PlaceString
+	hlcoord 4, 0 ; CHS: clear both tile rows of the town name
+	lb bc, 2, 6
+	call ClearScreenArea
 	pop hl
 	ld a, [hl]
 	ld b, BIRD_BASE_TILE
 	call DrawPlayerOrBirdSprite
-	hlcoord 1, 1
+	hlcoord 4, 1 ; was 1, 1
 	ld de, wNameBuffer
 	call PlaceString
 	ld c, 15
 	call DelayFrames
-	hlcoord 9, 0
+	hlcoord 10, 0 ; was 9, 0
 	ld [hl], '▲'
-	hlcoord 9, 1
+	hlcoord 10, 1 ; was 9, 1
 	ld [hl], '▼'
 	pop hl
 .inputLoop
@@ -266,11 +266,8 @@ LoadTownMap_Fly::
 	ld hl, wFlyLocationsList + NUM_CITY_MAPS
 	jr .pressedDown
 
-ToText: ; CHS: the town name alone (飞往 + 石英高原 would reach the arrows)
-	db "@"
-
-FourSpacesText: ; CHS: eight (hanzi names are up to 6 tiles wide and two rows high)
-	db "　　　　　　　　@"
+ToText:
+	db "飞往@"
 
 BuildFlyLocationsList:
 	ld hl, wFlyAnimUsingCoordList
