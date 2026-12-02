@@ -1036,7 +1036,7 @@ ChargeEffect:
 	jp PrintText
 
 ChargeMoveEffectText:
-	text "<USER>@"
+	text "@" ; CHS: the texts below name the user themselves (pokeredCHS; was <USER>)
 	text_asm
 	ld a, [wChargeMoveNum]
 	cp RAZOR_WIND
