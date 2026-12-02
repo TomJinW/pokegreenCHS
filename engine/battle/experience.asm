@@ -354,14 +354,22 @@ GainedText:
 	ld hl, BoostedText
 	ret
 
-WithExpAllText:
-	text "用学习装置得到的@"
+WithExpAllText: ; CHS: "<mon>获得了" / "用学习装置得到的" / "<n>经验值！"
+	text_start
+	line "用学习装置得到的@"
 	text_asm
-	ld hl, ExpPointsText
+	ld hl, ExpAllPointsText
 	ret
 
+ExpAllPointsText:
+	text_start
+	cont "@"
+	text_decimal wExpAmountGained, 2, 4
+	text "经验值！"
+	prompt
+
 BoostedText:
-	text "较多的@"
+	text "较为多的@" ; CHS (pokeredCHS)
 
 ExpPointsText:
 	text_far _ExpPointsText

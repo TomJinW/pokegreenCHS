@@ -922,7 +922,9 @@ _HitXTimesText::
 	text "次！"
 	prompt
 
-_ExpPointsText::
+_ExpPointsText:: ; CHS: "<mon>获得了[较多的]" / "<n>经验值！"
+	text_start
+	line "@"
 	text_decimal wExpAmountGained, 2, 4
 	text "经验值！"
 	prompt
