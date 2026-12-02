@@ -100,18 +100,11 @@ NEWCHARMAP CHS8, main
 	charmap "'v", $21, $d6
 	charmap "招", $21, $d7
 	charmap "式", $21, $d8
-	charmap "剩", $21, $d9
-	charmap "余", $21, $da
-	charmap "捕", $21, $db
-	charmap "捉", $21, $dc
-	charmap "等", $21, $dd
-	charmap "级", $21, $de
 	charmap "…", $21, $df ; CHS: the Japanese ellipsis (tile $75's glyph); also the default charmap's "…"
 	charmap "'", $21, $e0
 	charmap "<PK>", $21, $e1
 	charmap "<MN>", $21, $e2
 	charmap "-", $21, $e3
-	charmap "持", $21, $e4
 	charmap "有", $21, $e5
 	charmap "?", $21, $e6
 	charmap "!", $21, $e7
@@ -139,3 +132,10 @@ NEWCHARMAP CHS8, main
 	charmap "7", $21, $fd
 	charmap "8", $21, $fe
 	charmap "9", $21, $ff
+	charmap "零", $21, $d9 ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "花", $21, $da ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "钱", $21, $db ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "代", $21, $dc ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "币", $21, $dd ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "盒", $21, $de ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "子", $21, $e4 ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)

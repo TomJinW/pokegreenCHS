@@ -49,6 +49,8 @@ DisplayPokemartDialogue_::
 	jp z, .bagEmpty
 	ld hl, PokemonSellingGreetingText
 	call PrintText
+	call PokemartClearDialogue ; CHS (pokeredCHS)
+	callfar DFSStaticizeMartMenu ; CHS
 	call SaveScreenTilesToBuffer1 ; save screen
 .sellMenuLoop
 	call LoadScreenTilesFromBuffer1 ; restore saved screen
@@ -129,6 +131,8 @@ DisplayPokemartDialogue_::
 
 	ld hl, PokemartBuyingGreetingText
 	call PrintText
+	call PokemartClearDialogue ; CHS (pokeredCHS)
+	callfar DFSStaticizeMartMenu ; CHS
 	call SaveScreenTilesToBuffer1
 .buyMenuLoop
 	call LoadScreenTilesFromBuffer1
@@ -197,6 +201,9 @@ DisplayPokemartDialogue_::
 	jp .buyMenuLoop
 .returnToMainPokemartMenu
 	call LoadScreenTilesFromBuffer1
+	hlcoord 2, 6 ; CHS: the buy/sell menu's third line, which DFSStaticizeMartMenu cleared (pokeredCHS)
+	ld de, PokemartNothingText
+	call PlaceString
 	ld a, MONEY_BOX
 	ld [wTextBoxID], a
 	call DisplayTextBoxID
@@ -225,6 +232,17 @@ DisplayPokemartDialogue_::
 	pop af
 	ld [wListScrollOffset], a
 	ret
+
+PokemartClearDialogue:
+; CHS: the greeting goes once shown (pokeredCHS)
+	ld c, 10
+	call DelayFrames
+	hlcoord 1, 13
+	lb bc, 4, 18
+	jp ClearScreenArea
+
+PokemartNothingText:
+	db "什么也不需要@"
 
 PokemartBuyingGreetingText:
 	text_far _PokemartBuyingGreetingText

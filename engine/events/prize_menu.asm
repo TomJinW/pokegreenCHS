@@ -159,7 +159,7 @@ PrintPrizePrice:
 
 .CoinString: ; CHS: on the box border (row 0): 8x8 glyphs only
 PUSHC CHS8
-	db "持有@"
+	db "代币@"
 POPC
 
 .CoinCounterString:

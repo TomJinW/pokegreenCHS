@@ -7,6 +7,9 @@
 ;   quotes and dots of font_extra; $6d, the colon of the play time, is kept)
 ; - the Pokédex: the map tiles $31-$5f ($00-$30 hold the front picture of the
 ;   data page); leaving the Pokédex reloads the map (ReloadMapData)
+; - the mart's buy/sell menu beside the item list: the text box tiles $60-$78;
+;   the screens that show :L, № etc. load their tiles again
+;   (LoadHpBarAndStatusTilePatterns), so they are not restored (pokeredCHS)
 ; - the party menu: tiles $00-$5f (the map tileset, or in battle the two
 ;   pics); hDFSPartyStaticTiles makes RestoreScreenTilesAndReloadTilePatterns
 ;   or LoadHudTilePatterns reload them The save prompt needs no
@@ -175,3 +178,17 @@ DFSStaticizePartyName::
 	ld a, 1
 	ldh [hDFSPartyStaticTiles], a
 	ret
+
+DFSStaticizeMartMenu::
+; The mart (DisplayPokemartDialogue_), when the item list opens: the buy/sell
+; menu's part beside the list (columns 2-4) leaves the cache, the hidden rest
+; of its third line is cleared (pokeredCHS); .returnToMainPokemartMenu places
+; that line again
+	hlcoord 5, 5
+	lb bc, 2, 6
+	call ClearScreenArea
+	ld a, DFS_STATIC_FIRST
+	ld e, DFS_STATIC_LAST
+	hlcoord 2, 1
+	lb bc, 6, 3
+	jp DFSStaticize

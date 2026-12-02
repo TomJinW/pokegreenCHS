@@ -31,7 +31,7 @@ TextBoxTextAndCoordTable:
 	text_box_text BATTLE_MENU_TEMPLATE,               8, 12, 19, 17, BattleMenuText,          10, 14 ; CHS: was 9, 11
 	text_box_text SAFARI_BATTLE_MENU_TEMPLATE,        0, 12, 19, 17, SafariZoneBattleMenuText, 2, 14
 	text_box_text SWITCH_STATS_CANCEL_MENU_TEMPLATE, 11, 10, 19, 17, SwitchStatsCancelText,   13, 12 ; CHS: one row up (was 11, 11)
-	text_box_text BUY_SELL_QUIT_MENU_TEMPLATE,        0,  0, 10,  7, BuySellQuitText,          2,  2 ; CHS: text one row down, box one taller (was 10, 6 / 2, 1)
+	text_box_text BUY_SELL_QUIT_MENU_TEMPLATE,        0,  0, 11,  7, BuySellQuitText,          2,  2 ; CHS: text one row down, box one taller and wider (pokeredCHS; was 10, 6 / 2, 1)
 	text_box_text MONEY_BOX_TEMPLATE,                11,  0, 19,  2, MoneyText,               14,  0
 	text_box_text JP_AH_MENU_TEMPLATE,                7,  6, 11, 10, AhText,                   8,  8
 	text_box_text JP_POKEDEX_MENU_TEMPLATE,          11,  8, 19, 17, PokedexMenuText,         12, 10
@@ -39,7 +39,7 @@ TextBoxTextAndCoordTable:
 BuySellQuitText:
 	db   "购买"
 	next "出售"
-	next "不用了@"
+	next "什么也不需要@" ; CHS (pokeredCHS)
 
 	db "@" ; unused
 
@@ -57,7 +57,7 @@ SpeedOptionsText:
 
 MoneyText: ; CHS: on the box border (row 0): 8x8 glyphs only
 PUSHC CHS8
-	db "持有@"
+	db "零花钱@"
 POPC
 
 MochimonoText:
