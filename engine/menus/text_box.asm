@@ -164,7 +164,7 @@ DoBuySellQuitMenu:
 	ld [wMenuWatchedKeys], a
 	ld a, $2
 	ld [wMaxMenuItem], a
-	ld a, $1
+	ld a, $2 ; CHS: the text is one row lower (was $1)
 	ld [wTopMenuItemY], a
 	ld a, $1
 	ld [wTopMenuItemX], a
@@ -404,8 +404,8 @@ DisplayFieldMoveMonMenu:
 	jr nz, .fieldMovesExist
 
 ; no field moves
-	hlcoord 11, 11
-	ld b, 5
+	hlcoord 11, 10 ; CHS: one row up for two-row hanzi (was 11, 11)
+	ld b, 6 ; CHS (was 5)
 	ld c, 7
 	call TextBoxBorder
 	call UpdateSprites

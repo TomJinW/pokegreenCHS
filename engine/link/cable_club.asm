@@ -632,8 +632,8 @@ TradeCenter_DrawCancelBox:
 	ld a, $7e
 	ld bc, 2 * SCREEN_WIDTH + 9
 	call FillMemory
-	hlcoord 0, 15
-	ld b, 1
+	hlcoord 0, 14 ; CHS: one row up for two-row hanzi (pokeredCHS; was 0, 15)
+	ld b, 2 ; CHS (was 1)
 	ld c, 9
 	call CableClub_TextBoxBorder
 	hlcoord 2, 16

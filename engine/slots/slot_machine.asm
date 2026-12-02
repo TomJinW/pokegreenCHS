@@ -80,8 +80,8 @@ MainSlotMachineLoop:
 	ld [wCurrentMenuItem], a
 	ld [wLastMenuItem], a
 	ld [wMenuWatchMovingOutOfBounds], a
-	hlcoord 14, 11
-	ld b, 5
+	hlcoord 14, 10 ; CHS: one row up for two-row hanzi (was 14, 11)
+	ld b, 6 ; CHS (was 5)
 	ld c, 4
 	call TextBoxBorder
 	hlcoord 16, 12

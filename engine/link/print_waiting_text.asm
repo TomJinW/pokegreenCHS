@@ -1,6 +1,6 @@
 PrintWaitingText::
-	hlcoord 3, 10
-	ld b, 1
+	hlcoord 3, 9 ; CHS: one row up for two-row hanzi (was 3, 10)
+	ld b, 2 ; CHS (was 1)
 	ld c, 11
 	ld a, [wIsInBattle]
 	and a

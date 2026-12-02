@@ -25,13 +25,13 @@ ENDM
 TextBoxTextAndCoordTable:
 	; text box ID, upper-left X, upper-left Y, lower-right X, lower-right Y, text pointer, text X, text Y
 	text_box_text JP_MOCHIMONO_MENU_TEMPLATE,         0,  0, 14, 17, MochimonoText,            3,  0
-	text_box_text USE_TOSS_MENU_TEMPLATE,            14, 10, 19, 14, UseTossText,             16, 11
+	text_box_text USE_TOSS_MENU_TEMPLATE,            14,  9, 19, 14, UseTossText,             16, 11 ; CHS: one row up for two-row hanzi (was 14, 10)
 	text_box_text JP_SAVE_MESSAGE_MENU_TEMPLATE,      0,  0,  7,  5, SaveMessageText,          2,  2
 	text_box_text JP_SPEED_OPTIONS_MENU_TEMPLATE,     0,  6,  5, 10, SpeedOptionsText,         2,  7
 	text_box_text BATTLE_MENU_TEMPLATE,               8, 12, 19, 17, BattleMenuText,          10, 14 ; CHS: was 9, 11
 	text_box_text SAFARI_BATTLE_MENU_TEMPLATE,        0, 12, 19, 17, SafariZoneBattleMenuText, 2, 14
-	text_box_text SWITCH_STATS_CANCEL_MENU_TEMPLATE, 11, 11, 19, 17, SwitchStatsCancelText,   13, 12
-	text_box_text BUY_SELL_QUIT_MENU_TEMPLATE,        0,  0, 10,  6, BuySellQuitText,          2,  1
+	text_box_text SWITCH_STATS_CANCEL_MENU_TEMPLATE, 11, 10, 19, 17, SwitchStatsCancelText,   13, 12 ; CHS: one row up (was 11, 11)
+	text_box_text BUY_SELL_QUIT_MENU_TEMPLATE,        0,  0, 10,  7, BuySellQuitText,          2,  2 ; CHS: text one row down, box one taller (was 10, 6 / 2, 1)
 	text_box_text MONEY_BOX_TEMPLATE,                11,  0, 19,  2, MoneyText,               14,  0
 	text_box_text JP_AH_MENU_TEMPLATE,                7,  6, 11, 10, AhText,                   8,  8
 	text_box_text JP_POKEDEX_MENU_TEMPLATE,          11,  8, 19, 17, PokedexMenuText,         12, 10
