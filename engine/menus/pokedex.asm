@@ -186,6 +186,7 @@ HandlePokedexListMenu:
 	hlcoord 16, 10 ; CHS (was 13, 10)
 	ld de, PokedexMenuItemsText
 	call PlaceString
+	callfar DFSStaticizePokedex ; CHS: the labels and the side menu leave the DFS cache
 ; find the highest pokedex number among the pokemon the player has seen
 	ld hl, wPokedexSeenEnd - 1
 	ld b, (wPokedexSeenEnd - wPokedexSeen) * 8 + 1
@@ -571,8 +572,8 @@ ShowPokedexDataInternal:
 	ret
 
 HeightWeightText:
-	db   "身高　　　<?><?><?>ｍ"
-	next "体重　　　<?><?><?>ｋｇ@"
+	db   "身高　　<?><?><?>ｍ"
+	next "体重　　<?><?><?>ｋｇ@"
 
 PokeText:
 	db "#@"

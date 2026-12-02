@@ -1,29 +1,35 @@
 ; CHS: DFSStaticize (after pokeredCHS's): a screen with more Chinese than the
 ; DFS cache holds (54 entries) moves glyph tiles of a part that stays put out
-; of the cache. Their tiles are copied to the text box tiles $60-$78 (the
-; Ａ-Ｍ letters, small kana, quotes and dots of font_extra, which such a screen
-; does not show; $6d, the colon of the play time, is kept) and the tilemap
-; points to the copies, so the cache entries are free again (the DFS marks as
-; used only the entries whose tiles are in wTileMap). The save prompt needs no
+; of the cache. Their tiles are copied to tiles the screen does not show and
+; the tilemap points to the copies, so the cache entries are free again (the
+; DFS marks as used only the entries whose tiles are in wTileMap):
+; - the save prompt: the text box tiles $60-$78 (the Ａ-Ｍ letters, small kana,
+;   quotes and dots of font_extra; $6d, the colon of the play time, is kept)
+; - the Pokédex: the map tiles $31-$5f ($00-$30 hold the front picture of the
+;   data page); leaving the Pokédex reloads the map (ReloadMapData) The save prompt needs no
 ; restoring of its own (as in pokeredCHS): closing the start menu calls
 ; LoadTextBoxTilePatterns, and the screens it opens meanwhile do not show
 ; these tiles.
 
 DEF DFS_STATIC_FIRST EQU $60
 DEF DFS_STATIC_LAST  EQU $78
-DEF DFS_STATIC_KEEP  EQU $6d ; ":" (PrintPlayTime)
+DEF DFS_STATIC_KEEP  EQU $6d ; ":" (PrintPlayTime), skipped in any range
+DEF DFS_DEX_STATIC_FIRST EQU $31
+DEF DFS_DEX_STATIC_LAST  EQU $5f
 
 DFSStaticize::
-; Move the DFS tiles of the b x c tilemap area at hl to the text box tiles
-; from a on. Returns a = the next free tile (DFS_STATIC_LAST + 1: all used,
-; the rest of the area keeps its DFS tiles).
+; Move the DFS tiles of the b x c tilemap area at hl to the tiles a to e.
+; Returns a = the next free tile (e + 1: all used, the rest of the area
+; keeps its DFS tiles).
 .row
 	push bc
 	push hl
 .col
-	cp DFS_STATIC_LAST + 1
-	jr nc, .full
 	ld d, a ; the next free tile
+	ld a, e
+	cp d
+	ld a, d
+	jr c, .full
 	ld a, [hl]
 	cp DFS_TILE_STATIC
 	jr nc, .next ; a font tile that is not cached
@@ -102,6 +108,7 @@ DFSStaticizeSaveInfo::
 ; whole entry (as pokeredCHS does); then 宝可梦图鉴 … 只 and 持有徽章 … 枚
 ; (tile rows 5-6 and 3-4) while tiles are left.
 	ld a, DFS_STATIC_FIRST
+	ld e, DFS_STATIC_LAST
 	hlcoord 12, 10
 	lb bc, 2, 8
 	call DFSStaticize
@@ -110,4 +117,22 @@ DFSStaticizeSaveInfo::
 	call DFSStaticize
 	hlcoord 6, 3
 	lb bc, 2, 13
+	jp DFSStaticize
+
+DFSStaticizePokedex::
+; The Pokédex list (HandlePokedexListMenu): its labels and side menu, so that
+; the list's names have the cache to themselves (as pokeredCHS does).
+	ld a, DFS_DEX_STATIC_FIRST
+	ld e, DFS_DEX_STATIC_LAST
+	hlcoord 1, 0 ; 目录
+	lb bc, 2, 3
+	call DFSStaticize
+	hlcoord 15, 1 ; 发现
+	lb bc, 2, 3
+	call DFSStaticize
+	hlcoord 15, 4 ; 捉到
+	lb bc, 2, 3
+	call DFSStaticize
+	hlcoord 16, 9 ; 资料 叫声 分布 退出
+	lb bc, 8, 3
 	jp DFSStaticize
