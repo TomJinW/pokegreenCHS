@@ -18,6 +18,15 @@ SECTION "Item Names", ROMX
 INCLUDE "data/items/names.asm"
 INCLUDE "data/text/unused_names.asm"
 
+; CHS: the Pokédex texts, too long for the Pokédex bank
+SECTION "Pokedex Text", ROMX
+PlaceDexText::
+; de = the text (in this section)
+	hlcoord 1, 11
+	jp PlaceString
+
+INCLUDE "data/pokemon/dex_text.asm"
+
 ; The last byte of bank $7F: the ROM is 2 MB (128 banks), the most an MBC3 maps.
 SECTION "ROM Size", ROMX[$7FFF], BANK[$7F]
 	db $ff

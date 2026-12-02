@@ -533,9 +533,14 @@ ShowPokedexDataInternal:
 	pop af
 	ldh [hDexWeight], a ; restore original value of [hDexWeight]
 	pop de
-	inc de ; de = address of pokedex description text
-	hlcoord 1, 11
-	call PlaceString ; print pokedex description text
+	inc de ; de = address of the pointer to the pokedex description text
+	ld a, [de] ; CHS: the Chinese texts are far (data/pokemon/dex_text.asm)
+	ld l, a
+	inc de
+	ld a, [de]
+	ld d, a
+	ld e, l
+	callfar PlaceDexText ; print pokedex description text
 
 .displaySprite
 	call Delay3

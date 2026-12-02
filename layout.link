@@ -166,6 +166,8 @@ ROMX $23
 	"Map Header Pointers"
 	"Item Names"
 	"Chinese Pokemon Names"
+ROMX $2F
+	"Pokedex Text"
 ; CHS: the far texts (text.asm), one bank each as in pokered
 ROMX $24
 	"Text 1"

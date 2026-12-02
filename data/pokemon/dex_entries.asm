@@ -198,1215 +198,913 @@ PokedexEntryPointers:
 ; text entry
 
 RhydonDexEntry:
-	db "ドリル@"
+	db "钻锥@"
 	db 19
 	dw 1200
-	db   "しんかして　うしろあし　だけで"
-	next "たつようになった<。>ツノで　つかれると"
-	next "がんせきにも　あながあいてしまう<。>@"
+	dw _RhydonDexEntry ; CHS: the text is far (PlaceDexText)
 
 KangaskhanDexEntry:
-	db "おやこ@"
+	db "亲子@"
 	db 22
 	dw 800
-	db   "メスは　おなかの　ふくろに"
-	next "こどもを　いれて　そだてる<。>"
-	next "れんぞくパンチ　こうげきが　とくい<。>@"
+	dw _KangaskhanDexEntry ; CHS: the text is far (PlaceDexText)
 
 NidoranMDexEntry:
-	db "どくばり@"
+	db "毒针@"
 	db 5
 	dw 90
-	db   "みみが　おおきく　とおくの　おとを"
-	next "きくとき　はばたくように　うごく<。>"
-	next "おこると　どくばりを　だす<。>@"
+	dw _NidoranMDexEntry ; CHS: the text is far (PlaceDexText)
 
 ClefairyDexEntry:
-	db "ようせい@"
+	db "妖精@"
 	db 6
 	dw 75
-	db   "あいくるしい　すがたから"
-	next "ペットように　にんきが　ある<。>"
-	next "ただし　なかなか　みつけられない<。>@"
+	dw _ClefairyDexEntry ; CHS: the text is far (PlaceDexText)
 
 SpearowDexEntry:
-	db "ことり@"
+	db "小鸟@"
 	db 3
 	dw 20
-	db   "いそがしく　あちこちを　とびまわる<。>"
-	next "たいりょくは　すくないが"
-	next "オウムがえしを　つかうと　てごわい<。>@"
+	dw _SpearowDexEntry ; CHS: the text is far (PlaceDexText)
 
 VoltorbDexEntry:
-	db "ボール@"
+	db "球@"
 	db 5
 	dw 104
-	db   "しょうたい　ふめいの　いきもの<。>"
-	next "いやなおとを　だしたり　とつぜん"
-	next "じばくする　ことも　あるという<。>@"
+	dw _VoltorbDexEntry ; CHS: the text is far (PlaceDexText)
 
 NidokingDexEntry:
-	db "ドリル@"
+	db "钻锥@"
 	db 14
 	dw 620
-	db   "いしのように　かたい　ひふと"
-	next "ながく　のびた　ツノが　とくちょう<。>"
-	next "ツノには　どくもあるので　ちゅうい<。>@"
+	dw _NidokingDexEntry ; CHS: the text is far (PlaceDexText)
 
 SlowbroDexEntry:
-	db "やどかり@"
+	db "寄居蟹@"
 	db 16
 	dw 785
-	db   "ヤドンが　うみへ　エサを"
-	next "とりにいったとき　シェルダーに"
-	next "しっぽをかまれ　ヤドランになった<。>@"
+	dw _SlowbroDexEntry ; CHS: the text is far (PlaceDexText)
 
 IvysaurDexEntry:
-	db "たね@"
+	db "种子@"
 	db 10
 	dw 130
-	db   "つぼみが　せなかに　ついていて"
-	next "ようぶんを　きゅうしゅうしていくと"
-	next "おおきな　はなが　さくという<。>@"
+	dw _IvysaurDexEntry ; CHS: the text is far (PlaceDexText)
 
 ExeggutorDexEntry:
-	db "やしのみ@"
+	db "椰子@"
 	db 20
 	dw 1200
-	db   "あるく　ねったいうりん　とよばれる<。>"
-	next "みの　ひとつひとつに　かおがあって"
-	next "それぞれ　いしを　もっている<。>@"
+	dw _ExeggutorDexEntry ; CHS: the text is far (PlaceDexText)
 
 LickitungDexEntry:
-	db "なめまわし@"
+	db "舔舔@"
 	db 12
 	dw 655
-	db   "したが　しんちょうの　２ばいもある<。>"
-	next "エサをとったり　こうげきをしたりと"
-	next "まるで　てのように　うごかせる<。>@"
+	dw _LickitungDexEntry ; CHS: the text is far (PlaceDexText)
 
 ExeggcuteDexEntry:
-	db "たまご@"
+	db "蛋@"
 	db 4
 	dw 25
-	db   "なにかの　たまごの　ようだが"
-	next "じつは　しょくぶつの　タネにちかい"
-	next "いきもの　であることが　わかった<。>@"
+	dw _ExeggcuteDexEntry ; CHS: the text is far (PlaceDexText)
 
 GrimerDexEntry:
-	db "ヘドロ@"
+	db "污泥@"
 	db 9
 	dw 300
-	db   "つきからの　エックスせんをあびた"
-	next "ヘドロが　ベトベターにへんかした<。>"
-	next "きたないモノが　だいこうぶつ<。>@"
+	dw _GrimerDexEntry ; CHS: the text is far (PlaceDexText)
 
 GengarDexEntry:
-	db "シャドー@"
+	db "影子@"
 	db 15
 	dw 405
-	db   "やまで　そうなんしたとき"
-	next "いのちをうばいに　くらやみから"
-	next "あらわれることが　あるという<。>@"
+	dw _GengarDexEntry ; CHS: the text is far (PlaceDexText)
 
 NidoranFDexEntry:
-	db "どくばり@"
+	db "毒针@"
 	db 4
 	dw 70
-	db   "ちいさくても　どくばりの　いりょくは"
-	next "きょうれつで　ちゅういが　ひつよう<。>"
-	next "メスのほうが　つのが　ちいさい<。>@"
+	dw _NidoranFDexEntry ; CHS: the text is far (PlaceDexText)
 
 NidoqueenDexEntry:
-	db "ドリル@"
+	db "钻锥@"
 	db 13
 	dw 60 ; BUG, should be 600
-	db   "かたくて　はりのような　ウロコが"
-	next "からだを　おおっている<。>"
-	next "こうふんすると　はりが　さかだつ<。>@"
+	dw _NidoqueenDexEntry ; CHS: the text is far (PlaceDexText)
 
 CuboneDexEntry:
-	db "こどく@"
+	db "孤独@"
 	db 4
 	dw 65
-	db   "しにわかれた　ははおやの　ほねを"
-	next "あたまに　かぶっている<。>さびしいとき"
-	next "おおごえで　なくという<。>@"
+	dw _CuboneDexEntry ; CHS: the text is far (PlaceDexText)
 
 RhyhornDexEntry:
-	db "とげとげ@"
+	db "尖尖@"
 	db 10
 	dw 1150
-	db   "あたまは　わるいが　ちからが　つよく"
-	next "こうそうビルも　たいあたりで"
-	next "コナゴナに　ふんさいする<。>@"
+	dw _RhyhornDexEntry ; CHS: the text is far (PlaceDexText)
 
 LaprasDexEntry:
-	db "のりもの@"
+	db "乘载@"
 	db 25
 	dw 2200
-	db   "ひとのことばを　りかいする　たかい"
-	next "ちのうをもつ<。>うみの　うえを"
-	next "ひとをのせて　すすむのが　すき<。>@"
+	dw _LaprasDexEntry ; CHS: the text is far (PlaceDexText)
 
 ArcanineDexEntry:
-	db "でんせつ@"
+	db "传说@"
 	db 19
 	dw 1550
-	db   "ちゅうごくの　いいつたえにある"
-	next "でんせつの　ポケモン<。>ものすごい"
-	next "スピードで　はしるという<。>@"
+	dw _ArcanineDexEntry ; CHS: the text is far (PlaceDexText)
 
 MewDexEntry:
-	db "しんしゅ@"
+	db "新种@"
 	db 4
 	dw 40
-	db   "みなみアメリカに　せいそくする"
-	next "ぜつめつしたはずの　#<。>"
-	next "ちのうがたかく　なんでも　おぼえる<。>@"
+	dw _MewDexEntry ; CHS: the text is far (PlaceDexText)
 
 GyaradosDexEntry:
-	db "きょうあく@"
+	db "凶恶@"
 	db 65
 	dw 2350
-	db   "ひじょうに　きょうぼうな　せいかく<。>"
-	next "くちからだす　はかいこうせんは"
-	next "すべてのものを　やきつくす<。>@"
+	dw _GyaradosDexEntry ; CHS: the text is far (PlaceDexText)
 
 ShellderDexEntry:
-	db "２まいがい@"
+	db "双壳贝@"
 	db 3
 	dw 40
-	db   "ダイヤモンドよりも　かたいカラに"
-	next "おおわれている<。>しかし　なかは"
-	next "いがいと　やわらかい<。>@"
+	dw _ShellderDexEntry ; CHS: the text is far (PlaceDexText)
 
 TentacoolDexEntry:
-	db "くらげ@"
+	db "水母@"
 	db 9
 	dw 455
-	db   "すいしょうの　ように　すきとおった"
-	next "めだまから　ふしぎな　ひかりの"
-	next "ビームを　はっしゃする<。>@"
+	dw _TentacoolDexEntry ; CHS: the text is far (PlaceDexText)
 
 GastlyDexEntry:
-	db "ガスじょう@"
+	db "气体状@"
 	db 13
 	dw 1
-	db   "うすい　ガスじょうの　せいめいたい<。>"
-	next "ガスに　つつまれると"
-	next "インドぞうも　２びょうで　たおれる<。>@"
+	dw _GastlyDexEntry ; CHS: the text is far (PlaceDexText)
 
 ScytherDexEntry:
-	db "かまきり@"
+	db "螳螂@"
 	db 15
 	dw 560
-	db   "するどいカマで　えものを　きりさき"
-	next "いきのねを　とめる<。>ごくまれに"
-	next "ハネをつかって　とぶ<。>@"
+	dw _ScytherDexEntry ; CHS: the text is far (PlaceDexText)
 
 StaryuDexEntry:
-	db "ほしがた@"
+	db "星形@"
 	db 8
 	dw 345
-	db   "うみべに　おおく　あらわれ"
-	next "よるになると　ちゅうしんが"
-	next "あかく　てんめつする<。>@"
+	dw _StaryuDexEntry ; CHS: the text is far (PlaceDexText)
 
 BlastoiseDexEntry:
-	db "こうら@"
+	db "甲壳@"
 	db 16
 	dw 855
-	db   "からだが　おもたく　のしかかって"
-	next "あいてを　きぜつさせる<。>"
-	next "ピンチの　ときは　カラに　かくれる<。>@"
+	dw _BlastoiseDexEntry ; CHS: the text is far (PlaceDexText)
 
 PinsirDexEntry:
-	db "くわがた@"
+	db "锹形虫@"
 	db 15
 	dw 550
-	db   "２ほんの　ながい　ツノは　パワフル<。>"
-	next "いちど　はさまれて　しまったら"
-	next "ちぎれるまで　はなさない<。>@"
+	dw _PinsirDexEntry ; CHS: the text is far (PlaceDexText)
 
 TangelaDexEntry:
-	db "ツルじょう@"
+	db "藤蔓状@"
 	db 10
 	dw 350
-	db   "ブルーの　つるしょくぶつが"
-	next "からみあい　しょうたいは　みえない<。>"
-	next "ちかずくものに　からみついてくる<。>@"
+	dw _TangelaDexEntry ; CHS: the text is far (PlaceDexText)
 
 GrowlitheDexEntry:
-	db "こいぬ@"
+	db "小狗@"
 	db 7
 	dw 190
-	db   "ひとなつこく　せいじつな　せいかく<。>"
-	next "てきには　ほえて　かみつき"
-	next "おいはらおう　とする<。>@"
+	dw _GrowlitheDexEntry ; CHS: the text is far (PlaceDexText)
 
 OnixDexEntry:
-	db "いわへび@"
+	db "岩蛇@"
 	db 88
 	dw 2100
-	db   "ふだんは　つちのなかに　すんでいる<。>"
-	next "ちちゅうを　じそく　８０キロで"
-	next "ほりながら　エサを　さがす<。>@"
+	dw _OnixDexEntry ; CHS: the text is far (PlaceDexText)
 
 FearowDexEntry:
-	db "くちばし@"
+	db "鸟嘴@"
 	db 12
 	dw 380
-	db   "おおきな　つばさで　おおぞらを"
-	next "とびつづけることが　できる<。>"
-	next "１にち　おりなくても　だいじょうぶ<。>@"
+	dw _FearowDexEntry ; CHS: the text is far (PlaceDexText)
 
 PidgeyDexEntry:
-	db "ことり@"
+	db "小鸟@"
 	db 3
 	dw 18
-	db   "たたかいは　すきではない<。>"
-	next "くさむらの　なかに　かくれて"
-	next "ちいさい　むしなどを　とらえる<。>@"
+	dw _PidgeyDexEntry ; CHS: the text is far (PlaceDexText)
 
 SlowpokeDexEntry:
-	db "まぬけ@"
+	db "憨憨@"
 	db 12
 	dw 360
-	db   "いつも　ボーッとしていて　なにを"
-	next "かんがえているか　わからない<。>"
-	next "しっぽで　エサを　つるのが　とくい<。>@"
+	dw _SlowpokeDexEntry ; CHS: the text is far (PlaceDexText)
 
 KadabraDexEntry:
-	db "ねんりき@"
+	db "念力@"
 	db 13
 	dw 565
-	db   "あるあさのこと<。>　ちょうのうりょく"
-	next "しょうねんが　ベットから　めざめると"
-	next "ユンゲラーに　へんしん　していた<。>@"
+	dw _KadabraDexEntry ; CHS: the text is far (PlaceDexText)
 
 GravelerDexEntry:
-	db "がんせき@"
+	db "岩石@"
 	db 10
 	dw 1050
-	db   "やまのなかの　さかみちを"
-	next "あるいていると　ゴローンが"
-	next "ころがって　くることが　ある<。>@"
+	dw _GravelerDexEntry ; CHS: the text is far (PlaceDexText)
 
 ChanseyDexEntry:
-	db "たまご@"
+	db "蛋@"
 	db 11
 	dw 346
-	db   "１にちに　いくつか　たまごを　うむ<。>"
-	next "その　たまごは　えいよう　まんてんで"
-	next "ものすごく　おいしい　らしい<。>@"
+	dw _ChanseyDexEntry ; CHS: the text is far (PlaceDexText)
 
 MachokeDexEntry:
-	db "かいりき@"
+	db "怪力@"
 	db 15
 	dw 705
-	db   "つかれることのない　きょうじんな"
-	next "にくたいを　もつ<。>おもい　にもつの"
-	next "うんぱんなどの　しごとを　てつだう<。>@"
+	dw _MachokeDexEntry ; CHS: the text is far (PlaceDexText)
 
 MrMimeDexEntry:
-	db "バリアー@"
+	db "屏障@"
 	db 13
 	dw 545
-	db   "ひとを　しんじこませるのが　うまい<。>"
-	next "パントマイムで　つくったカベが"
-	next "ほんとうに　あらわれるという<。>@"
+	dw _MrMimeDexEntry ; CHS: the text is far (PlaceDexText)
 
 HitmonleeDexEntry:
-	db "キック@"
+	db "踢腿@"
 	db 15
 	dw 498
-	db   "あしが　じゆうに　のびちぢみして"
-	next "とおく　はなれている　ばあいでも"
-	next "あいてを　けりあげることが　できる<。>@"
+	dw _HitmonleeDexEntry ; CHS: the text is far (PlaceDexText)
 
 HitmonchanDexEntry:
-	db "パンチ@"
+	db "拳击@"
 	db 14
 	dw 502
-	db   "プロボクサーの　たましいが"
-	next "のりうつっている<。>パンチのスピードは"
-	next "しんかんせんよりも　はやい<。>@"
+	dw _HitmonchanDexEntry ; CHS: the text is far (PlaceDexText)
 
 ArbokDexEntry:
-	db "コブラ@"
+	db "眼镜蛇@"
 	db 35
 	dw 650
-	db   "おなかの　もようが　こわいかおに"
-	next "みえる<。>よわいてきは　そのもようを"
-	next "みただけで　にげだしてしまう<。>@"
+	dw _ArbokDexEntry ; CHS: the text is far (PlaceDexText)
 
 ParasectDexEntry:
-	db "きのこ@"
+	db "蘑菇@"
 	db 10
 	dw 295
-	db   "キノコの　カサから　どくほうしを"
-	next "まきちらす<。>しかし　ちゅうごくでは"
-	next "このほうしを　かんぽうやくに　する<。>@"
+	dw _ParasectDexEntry ; CHS: the text is far (PlaceDexText)
 
 PsyduckDexEntry:
-	db "あひる@"
+	db "鸭@"
 	db 8
 	dw 196
-	db   "いつも　ずつうに　なやまされている<。>"
-	next "この　ずつうが　はげしくなると"
-	next "ふしぎな　ちからを　つかいはじめる<。>@"
+	dw _PsyduckDexEntry ; CHS: the text is far (PlaceDexText)
 
 DrowzeeDexEntry:
-	db "さいみん@"
+	db "催眠@"
 	db 10
 	dw 324
-	db   "ユメを　たべるという　でんせつの　"
-	next "いきもの　バクの　しそん<。>"
-	next "さいみんじゅつが　とくいだ<。>@"
+	dw _DrowzeeDexEntry ; CHS: the text is far (PlaceDexText)
 
 GolemDexEntry:
-	db "メガトン@"
+	db "重量级@"
 	db 14
 	dw 3000
-	db   "がんばんのような　かたい　カラで"
-	next "おおわれている<。>１ねんに　１かい"
-	next "だっぴして　おおきくなる<。>@"
+	dw _GolemDexEntry ; CHS: the text is far (PlaceDexText)
 
 MagmarDexEntry:
-	db "ひふき@"
+	db "吐火@"
 	db 13
 	dw 445
-	db   "かざんの　かこうちかくで"
-	next "みつかった<。>くちから　ほのおをはく<。>"
-	next "たいおんは　１２００ど　もある<。>@"
+	dw _MagmarDexEntry ; CHS: the text is far (PlaceDexText)
 
 ElectabuzzDexEntry:
-	db "でんげき@"
+	db "电击@"
 	db 11
 	dw 300
-	db   "つよい　でんきが　だいこうぶつで"
-	next "おおきな　はつでんしょ　などに　"
-	next "しばしば　あらわれる<。>@"
+	dw _ElectabuzzDexEntry ; CHS: the text is far (PlaceDexText)
 
 MagnetonDexEntry:
-	db "じしゃく@"
+	db "磁铁@"
 	db 10
 	dw 600
-	db   "ふくすうの　コイルが　れんけつして"
-	next "きょうりょくな　じりょくせんと"
-	next "こうでんあつを　ほうしゃする<。>@"
+	dw _MagnetonDexEntry ; CHS: the text is far (PlaceDexText)
 
 KoffingDexEntry:
-	db "どくガス@"
+	db "毒气@"
 	db 6
 	dw 10
-	db   "うすい　バルーンじょうの　からだに"
-	next "もうどくの　ガスが　つまっている<。>"
-	next "ちかくにくると　くさい<。>@"
+	dw _KoffingDexEntry ; CHS: the text is far (PlaceDexText)
 
 MankeyDexEntry:
-	db "ぶたざる@"
+	db "猪猴@"
 	db 5
 	dw 280
-	db   "みのこなしが　かるく　きょうぼうな"
-	next "せいかく<。>おこって　あばれると"
-	next "てが　つけられなくなる<。>@"
+	dw _MankeyDexEntry ; CHS: the text is far (PlaceDexText)
 
 SeelDexEntry:
-	db "あしか@"
+	db "海狮@"
 	db 11
 	dw 900
-	db   "みずいろの　たいもうに　おおわれた"
-	next "ひふは　ぶあつくて　じょうぶ<。>"
-	next "れいか４０ど　でも　かつどうできる<。>@"
+	dw _SeelDexEntry ; CHS: the text is far (PlaceDexText)
 
 DiglettDexEntry:
-	db "もぐら@"
+	db "鼹鼠@"
 	db 2
 	dw 8
-	db   "ちちゅうの　あさいところを　いどう<。>"
-	next "ほりすすんだあとは　じめんが"
-	next "もりあがっているので　すぐわかる<。>@"
+	dw _DiglettDexEntry ; CHS: the text is far (PlaceDexText)
 
 TaurosDexEntry:
-	db "あばれうし@"
+	db "暴牛@"
 	db 14
 	dw 884
-	db   "たいあたりしてくるとき"
-	next "２ほんの　しっぽで　じぶんの"
-	next "からだを　ピシピシと　たたく<。>@"
+	dw _TaurosDexEntry ; CHS: the text is far (PlaceDexText)
 
 FarfetchdDexEntry:
-	db "かるがも@"
+	db "黄嘴鸭@"
 	db 8
 	dw 150
-	db   "じぶんの　すを　つくるための"
-	next "しょくぶつの　クキを　いっぽん"
-	next "いつも　もって　あるいている<。>@"
+	dw _FarfetchdDexEntry ; CHS: the text is far (PlaceDexText)
 
 VenonatDexEntry:
-	db "こんちゅう@"
+	db "昆虫@"
 	db 10
 	dw 300
-	db   "くらやみでも　めが　レーダーの"
-	next "やくわりをして　かつどうできる<。>"
-	next "めから　ビームを　はっしゃする<。>@"
+	dw _VenonatDexEntry ; CHS: the text is far (PlaceDexText)
 
 DragoniteDexEntry:
-	db "ドラゴン@"
+	db "龙@"
 	db 22
 	dw 2100
-	db   "おおきな　たいかくで　そらを　とぶ<。>"
-	next "ちきゅうを　やく１６じかんで"
-	next "１しゅう　してしまう<。>@"
+	dw _DragoniteDexEntry ; CHS: the text is far (PlaceDexText)
 
 DoduoDexEntry:
-	db "ふたごどり@"
+	db "两头鸟@"
 	db 14
 	dw 392
-	db   "とつぜんへんいで　みつかった"
-	next "ふたつの　あたまを　もつ　ポケモン<。>"
-	next "じそく　１００キロで　はしる<。>@"
+	dw _DoduoDexEntry ; CHS: the text is far (PlaceDexText)
 
 PoliwagDexEntry:
-	db "おたま@"
+	db "蝌蚪@"
 	db 6
 	dw 124
-	db   "スベスベした　くろいひふは　うすく"
-	next "しめっている<。>ないぞうの　いちぶが"
-	next "すけて　うずまきじょうに　みえる<。>@"
+	dw _PoliwagDexEntry ; CHS: the text is far (PlaceDexText)
 
 JynxDexEntry:
-	db "ひとがた@"
+	db "人形@"
 	db 14
 	dw 406
-	db   "にんげんのような　ことばを　はなすが"
-	next "まだ　なにをいっているか　ふめいで"
-	next "げんざい　けんきゅうされている<。>@"
+	dw _JynxDexEntry ; CHS: the text is far (PlaceDexText)
 
 MoltresDexEntry:
-	db "かえん@"
+	db "火焰@"
 	db 20
 	dw 600
-	db   "でんせつの　とりポケモンの　ひとつ<。>"
-	next "オレンジいろの　もえるようなハネが"
-	next "みるものを　あっとうする<。>@"
+	dw _MoltresDexEntry ; CHS: the text is far (PlaceDexText)
 
 ArticunoDexEntry:
-	db "れいとう@"
+	db "冰冻@"
 	db 17
 	dw 554
-	db   "でんせつの　とりポケモンの　ひとつ<。>"
-	next "ながい　しっぽが　たなびいて"
-	next "とんでいく　すがたは　すばらしい<。>@"
+	dw _ArticunoDexEntry ; CHS: the text is far (PlaceDexText)
 
 ZapdosDexEntry:
-	db "でんげき@"
+	db "电击@"
 	db 16
 	dw 526
-	db   "でんせつの　とりポケモンの　ひとつ<。>"
-	next "とぶときに　バチバチと　なにかの"
-	next "はじけるような　おとがする<。>@"
+	dw _ZapdosDexEntry ; CHS: the text is far (PlaceDexText)
 
 DittoDexEntry:
-	db "へんしん@"
+	db "变身@"
 	db 3
 	dw 40
-	db   "からだの　さいぼうの　つくりを"
-	next "じぶんで　くみかえて　ほかの"
-	next "せいめいたいに　へんしんする<。>@"
+	dw _DittoDexEntry ; CHS: the text is far (PlaceDexText)
 
 MeowthDexEntry:
-	db "ばけねこ@"
+	db "妖怪猫@"
 	db 4
 	dw 42
-	db   "ひるまは　ねてばかりいる<。>"
-	next "よるになると　めが　かがやき"
-	next "なわばりを　あるきまわる<。>@"
+	dw _MeowthDexEntry ; CHS: the text is far (PlaceDexText)
 
 KrabbyDexEntry:
-	db "さわがに@"
+	db "清水蟹@"
 	db 4
 	dw 65
-	db   "うみの　ちかくで　みつかる<。>"
-	next "おおきな　ハサミは　もぎとっても"
-	next "あとから　また　はえてくる<。>@"
+	dw _KrabbyDexEntry ; CHS: the text is far (PlaceDexText)
 
 VulpixDexEntry:
-	db "きつね@"
+	db "狐狸@"
 	db 6
 	dw 99
-	db   "こどもだが　６ほんの　しっぽが"
-	next "うつくしい<。>せいちょうすると"
-	next "さらに　しっぽが　ふえる<。>@"
+	dw _VulpixDexEntry ; CHS: the text is far (PlaceDexText)
 
 NinetalesDexEntry:
-	db "きつね@"
+	db "狐狸@"
 	db 11
 	dw 199
-	db   "おうごんに　かがやく　たいもうと"
-	next "９ほんの　ながい　しっぽを　もつ<。>"
-	next "１０００ねんは　いきると　いわれる<。>@"
+	dw _NinetalesDexEntry ; CHS: the text is far (PlaceDexText)
 
 PikachuDexEntry:
-	db "ねずみ@"
+	db "鼠@"
 	db 4
 	dw 60
-	db   "ほっぺたの　りょうがわに"
-	next "ちいさい　でんきぶくろを　もつ<。>"
-	next "ピンチのときに　ほうでんする<。>@"
+	dw _PikachuDexEntry ; CHS: the text is far (PlaceDexText)
 
 RaichuDexEntry:
-	db "ねずみ@"
+	db "鼠@"
 	db 8
 	dw 300
-	db   "でんげきは　１０まんボルトに"
-	next "たっすることもあり　ヘタにさわると"
-	next "インドぞうでも　きぜつする<。>@"
+	dw _RaichuDexEntry ; CHS: the text is far (PlaceDexText)
 
 DratiniDexEntry:
-	db "ドラゴン@"
+	db "龙@"
 	db 18
 	dw 33
-	db   "こどもでも　しんちょうは"
-	next "２メートル　いじょう<。>だっぴを"
-	next "くりかえして　おおきくなる<。>@"
+	dw _DratiniDexEntry ; CHS: the text is far (PlaceDexText)
 
 DragonairDexEntry:
-	db "ドラゴン@"
+	db "龙@"
 	db 40
 	dw 165
-	db   "うみや　みずうみなどに　すむという<。>"
-	next "はねをもたないが　たまに　そらを"
-	next "とぶ　すがたが　もくげきされる<。>@"
+	dw _DragonairDexEntry ; CHS: the text is far (PlaceDexText)
 
 KabutoDexEntry:
-	db "こうら@"
+	db "甲壳@"
 	db 5
 	dw 115
-	db   "こだい　せいぶつの　かせきから"
-	next "さいせいしたポケモン<。>"
-	next "かたい　カラで　みを　まもっている<。>@"
+	dw _KabutoDexEntry ; CHS: the text is far (PlaceDexText)
 
 KabutopsDexEntry:
-	db "こうら@"
+	db "甲壳@"
 	db 13
 	dw 405
-	db   "すいちゅうを　じゆうに　およぎ"
-	next "するどい　カマで　えものを　とらえ"
-	next "たいえきを　すいとってしまう<。>@"
+	dw _KabutopsDexEntry ; CHS: the text is far (PlaceDexText)
 
 HorseaDexEntry:
-	db "ドラゴン@"
+	db "龙@"
 	db 4
 	dw 80
-	db   "ぜんまいのように　クルクルまかれた"
-	next "しっぽで　からだの　バランスをとる<。>"
-	next "くちから　スミを　はくことが　ある<。>@"
+	dw _HorseaDexEntry ; CHS: the text is far (PlaceDexText)
 
 SeadraDexEntry:
-	db "ドラゴン@"
+	db "龙@"
 	db 12
 	dw 250
-	db   "うかつに　さわろうとすると"
-	next "からだじゅうに　はえる　トゲに"
-	next "さされて　きぜつすることも　ある<。>@"
+	dw _SeadraDexEntry ; CHS: the text is far (PlaceDexText)
 
 SandshrewDexEntry:
-	db "ねずみ@"
+	db "鼠@"
 	db 6
 	dw 120
-	db   "じめんに　あなを　ほって　すむ<。>"
-	next "じぶんに　きけんが　せまると"
-	next "まるくなって　みを　まもる<。>@"
+	dw _SandshrewDexEntry ; CHS: the text is far (PlaceDexText)
 
 SandslashDexEntry:
-	db "ねずみ@"
+	db "鼠@"
 	db 10
 	dw 295
-	db   "すばしっこく　はしり　まわり"
-	next "せなかの　ハリと　するどい　ツメの"
-	next "こうげきが　とくい<。>@"
+	dw _SandslashDexEntry ; CHS: the text is far (PlaceDexText)
 
 OmanyteDexEntry:
-	db "うずまき@"
+	db "漩涡@"
 	db 4
 	dw 75
-	db   "おおむかし　うみに　すんでいた"
-	next "こだい　ポケモン<。>１０ぽんの　あしを"
-	next "くねらせて　およぐ<。>@"
+	dw _OmanyteDexEntry ; CHS: the text is far (PlaceDexText)
 
 OmastarDexEntry:
-	db "うずまき@"
+	db "漩涡@"
 	db 10
 	dw 350
-	db   "しょくしゅが　てあしの　ように"
-	next "はったつ　してる<。>しがみつくと"
-	next "どうじに　かみついて　くる<。>@"
+	dw _OmastarDexEntry ; CHS: the text is far (PlaceDexText)
 
 JigglypuffDexEntry:
-	db "ふうせん@"
+	db "气球@"
 	db 5
 	dw 55
-	db   "まるくて　おおきい　ひとみで"
-	next "さそいこみ　ここちよい　うたを"
-	next "うたい　あいてを　ねむらせる<。>@"
+	dw _JigglypuffDexEntry ; CHS: the text is far (PlaceDexText)
 
 WigglytuffDexEntry:
-	db "ふうせん@"
+	db "气球@"
 	db 10
 	dw 120
-	db   "キメ　こまかく　しなやかな"
-	next "たいもうは　うっとりするほど<。>"
-	next "けがわは　こうきゅうひんだ<。>@"
+	dw _WigglytuffDexEntry ; CHS: the text is far (PlaceDexText)
 
 EeveeDexEntry:
-	db "しんか@"
+	db "进化@"
 	db 3
 	dw 65
-	db   "３しゅるいの　ポケモンに"
-	next "しんかする　かのうせいを　もつ"
-	next "めずらしい　ポケモンだ<。>@"
+	dw _EeveeDexEntry ; CHS: the text is far (PlaceDexText)
 
 FlareonDexEntry:
-	db "ほのお@"
+	db "火@"
 	db 9
 	dw 250
-	db   "たいないに　ほのおぶくろが　あり"
-	next "ふかく　いきを　すいこんだあと"
-	next "１７００ど　の　ひを　はく<。>@"
+	dw _FlareonDexEntry ; CHS: the text is far (PlaceDexText)
 
 JolteonDexEntry:
-	db "かみなり@"
+	db "雷@"
 	db 8
 	dw 245
-	db   "おこったり　おどろいたりすると"
-	next "ぜんしんの　けが　はりの　ように"
-	next "さかだって　あいてを　つらぬく<。>@"
+	dw _JolteonDexEntry ; CHS: the text is far (PlaceDexText)
 
 VaporeonDexEntry:
-	db "あわはき@"
+	db "吐泡@"
 	db 10
 	dw 290
-	db   "からだの　さいぼうの　つくりが"
-	next "みずの　ぶんしと　にている<。>"
-	next "みずに　とけると　みえなくなる<。>@"
+	dw _VaporeonDexEntry ; CHS: the text is far (PlaceDexText)
 
 MachopDexEntry:
-	db "かいりき@"
+	db "怪力@"
 	db 8
 	dw 195
-	db   "ぜんしんが　きんにくに　なっており"
-	next "こどもほどの　おおきさしかないのに"
-	next "おとな　１００にんを　なげとばせる<。>@"
+	dw _MachopDexEntry ; CHS: the text is far (PlaceDexText)
 
 ZubatDexEntry:
-	db "こうもり@"
+	db "蝙蝠@"
 	db 8
 	dw 75
-	db   "りょうほうの　めが　そんざいしない<。>"
-	next "くちから　ちょうおんぱを　だして"
-	next "くらやみを　とびまわる<。>@"
+	dw _ZubatDexEntry ; CHS: the text is far (PlaceDexText)
 
 EkansDexEntry:
-	db "へび@"
+	db "蛇@"
 	db 20
 	dw 69
-	db   "くさちなどに　おおく　せいそくする<。>"
-	next "したを　チロチロ　させて　まわりの"
-	next "きけんを　かんじとる<。>@"
+	dw _EkansDexEntry ; CHS: the text is far (PlaceDexText)
 
 ParasDexEntry:
-	db "きのこ@"
+	db "蘑菇@"
 	db 3
 	dw 54
-	db   "むしの　せなかに　はえているのは"
-	next "とうちゅうかそう　という　キノコ<。>"
-	next "そだつと　キノコも　おおきくなる<。>@"
+	dw _ParasDexEntry ; CHS: the text is far (PlaceDexText)
 
 PoliwhirlDexEntry:
-	db "おたま@"
+	db "蝌蚪@"
 	db 10
 	dw 200
-	db   "２ほんの　あしは　はったつしており　"
-	next "ちじょうで　くらせるのに　なぜか"
-	next "すいちゅう　せいかつが　すき<。>@"
+	dw _PoliwhirlDexEntry ; CHS: the text is far (PlaceDexText)
 
 PoliwrathDexEntry:
-	db "おたま@"
+	db "蝌蚪@"
 	db 13
 	dw 540
-	db   "およぎが　とくいで　クロールや"
-	next "バタフライが　できる<。>オリンピックの"
-	next "せんしゅも　かなわないほど　はやい<。>@"
+	dw _PoliwrathDexEntry ; CHS: the text is far (PlaceDexText)
 
 WeedleDexEntry:
-	db "けむし@"
+	db "毛毛虫@"
 	db 3
 	dw 32
-	db   "もりや　くさちに　おおく　せいそく<。>"
-	next "あたまの　さきに　５センチぐらいの"
-	next "ちいさく　するどい　どくばりをもつ<。>@"
+	dw _WeedleDexEntry ; CHS: the text is far (PlaceDexText)
 
 KakunaDexEntry:
-	db "さなぎ@"
+	db "蛹@"
 	db 6
 	dw 100
-	db   "おとなの　からだを　つくるための"
-	next "いちじてきな　じょうたい<。>"
-	next "じぶんでは　ほとんど　うごけない<。>@"
+	dw _KakunaDexEntry ; CHS: the text is far (PlaceDexText)
 
 BeedrillDexEntry:
-	db "どくばち@"
+	db "毒蜂@"
 	db 10
 	dw 295
-	db   "しゅうだんで　あらわれることもある<。>"
-	next "もうスピードで　とびまわり"
-	next "おしりの　どくばりで　さしまくる<。>@"
+	dw _BeedrillDexEntry ; CHS: the text is far (PlaceDexText)
 
 DodrioDexEntry:
-	db "みつごどり@"
+	db "三头鸟@"
 	db 18
 	dw 852
-	db   "めったに　みつからない　ちんしゅ<。>"
-	next "３つの　あたまは　よろこび　かなしみ"
-	next "いかりの　かんじょうを　あらわす<。>@"
+	dw _DodrioDexEntry ; CHS: the text is far (PlaceDexText)
 
 PrimeapeDexEntry:
-	db "ぶたざる@"
+	db "猪猴@"
 	db 10
 	dw 320
-	db   "いつも　もうれつに　おこっており"
-	next "にげても　にげても"
-	next "どこまでも　おいかけてくる<。>@"
+	dw _PrimeapeDexEntry ; CHS: the text is far (PlaceDexText)
 
 DugtrioDexEntry:
-	db "もぐら@"
+	db "鼹鼠@"
 	db 7
 	dw 333
-	db   "ちちゅうを　ほりすすんで"
-	next "あいてが　ゆだんしているところを"
-	next "べつの　ばしょから　こうげきする<。>@"
+	dw _DugtrioDexEntry ; CHS: the text is far (PlaceDexText)
 
 VenomothDexEntry:
-	db "どくが@"
+	db "毒蛾@"
 	db 15
 	dw 125
-	db   "はねに　りんぷんが　ついていて"
-	next "ヒラヒラと　はばたくたびに"
-	next "もうどくの　こなを　ばらまく<。>@"
+	dw _VenomothDexEntry ; CHS: the text is far (PlaceDexText)
 
 DewgongDexEntry:
-	db "あしか@"
+	db "海狮@"
 	db 17
 	dw 1200
-	db   "ぜんしんが　まっしろな　けで"
-	next "おおわれている<。>さむさに　つよく"
-	next "むしろ　さむいほど　げんきになる<。>@"
+	dw _DewgongDexEntry ; CHS: the text is far (PlaceDexText)
 
 CaterpieDexEntry:
-	db "いもむし@"
+	db "虫宝宝@"
 	db 3
 	dw 29
-	db   "みどりの　ひふに　おおわれている<。>"
-	next "だっぴして　せいちょうすると"
-	next "いとを　かけて　サナギに　かわる<。>@"
+	dw _CaterpieDexEntry ; CHS: the text is far (PlaceDexText)
 
 MetapodDexEntry:
-	db "さなぎ@"
+	db "蛹@"
 	db 7
 	dw 99
-	db   "かたい　カラに　つつまれているが"
-	next "なかみは　やわらかいので"
-	next "つよい　こうげきには　たえられない<。>@"
+	dw _MetapodDexEntry ; CHS: the text is far (PlaceDexText)
 
 ButterfreeDexEntry:
-	db "ちょうちょ@"
+	db "蝴蝶@"
 	db 11
 	dw 320
-	db   "ハネは　みずを　はじく　りんぷんに"
-	next "まもられている<。>あめの　ひでも"
-	next "そらを　とぶことが　できる<。>@"
+	dw _ButterfreeDexEntry ; CHS: the text is far (PlaceDexText)
 
 MachampDexEntry:
-	db "かいりき@"
+	db "怪力@"
 	db 16
 	dw 1300
-	db   "はったつした　４ほんの　うでは"
-	next "２びょうかんに　１０００ぱつの"
-	next "パンチを　くりだすことができる<。>@"
+	dw _MachampDexEntry ; CHS: the text is far (PlaceDexText)
 
 GolduckDexEntry:
-	db "あひる@"
+	db "鸭@"
 	db 17
 	dw 766
-	db   "てのひらが　みずかきに　なっていて"
-	next "およぐのが　とくい<。>みずうみなどで"
-	next "ゆうがな　すがたが　みかけられる<。>@"
+	dw _GolduckDexEntry ; CHS: the text is far (PlaceDexText)
 
 HypnoDexEntry:
-	db "さいみん@"
+	db "催眠@"
 	db 16
 	dw 756
-	db   "ふりこのようなものを　もちあるく<。>"
-	next "こどもに　さいみんじゅつを　かけて"
-	next "どこかへ　つれさるじけんが　あった<。>@"
+	dw _HypnoDexEntry ; CHS: the text is far (PlaceDexText)
 
 GolbatDexEntry:
-	db "こうもり@"
+	db "蝙蝠@"
 	db 16
 	dw 550
-	db   "するどいキバで　かみついて"
-	next "いちどに　３００シーシーの"
-	next "ちを　すいとってしまう<。>@"
+	dw _GolbatDexEntry ; CHS: the text is far (PlaceDexText)
 
 MewtwoDexEntry:
-	db "いでんし@"
+	db "基因@"
 	db 20
 	dw 1220
-	db   "けんきゅうの　ために　いでんしを"
-	next "どんどん　くみかえていった　けっか"
-	next "きょうぼうな　ポケモンに　なった<。>@"
+	dw _MewtwoDexEntry ; CHS: the text is far (PlaceDexText)
 
 SnorlaxDexEntry:
-	db "いねむり@"
+	db "瞌睡@"
 	db 21
 	dw 4600
-	db   "１にちに　たべものを　４００キロ"
-	next "たべないと　きが　すまない<。>"
-	next "たべおわると　ねむってしまう<。>@"
+	dw _SnorlaxDexEntry ; CHS: the text is far (PlaceDexText)
 
 MagikarpDexEntry:
-	db "さかな@"
+	db "鱼@"
 	db 9
 	dw 100
-	db   "ちからも　スピードも　ほとんどダメ<。>"
-	next "せかいで　いちばん　よわくて"
-	next "なさけない　ポケモンだ<。>@"
+	dw _MagikarpDexEntry ; CHS: the text is far (PlaceDexText)
 
 MukDexEntry:
-	db "ヘドロ@"
+	db "污泥@"
 	db 12
 	dw 300
-	db   "ふだんは　じめんに　まざっていて"
-	next "わからない<。>からだに　さわると"
-	next "もうどくに　おかされる<。>@"
+	dw _MukDexEntry ; CHS: the text is far (PlaceDexText)
 
 KinglerDexEntry:
-	db "はさみ@"
+	db "钳子@"
 	db 13
 	dw 600
-	db   "かたい　ハサミは　１まんばりきの"
-	next "パワーを　もっているが"
-	next "おおきすぎて　うごきが　にぶい<。>@"
+	dw _KinglerDexEntry ; CHS: the text is far (PlaceDexText)
 
 CloysterDexEntry:
-	db "２まいがい@"
+	db "双壳贝@"
 	db 15
 	dw 1325
-	db   "カラが　ひじょうに　かたく"
-	next "ナパームだんでも　こわせない<。>"
-	next "こうげきするときだけ　ひらく<。>@"
+	dw _CloysterDexEntry ; CHS: the text is far (PlaceDexText)
 
 ElectrodeDexEntry:
-	db "ボール@"
+	db "球@"
 	db 12
 	dw 666
-	db   "すこしの　しげきに　はんのうして"
-	next "ばくはつする<。>バクダンボールという"
-	next "あだなで　こわがられて　いる<。>@"
+	dw _ElectrodeDexEntry ; CHS: the text is far (PlaceDexText)
 
 ClefableDexEntry:
-	db "ようせい@"
+	db "妖精@"
 	db 13
 	dw 400
-	db   "みみが　よくて　１キロ　はなれた"
-	next "ところで　おとした　はりのおとを"
-	next "みごとに　ききわけられる<。>@"
+	dw _ClefableDexEntry ; CHS: the text is far (PlaceDexText)
 
 WeezingDexEntry:
-	db "どくガス@"
+	db "毒气@"
 	db 12
 	dw 95
-	db   "ごくまれに　とつぜんへんいで"
-	next "ふたごの　ちいさい　ドガースが"
-	next "れんけつしたまま　でることがある<。>@"
+	dw _WeezingDexEntry ; CHS: the text is far (PlaceDexText)
 
 PersianDexEntry:
-	db "シャムネコ@"
+	db "暹罗猫@"
 	db 10
 	dw 320
-	db   "きしょうが　はげしく　しっぽを"
-	next "まっすぐ　たてたら　よう　ちゅうい<。>"
-	next "とびかかって　かみつく　まえぶれだ<。>@"
+	dw _PersianDexEntry ; CHS: the text is far (PlaceDexText)
 
 MarowakDexEntry:
-	db "ほねずき@"
+	db "爱骨@"
 	db 10
 	dw 450
-	db   "からだも　ちいさく　もともと　"
-	next "よわかった<。>ホネを　つかうようになり"
-	next "せいかくが　きょうぼうか　した<。>@"
+	dw _MarowakDexEntry ; CHS: the text is far (PlaceDexText)
 
 HaunterDexEntry:
-	db "ガスじょう@"
+	db "气体状@"
 	db 16
 	dw 1
-	db   "くらやみで　だれもいないのに"
-	next "みられているような　きがしたら"
-	next "そこに　ゴーストが　いるのだ<。>@"
+	dw _HaunterDexEntry ; CHS: the text is far (PlaceDexText)
 
 AbraDexEntry:
-	db "ねんりき@"
+	db "念力@"
 	db 9
 	dw 195
-	db   "１にち　１８じかんは　ねている<。>"
-	next "ねむってる　あいだでも　さまざまな"
-	next "ちょうのうりょくを　つかう<。>@"
+	dw _AbraDexEntry ; CHS: the text is far (PlaceDexText)
 
 AlakazamDexEntry:
-	db "ねんりき@"
+	db "念力@"
 	db 15
 	dw 480
-	db   "ちからわざを　あまり　このまず"
-	next "ちょうのうりょくを　じざいに"
-	next "あやつって　あいてを　たおす<。>@"
+	dw _AlakazamDexEntry ; CHS: the text is far (PlaceDexText)
 
 PidgeottoDexEntry:
-	db "とり@"
+	db "鸟@"
 	db 11
 	dw 300
-	db   "あしの　ツメが　はったつしている<。>"
-	next "エサの　タマタマを　つかんで"
-	next "１００キロさきの　す　まで　はこぶ<。>@"
+	dw _PidgeottoDexEntry ; CHS: the text is far (PlaceDexText)
 
 PidgeotDexEntry:
-	db "とり@"
+	db "鸟@"
 	db 15
 	dw 395
-	db   "うつくしい　ハネを　ひろげて"
-	next "あいてを　いかくする<。>"
-	next "マッハ２で　そらを　とびまわる<。>@"
+	dw _PidgeotDexEntry ; CHS: the text is far (PlaceDexText)
 
 StarmieDexEntry:
-	db "なぞの@"
+	db "谜@"
 	db 11
 	dw 800
-	db   "きかがくてきな　ボディーから"
-	next "うちゅうせいぶつ　ではないかと"
-	next "じもとでは　うたがわれている<。>@"
+	dw _StarmieDexEntry ; CHS: the text is far (PlaceDexText)
 
 BulbasaurDexEntry:
-	db "たね@"
+	db "种子@"
 	db 7
 	dw 69
-	db   "うまれたときから　せなかに"
-	next "しょくぶつの　タネが　あって"
-	next "すこしづつ　おおきく　そだつ<。>@"
+	dw _BulbasaurDexEntry ; CHS: the text is far (PlaceDexText)
 
 VenusaurDexEntry:
-	db "たね@"
+	db "种子@"
 	db 20
 	dw 1000
-	db   "はなから　うっとりする　かおりが"
-	next "ただよい　たたかうものの"
-	next "きもちを　なだめてしまう<。>@"
+	dw _VenusaurDexEntry ; CHS: the text is far (PlaceDexText)
 
 TentacruelDexEntry:
-	db "くらげ@"
+	db "水母@"
 	db 16
 	dw 550
-	db   "８０ぽん　の　しょくしゅが　じゆうに"
-	next "うごく<。>さされると　どくに　おかされ"
-	next "するどい　いたみが　はしる<。>@"
+	dw _TentacruelDexEntry ; CHS: the text is far (PlaceDexText)
 
 GoldeenDexEntry:
-	db "きんぎょ@"
+	db "金鱼@"
 	db 6
 	dw 150
-	db   "せビレ　むなビレが　きんにくのように"
-	next "はったつしており　すいちゅうを"
-	next "５ノットの　はやさで　およぐ<。>@"
+	dw _GoldeenDexEntry ; CHS: the text is far (PlaceDexText)
 
 SeakingDexEntry:
-	db "きんぎょ@"
+	db "金鱼@"
 	db 13
 	dw 390
-	db   "ドリルのように　とがっているツノで"
-	next "いわはだを　くりぬき"
-	next "じぶんの　すを　つくっている<。>@"
+	dw _SeakingDexEntry ; CHS: the text is far (PlaceDexText)
 
 PonytaDexEntry:
-	db "ひのうま@"
+	db "火马@"
 	db 10
 	dw 300
-	db   "からだが　かるく　あしの　ちからが"
-	next "ものすごい<。>１かいの　ジャンプで"
-	next "とうきょうタワーも　とびこえる<。>@"
+	dw _PonytaDexEntry ; CHS: the text is far (PlaceDexText)
 
 RapidashDexEntry:
-	db "ひのうま@"
+	db "火马@"
 	db 17
 	dw 950
-	db   "じそくは　さいこう　２４０キロ<。>"
-	next "メラメラ　もえながら　しんかんせんと"
-	next "おなじ　スピードで　かけぬける<。>@"
+	dw _RapidashDexEntry ; CHS: the text is far (PlaceDexText)
 
 RattataDexEntry:
-	db "ねずみ@"
+	db "鼠@"
 	db 3
 	dw 35
-	db   "キバは　ながくて　するどい<。>"
-	next "いっしょう　のびつづけるので"
-	next "かたい　モノを　かじって　けずる<。>@"
+	dw _RattataDexEntry ; CHS: the text is far (PlaceDexText)
 
 RaticateDexEntry:
-	db "ねずみ@"
+	db "鼠@"
 	db 7
 	dw 185
-	db   "うしろあしの　ゆびは　３ぼんで"
-	next "ちいさな　みずかきが　ついている<。>"
-	next "かわを　およいで　わたる<。>@"
+	dw _RaticateDexEntry ; CHS: the text is far (PlaceDexText)
 
 NidorinoDexEntry:
-	db "どくばり@"
+	db "毒针@"
 	db 9
 	dw 195
-	db   "おこりやすい　せいかく<。>"
-	next "はったつした　ツノを　ふりまわして"
-	next "ダイヤモンドも　くしざしに　する<。>@"
+	dw _NidorinoDexEntry ; CHS: the text is far (PlaceDexText)
 
 NidorinaDexEntry:
-	db "どくばり@"
+	db "毒针@"
 	db 8
 	dw 200
-	db   "メスなので　せいかくは　おんこう<。>"
-	next "くちから　だす　ちょうおんぱは"
-	next "あいてを　まどわす　ちからがある<。>@"
+	dw _NidorinaDexEntry ; CHS: the text is far (PlaceDexText)
 
 GeodudeDexEntry:
-	db "がんせき@"
+	db "岩石@"
 	db 4
 	dw 200
-	db   "まるくて　もちやすいので　つかんで"
-	next "あいてに　なげて　ぶつける"
-	next "イシツブテ　がっせんが　できる<。>@"
+	dw _GeodudeDexEntry ; CHS: the text is far (PlaceDexText)
 
 PorygonDexEntry:
-	db "シージー@"
+	db "虚拟@"
 	db 8
 	dw 365
-	db   "さいこうの　かがくりょくを　つかい"
-	next "ついに　じんこうの　ポケモンを"
-	next "つくることに　せいこうした<。>@"
+	dw _PorygonDexEntry ; CHS: the text is far (PlaceDexText)
 
 AerodactylDexEntry:
-	db "かせき@"
+	db "化石@"
 	db 18
 	dw 590
-	db   "こはくに　のこされた　きょうりゅうの"
-	next "いでんしから　ふっかつさせた<。>"
-	next "たかいこえで　なきながら　とぶ<。>@"
+	dw _AerodactylDexEntry ; CHS: the text is far (PlaceDexText)
 
 MagnemiteDexEntry:
-	db "じしゃく@"
+	db "磁铁@"
 	db 3
 	dw 60
-	db   "くうちゅうに　ういたまま　いどうして"
-	next "さゆうの　ユニットから"
-	next "でんじはなどを　ほうしゃする<。>@"
+	dw _MagnemiteDexEntry ; CHS: the text is far (PlaceDexText)
 
 CharmanderDexEntry:
-	db "とかげ@"
+	db "蜥蜴@"
 	db 6
 	dw 85
-	db   "うまれたときから　しっぽに　ほのおが"
-	next "ともっている<。>ほのおが　きえたとき"
-	next "その　いのちは　おわって　しまう<。>@"
+	dw _CharmanderDexEntry ; CHS: the text is far (PlaceDexText)
 
 SquirtleDexEntry:
-	db "かめのこ@"
+	db "小龟@"
 	db 5
 	dw 90
-	db   "ながい　くびを　こうらのなかに"
-	next "ひっこめるとき　いきおいよく"
-	next "みずでっぽうを　はっしゃする<。>@"
+	dw _SquirtleDexEntry ; CHS: the text is far (PlaceDexText)
 
 CharmeleonDexEntry:
-	db "かえん@"
+	db "火焰@"
 	db 11
 	dw 190
-	db   "シッポを　ふりまわして　あいてを"
-	next "なぎたおし　するどい　ツメで"
-	next "ズタズタに　ひきさいてしまう<。>@"
+	dw _CharmeleonDexEntry ; CHS: the text is far (PlaceDexText)
 
 WartortleDexEntry:
-	db "かめ@"
+	db "龟@"
 	db 10
 	dw 225
-	db   "ペットとして　にんきが　たかい<。>"
-	next "また　けで　おおわれた　しっぽは"
-	next "ながいきする　シンボルだ<。>@"
+	dw _WartortleDexEntry ; CHS: the text is far (PlaceDexText)
 
 CharizardDexEntry:
-	db "かえん@"
+	db "火焰@"
 	db 17
 	dw 905
-	db   "ちじょう　１４００メートル　まで"
-	next "ハネを　つかって　とぶことができる<。>"
-	next "こうねつの　ほのおを　はく<。>@"
+	dw _CharizardDexEntry ; CHS: the text is far (PlaceDexText)
 
 OddishDexEntry:
-	db "ざっそう@"
+	db "杂草@"
 	db 5
 	dw 54
-	db   "べつめい　アルキメンデス<。>"
-	next "よるに　なると　２ほんの　ねっこで"
-	next "３００メートルも　あるくという<。>@"
+	dw _OddishDexEntry ; CHS: the text is far (PlaceDexText)
 
 GloomDexEntry:
-	db "ざっそう@"
+	db "杂草@"
 	db 8
 	dw 86
-	db   "めしべが　はなつ　とてつもなく"
-	next "くさい　においは　２キロさきまで"
-	next "とどき　きを　うしなわせる<。>@"
+	dw _GloomDexEntry ; CHS: the text is far (PlaceDexText)
 
 VileplumeDexEntry:
-	db "フラワー@"
+	db "花@"
 	db 12
 	dw 186
-	db   "せかいいち　おおきい　はなびらから"
-	next "アレルギーを　おこす　かふんを"
-	next "オニの　ように　ばらまく<。>@"
+	dw _VileplumeDexEntry ; CHS: the text is far (PlaceDexText)
 
 BellsproutDexEntry:
-	db "フラワー@"
+	db "花@"
 	db 7
 	dw 40
-	db   "ひとの　かおのような　ツボミから"
-	next "でんせつの　マンドラゴラの　いっしゅ"
-	next "ではないかと　ささやかれている<。>@"
+	dw _BellsproutDexEntry ; CHS: the text is far (PlaceDexText)
 
 WeepinbellDexEntry:
-	db "ハエとり@"
+	db "捕蝇@"
 	db 10
 	dw 64
-	db   "ハッパの　ぶぶんは　カッターになって"
-	next "あいてを　きりさく<。>くちからは"
-	next "なんでも　とかす　えきたいを　はく<。>@"
+	dw _WeepinbellDexEntry ; CHS: the text is far (PlaceDexText)
 
 VictreebelDexEntry:
-	db "ハエとり@"
+	db "捕蝇@"
 	db 17
 	dw 155
-	db   "ミツの　ような　かおりで　くちの"
-	next "なかに　さそいこまれたら　さいご<。>"
-	next "ようかいえきで　とかされてしまう<。>@"
+	dw _VictreebelDexEntry ; CHS: the text is far (PlaceDexText)
 
 MissingNoDexEntry:
 	db "@"
 	db 10
 	dw 100
-	db "@"
+	dw _MissingNoDexEntry ; CHS: the text is far (PlaceDexText)

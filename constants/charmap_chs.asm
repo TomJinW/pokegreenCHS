@@ -2561,10 +2561,31 @@
 	charmap "窥", $21, $2e
 	charmap "窸", $21, $2f
 	charmap "菲", $21, $30
-	charmap "<PP多>", $21, $31
-	charmap "<多项>", $21, $32
-	charmap "<全补>", $21, $33
-	charmap "<补剂>", $21, $34
-	charmap "<PP单>", $21, $35
-	charmap "<单项>", $21, $36
-	charmap "<小补>", $21, $37
+	charmap "伞", $21, $31
+	charmap "凌", $21, $32
+	charmap "厥", $21, $33
+	charmap "弭", $21, $34
+	charmap "扇", $21, $35
+	charmap "捅", $21, $36
+	charmap "斤", $21, $37
+	charmap "曳", $21, $38
+	charmap "涯", $21, $39
+	charmap "灿", $21, $3a
+	charmap "熄", $21, $3b
+	charmap "砸", $21, $3c
+	charmap "私", $21, $3d
+	charmap "秒", $21, $3e
+	charmap "窝", $21, $3f
+	charmap "粹", $21, $40
+	charmap "茄", $21, $41
+	charmap "蕊", $21, $42
+	charmap "藉", $21, $43
+	charmap "蚀", $21, $44
+	charmap "蜇", $21, $45
+	charmap "<PP多>", $21, $46
+	charmap "<多项>", $21, $47
+	charmap "<全补>", $21, $48
+	charmap "<补剂>", $21, $49
+	charmap "<PP单>", $21, $4a
+	charmap "<单项>", $21, $60
+	charmap "<小补>", $21, $61
