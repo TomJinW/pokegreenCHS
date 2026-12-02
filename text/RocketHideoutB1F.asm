@@ -1,65 +1,65 @@
 _RocketHideoutB1FRocket1BattleText::
-	text "<⋯>　おまえは　だれだ？"
-	line "どうやって　ここに　はいった"
+	text "……你是谁？"
+	line "是怎么进来的？"
 	done
 
 _RocketHideoutB1FRocket1EndBattleText::
-	text "あう！　やられた"
+	text "啊！被打败了。"
 	prompt
 
 _RocketHideoutB1FRocket1AfterBattleText::
-	text "くそう<⋯>　おまえ"
-	line "<ROCKET>を　なめてるな！"
+	text "可恶……"
+	line "你竟敢小看火箭队！"
 	done
 
 _RocketHideoutB1FRocket2BattleText::
-	text "<ROCKET>に"
-	line "しのび　こむ　とは　なんて　やつ"
+	text "你这家伙"
+	line "竟敢潜入火箭队。"
 	done
 
 _RocketHideoutB1FRocket2EndBattleText::
-	text "ばったり<⋯>！"
+	text "输了……！"
 	prompt
 
 _RocketHideoutB1FRocket2AfterBattleText::
-	text "くそう！　このまま　らくに"
-	line "すすめると　おもうな！"
+	text "可恶！别以为接下来"
+	line "你就能轻松前进！"
 	done
 
 _RocketHideoutB1FRocket3BattleText::
-	text "しんにゅうしゃを　はっけん！"
+	text "发现入侵者！"
 	done
 
 _RocketHideoutB1FRocket3EndBattleText::
-	text "ああ！　だめか"
+	text "啊！输了么。"
 	prompt
 
 _RocketHideoutB1FRocket3AfterBattleText::
-	text "ふん<⋯>！"
-	line "シルフスコープを　さがしてる？"
-	cont "<⋯>　おれは　しらねえよ"
+	text "嗯……！"
+	line "你在找西尔佛检视镜吗？"
+	cont "……我不知道它在哪里。"
 	done
 
 _RocketHideoutB1FRocket4BattleText::
-	text "ここに　きた　ねらいは　なんだ？"
+	text "你来这里有何目的？"
 	done
 
 _RocketHideoutB1FRocket4EndBattleText::
-	text "こりゃ　イカン"
+	text "这样可不行啊。"
 	prompt
 
 _RocketHideoutB1FRocket4AfterBattleText::
-	text "わかった　いう<⋯>"
-	line "ボスに　あいたい　なら"
-	cont "エレベータに　のるんだな"
+	text "好吧，我告诉你……"
+	line "要见我们老大的话，"
+	cont "就去乘电梯吧。"
 	done
 
 _RocketHideoutB1FRocket5BattleText::
-	text "まいごの　まいごの<⋯>"
-	line "ぼうや　かな？"
+	text "你这孩子……"
+	line "是迷路了吗？"
 	done
 
 _RocketHideoutB1FRocket5AfterBattleText::
-	text "あれ？　いまの　さわぎで"
-	line "とびらが　あいた　しまった"
+	text "咦？在刚才的骚乱中，"
+	line "门被打开了。"
 	done

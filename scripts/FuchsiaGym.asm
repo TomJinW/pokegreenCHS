@@ -148,19 +148,19 @@ FuchsiaGymKogaSoulBadgeInfoText:
 	text_end
 
 FuchsiaGymKogaReceivedTM06Text:
-	text "<PLAYER>は　キョウ　から"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_key_item
 	text_start
-
-	para "４００ねん　むかし　より"
-	line "わがやに　つたわる　#　わざ"
-
-	para "<TM>０６には　ごくい！"
-	line "どくどくが　ふういん　してある！"
+	para "这是在下的家族里"
+	line "代代相传了４００年的"
+	cont "#招式。"
+	para "在这招式学习器０６里，"
+	line "封印着绝招“剧毒”！"
 	done
+	text_end
 
 FuchsiaGymKogaTM06NoRoomText:
 	text_far _FuchsiaGymKogaTM06NoRoomText

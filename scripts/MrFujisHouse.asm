@@ -95,20 +95,19 @@ MrFujisHouseMrFujiText:
 	text_end
 
 .ReceivedPokeFluteText:
-	text "<PLAYER>は　フジ　ろうじんから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "<PLAYER>从大木那里"
+	line "得到了@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_key_item
 	text_start
-
-	para "#のふえを　ふくと"
-	line "グーグー　ねむってる　#でも"
-	cont "げんきが　わいて　とびおきる！"
-
-	para "#が　いねむり　して"
-	line "こまったら　つかって　みなさい"
+	para "即便是呼呼大睡的#，"
+	line "听了#之笛的笛声后，"
+	cont "也能醒来变得精力充沛！"
+	para "当有#睡着而"
+	line "感到困扰时，就用用看吧。"
 	done
+	text_end
 
 .PokeFluteNoRoomText:
 	text_far _MrFujisHouseMrFujiPokeFluteNoRoomText

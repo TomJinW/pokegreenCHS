@@ -216,8 +216,8 @@ Museum1FScientist2Text:
 	text_end
 
 .ReceivedOldAmberText:
-	text "<PLAYER>は　おじさんから"
-	line "ひみつのコハクを　もらった！@"
+	text "<PLAYER>从大叔那里"
+	line "得到了秘密琥珀！@"
 	sound_get_item_1
 	text_end
 
@@ -236,10 +236,8 @@ Museum1FScientist3Text:
 	jp TextScriptEnd
 
 .Text:
-	text "ここでは　せかいでも　めずらしい"
-	line "こだい　#の　カセキのうち"
-
-	para "２しゅるいを　てんじ　してます！"
+	text "这里展示着２种举世罕见的"
+	line "古代#的化石！"
 	done
 
 Museum1FOldAmberText:
@@ -249,6 +247,6 @@ Museum1FOldAmberText:
 	jp TextScriptEnd
 
 .Text:
-	text "こがねいろに　すき　とおった"
-	line "きれいな　コハクが　ある！"
+	text "这里有一块晶莹剔透的"
+	line "金黄色琥珀！"
 	done

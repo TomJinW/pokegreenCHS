@@ -134,8 +134,8 @@ CeruleanGymMistyCascadeBadgeInfoText:
 	text_end
 
 CeruleanGymMistyReceivedTM11Text:
-	text "<PLAYER>は　カスミから"
-	line "<TM>１１を　もらった！@"
+	text "<PLAYER>从小霞那里"
+	line "得到了TM11！@"
 	sound_get_item_1
 	text_end
 
@@ -144,14 +144,12 @@ CeruleanGymMistyTM11NoRoomText:
 	text_end
 
 CeruleanGymMistyReceivedCascadeBadgeText:
-	text "うーん<⋯>！"
-	line "わたしの　まけね"
-
-	para "しょうが　ない！"
-
-	para "わたしに　かった　しょうこに"
-	line "ブルー　バッジを　あげる！@"
-	sound_get_key_item ; actually plays the second channel of SFX_BALL_POOF due to the wrong music bank being loaded
+	text "嗯……！"
+	line "我输了。"
+	para "真没辙！"
+	para "作为你战胜我的证明，"
+	line "蓝色徽章就送你了！@"
+	sound_get_key_item
 	text_promptbutton
 	text_end
 
@@ -162,20 +160,19 @@ CeruleanGymCooltrainerFText:
 	jp TextScriptEnd
 
 CeruleanGymCooltrainerFBattleText:
-	text "きみ　なんて"
-	line "あたしで　じゅうぶん！"
-
-	para "カスミが　でる　まく　じゃないわ"
+	text "对付你这样的，"
+	line "我一个就绰绰有余了！"
+	para "用不着小霞亲自出马。"
 	done
 
 CeruleanGymCooltrainerFEndBattleText:
-	text "まいったわ！"
+	text "我认输了！"
 	prompt
 
 CeruleanGymCooltrainerFAfterBattleText:
-	text "いろんな　#　<TRAINER>と"
-	line "たたかって　みないと"
-	cont "じぶんの　つよさ　わからない　ものね"
+	text "不和形形色色的"
+	line "训练家交手过，"
+	cont "就无法看清自己的实力呢。"
 	done
 
 CeruleanGymSwimmerText:
@@ -185,22 +182,20 @@ CeruleanGymSwimmerText:
 	jp TextScriptEnd
 
 CeruleanGymSwimmerBattleText:
-	text "おわっぷ！"
-
-	para "まずは　おれが　あいてだ！"
-	line "かかって　こい！"
+	text "噗噜噜！"
+	para "首先是我来当你的对手！"
+	line "来战斗吧！"
 	done
 
 CeruleanGymSwimmerEndBattleText:
-	text "こんな　はずは　ない"
+	text "这不可能！"
 	prompt
 
 CeruleanGymSwimmerAfterBattleText:
-	text "カスミは　これから　まだまだ"
-	line "つよくなる　<TRAINER>だ！"
-
-	para "おまえ　なんかにゃ"
-	line "まけたり　しないよ"
+	text "小霞是在此之上"
+	line "更为厉害的训练家！"
+	para "她不会输给"
+	line "你这样的人的！"
 	done
 
 CeruleanGymGymGuideText:

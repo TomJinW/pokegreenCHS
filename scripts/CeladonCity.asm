@@ -69,10 +69,10 @@ CeladonCityGramps3Text:
 	text_end
 
 .ReceivedTM41Text:
-	text "<PLAYER>は　おじさんから"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

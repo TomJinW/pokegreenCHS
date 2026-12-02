@@ -100,28 +100,25 @@ SaffronGateGuardGeeImThirstyText:
 	text_end
 
 SaffronGateGuardGiveDrinkText:
-	text "あ　それは"
-	cont "おいしそうな　のみもの<⋯>"
-	cont "<⋯>　<⋯>"
-	cont "え？"
-	cont "ぼくに　くれる？"
-	cont "サンキュー！@"
+	text "啊，那个饮料"
+	line "看上去很好喝啊……"
+	cont "……"
+	cont "嗯？要送给我？"
+	cont "…………谢了！@"
 	sound_get_key_item
 	text_start
-
-	para "<⋯>　<⋯>"
-	cont "ゴクゴク<⋯>"
-	cont "<⋯>"
-	cont "ゴクゴク<⋯>　<⋯>"
-	cont "ヤマブキ　シティに"
-	cont "いく　なら<⋯>"
-	cont "<⋯>"
-	cont "<⋯>　<⋯>"
-	cont "とおって　いいよ"
-	cont "ジュースを"
-	cont "むこうの　ゲートの"
-	cont "けいびいんにも　わけてあげよう<⋯>"
+	para "……"
+	line "咕噜咕噜……"
+	cont "……"
+	cont "咕噜咕噜……"
+	cont "如果想去"
+	cont "金黄市的话……"
+	cont "…………"
+	cont "你就过去吧……"
+	cont "记得去把饮料也分给"
+	cont "另一边入口的警卫哦。"
 	done
+	text_end
 
 SaffronGateGuardThanksForTheDrinkText:
 	text_far _SaffronGateGuardThanksForTheDrinkText

@@ -1,127 +1,119 @@
 _CeladonCityLittleGirlText::
-	text "わたしの　ドガース！"
-	line "グレンじま　で　つかまえたの！"
-	cont "おこると　どくガス　はくけど<⋯>"
-
-	para "ふだんは　いいこ　なのよ"
+	text "这是我的瓦斯弹！"
+	line "是在红莲岛上捉到的哦！"
+	para "虽然它一生气"
+	line "就会朝我喷毒气……"
+	cont "它平时还是很听话的！"
 	done
 
 _CeladonCityGramps1Text::
-	text "にひひ！　この　ジムは　ええ！"
-	line "おんなのこ　ばっかし　じゃ！"
+	text "嘿嘿嘿！"
+	line "这个道馆好的很哇！"
+	cont "道馆里头美女多哇！"
 	done
 
 _CeladonCityGirlText::
-	text "きれいな　まちづくりが　じまんの"
-	line "タマムシに　ゲーム　コーナーが"
-	cont "できちゃって！　こまった　ものよ！"
+	text "玉虹市最让人自豪的地方"
+	line "就是它优美的街道环境。"
+	cont "但是游戏城令人头疼！"
 	done
 
 _CeladonCityGramps2Text::
-	text "トホホ<⋯>！"
-	line "スロットで　また　まけた！"
-
-	para "コインが　たまったら"
-	line "けいひんに　した　ほうが　ええと"
-	cont "わかって　おったのに<⋯>！"
+	text "哎呀呀……！"
+	line "又输了一把老虎机！"
+	para "早知道这样"
+	line "就应该事先把代币"
+	cont "换成奖品的！"
 	done
 
 _CeladonCityGramps3Text::
-	text "やあ　やあ！"
-
-	para "わたしは　いつも　きみが"
-	line "そこを　とおるのを　みてたが"
-	cont "やっと　あう　ことが　できた！"
-
-	para "それでは　とっておきの"
-	line "これを！　きみに　あげよう！"
+	text "哎哟哟！"
+	para "我眼巴巴地看你"
+	line "走来走去无数次……"
+	cont "终于有机会和你说上话了！"
+	para "请你收下这个"
+	line "特别的礼物吧！"
 	prompt
 
 _CeladonCityGramps3TM41ExplanationText::
-	text "<TM>４１の　なかは"
-	line "タマゴうみ　である！"
-
-	para "これを　つかえる　#は"
-	line "１しゅるい　だけ　である！"
-
-	para "そういう　#は"
-	line "ラッキー　である！"
+	text "招式学习器４１"
+	line "是“生蛋”！"
+	para "只有一种#"
+	line "能够学会它！"
+	para "那只#就是"
+	line "吉利蛋！"
 	done
 
 _CeladonCityGramps3TM41NoRoomText::
-	text "にもつが　いっぱいだ"
+	text "行李已满了。"
 	done
 
 _CeladonCityFisherText::
-	text "こいつ　おれの　あいかた！"
-	line "ニョロボン！"
-
-	para "みずのいしを　あてたら"
-	line "ニョロゾ　が　しんか　したよ"
+	text "这只蚊香泳士"
+	line "就是我的搭档！"
+	para "它是在我用了水之石后，"
+	line "从蚊香君进化而成的。"
 	done
 
 _CeladonCityRocket1Text::
-	text "なんだ　ジロジロ　みやがって！"
-	line "あっち　いかねえと　ぶんなぐるぞ！"
+	text "看什么看！"
+	line "再不滚开我可要揍你了！"
 	done
 
 _CeladonCityRocket2Text::
-	text "めの　まえを　チョロチョロうるせえ！"
-	line "ロケットだんを　なめるなよ！"
+	text "你窜来窜去地真是神烦啊！"
+	line "是在鄙视火箭队吗！"
 	done
 
 _CeladonCityTrainerTips1Text::
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "ヨクアタールは　わざの"
-	line "めいちゅう　りつ　を　あげる！"
-
-	para "クリティカッターは　わざが"
-	line "きゅうしょに　あたり　やすくなる"
-
-	para "アイテムの　おかいもとめは"
-	line "タマムシ　デパートで　どうぞ！"
+	text "……有用的公告牌！"
+	para "命中强化可以"
+	line "提高招式的命中率！"
+	para "要害攻击可以"
+	line "让招式更容易击中要害！"
+	para "更多精彩商品，"
+	line "玉虹百货公司"
+	cont "欢迎您的光临！"
 	done
 
 _CeladonCitySignText::
-	text "ここは　タマムシ　シティ"
-	line "タマムシ　にじいろ　ゆめの　いろ"
+	text "这里是玉虹市。"
+	line "玉虹即是如梦似幻的"
+	cont "彩虹之色。"
 	done
 
 _CeladonCityGymSignText::
-	text "タマムシ　シティ　#　ジム"
-	line "リーダー　エリカ"
-	cont "しぜんを　あいする　おじょうさま！"
+	text "玉虹市#道馆"
+	line "馆主：莉佳"
+	cont "热爱自然的大小姐！"
 	done
 
 _CeladonCityMansionSignText::
-	text "タマムシ　マンション"
+	text "玉虹大厦"
 	done
 
 _CeladonCityDeptStoreSignText::
-	text "ほしいもの　きっと　みつかる！"
-	line "タマムシ　デパート"
+	text "必能邂逅"
+	line "您梦寐以求的商品！"
+	cont "玉虹百货公司"
 	done
 
 _CeladonCityTrainerTips2Text::
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "エフェクトガードは"
-	line "ほのお　や　みず　でんき　など"
-
-	para "とくしゅな　こうげき　から"
-	line "#を　まもって　くれる！"
-
-	para "アイテムの　おかいもとめは"
-	line "タマムシ　デパートで　どうぞ！"
+	text "……有用的公告牌！"
+	para "在战斗中使用能力防守"
+	line "可以保护#减少"
+	cont "来自诸如水、火、电"
+	cont "等属性的伤害！"
+	para "购买道具，"
+	line "请认准玉虹百货公司！"
 	done
 
 _CeladonCityPrizeExchangeSignText::
-	text "コインを　ビッグな　けいひんに！"
-	line "<⋯>　けいひん　こうかんじょ"
+	text "用代币兑换精美礼品！"
+	line "……礼品兑换处"
 	done
 
 _CeladonCityGameCornerSignText::
-	text "おとなの　あそびば！"
-	line "<⋯>　ロケット·　ゲーム　コーナー"
+	text "大人的休闲乐园！"
+	line "……火箭游戏城"
 	done

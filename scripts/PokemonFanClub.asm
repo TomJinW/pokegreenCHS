@@ -61,17 +61,15 @@ PokemonFanClubSeelFanText:
 	jp TextScriptEnd
 
 .NormalText:
-	text "あたしの　いとしい　パウワウ！"
-
-	para "だきしめると"
-	line "きゅー！　って　なくのよ！"
+	text "我可爱的小海狮呀！"
+	para "每当我抱紧它，"
+	line "它都会Ｑ～地这样叫呢！"
 	done
 
 .BetterText:
-	text "おほほ！"
-
-	para "あたしの　パウワウの　ほうが"
-	line "その　ばいは　かわいいわよ！"
+	text "噢呵呵！"
+	para "我的小海狮"
+	line "比你的可爱百倍！"
 	done
 
 PokemonFanClubPikachuText:
@@ -97,7 +95,7 @@ PokemonFanClubSeelText:
 	jp TextScriptEnd
 
 .Text:
-	text "パウワウ『きゅー"
+	text "小海狮：Ｑ～"
 	done
 
 PokemonFanClubChairmanText:
@@ -145,25 +143,23 @@ PokemonFanClubChairmanText:
 	text_end
 
 .BikeVoucherText:
-	text "<PLAYER>は　かいちょうから"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "<PLAYER>从大木那里"
+	line "得到了@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_key_item
 	text_start
-
-	para "その　ひきかえけんで"
-	line "タダで　じてんしゃが　もらえる！"
-
-	para "なに　わしには　おきにいりの"
-	line "とり#　オニドリルが　おる"
-	cont "いきたい　ところへ　ひとっとびじゃ"
-
-	para "だから　じてんしゃ　など　いらん！"
-
-	para "じてんしゃは　きみが"
-	line "すきに　のったら　ええ！"
+	para "用那张兑换券可以"
+	line "免费得到一辆自行车！"
+	para "因为老夫所钟爱的大嘴雀"
+	line "可以带老夫飞到"
+	cont "任何想去的地方，"
+	para "所以老夫并不需要"
+	line "自行车哇！"
+	para "自行车就随你"
+	line "喜欢地去骑吧！"
 	done
+	text_end
 
 .NoStoryText:
 	text_far _PokemonFanClubNoStoryText

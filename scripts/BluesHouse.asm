@@ -70,10 +70,10 @@ BluesHouseDaisyOfferMapText:
 	text_end
 
 GotMapText:
-	text "<PLAYER>は　おねえさんから"
-	line "@"
+	text "<PLAYER>从姐姐那里"
+	line "得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_key_item
 	text_end
 

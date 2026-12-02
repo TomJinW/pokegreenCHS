@@ -1,29 +1,28 @@
 _PokemonMansion1FScientistBattleText::
-	text "だれも　いない　はずの"
-	line "いえを　あるき　まわる"
-	cont "きみは　だれだね？"
+	text "你是谁？"
+	line "在这里走来走去做什么？"
+	cont "这里不应该有人才对啊。"
 	done
 
 _PokemonMansion1FScientistEndBattleText::
-	text "まいったな"
+	text "我输了。"
 	prompt
 
 _PokemonMansion1FScientistAfterBattleText::
-	text "<⋯>　なに？"
-	line "カギを　さがして　いるのか"
-	cont "さあ　しらないねえ<⋯>"
+	text "……什么？"
+	line "你在找钥匙？"
+	cont "我不清楚钥匙在哪里……"
 	done
 
 _PokemonMansion1FSwitchText::
-	text "ひみつの　スイッチが　ある！"
-
-	para "おして　みますか？"
+	text "有一个秘密开关！"
+	para "要按下去吗？"
 	done
 
 _PokemonMansion1FSwitchPressedText::
-	text "おしてみよう！　<⋯>ポチッとな"
+	text "按下去吧！……咔哒"
 	prompt
 
 _PokemonMansion1FSwitchNotPressedText::
-	text "おすのは　あきらめた"
+	text "还是别按了吧。"
 	done

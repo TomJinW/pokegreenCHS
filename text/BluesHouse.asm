@@ -1,34 +1,34 @@
 _BluesHouseDaisyRivalAtLabText::
-	text "こんにちは　<PLAYER>くん！"
-	line "おとうとの　<RIVAL>なら"
-	cont "おじいちゃんの　けんきゅうじょよ"
+	text "嗨，<PLAYER>！"
+	line "我弟弟<RIVAL>的话，"
+	cont "现在在爷爷的研究所里哦！"
 	done
 
 _BluesHouseDaisyOfferMapText::
-	text "オーキドの　おじいちゃん"
-	line "おしごと　たのんだんだって？"
-	cont "たいへんねー"
-	cont "これ　あげるから　つかって！"
+	text "大木爷爷有事"
+	line "要拜托你去完成吗？"
+	cont "真辛苦啊。我把这个给你，"
+	cont "你拿去好好用吧！"
 	prompt
 
 _BluesHouseDaisyBagFullText::
-	text "にもつ　いっぱいよ"
+	text "你已经拿不下了！"
 	done
 
 _BluesHouseDaisyUseMapText::
-	text "じぶんの　いる　ばしょや"
-	line "まちの　なまえが　しりたいとき"
-	cont "タウンマップ　つかうと　いいわよ"
+	text "想知道自己的位置，"
+	line "又或者想知道小镇的名字，"
+	cont "使用城镇地图就对了。"
 	done
 
 _BluesHouseDaisyWalkingText::
-	text "にんげんと　おなじように"
-	line "#も　いきてるの！"
-	cont "たいりょくが　ないときは"
-	cont "やすませて　あげて！"
+	text "#和人类一样，"
+	line "是活着的生物！"
+	cont "如果累了的话，"
+	cont "就让它们休息一下吧！"
 	done
 
 _BluesHouseTownMapText::
-	text "カントー　ちほうの　ちずだ！"
-	line "<⋯>　もらえたら　うれしい？"
+	text "是关都地区的地图！"
+	line "……要是能拿到就好了？"
 	done

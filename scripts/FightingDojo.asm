@@ -131,15 +131,13 @@ FightingDojoKarateMasterText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "オスッ！"
-
-	para "わしが　かくとう　どうじょうの"
-	line "しはん　カラテ　だいおう　である！"
-
-	para "おぬしは　どうじょう　やぶりか！"
-	line "ならば　ようしゃは　せんぞ！"
-
-	para "トオリャー！"
+	text "嘿呀！"
+	para "我就是格斗道场的师傅，"
+	line "空手道大王！"
+	para "你是过来踢馆的吗？"
+	line "真是这样的话"
+	cont "我可不会心慈手软！"
+	para "接招吧！"
 	done
 
 .DefeatedText:
@@ -147,24 +145,21 @@ FightingDojoKarateMasterText:
 	text_end
 
 FightingDojoKarateMasterGivePokemonText:
-	text "わしは　たしかに　まけた！"
-
-	para "しかし　どうじょうの　かんばん"
-	line "<⋯>　だけは！"
-	cont "もって　いかないで　くれい！"
-
-	para "かわりに　わしの　だいじな"
-	line "かくとう　#を　わたす！"
-
-	para "どうか！"
-	line "すきな　ほうを　えらんで　くれい！"
+	text "我确实输了！"
+	para "但是无论如何……"
+	line "都拜托你不要带走"
+	cont "道场的招牌！"
+	para "不如这样吧，"
+	line "我把我重要的"
+	cont "格斗#送给你！"
+	para "如何！"
+	line "选你喜欢的那只吧！"
 	done
 
 FightingDojoKarateMasterTrainWithUsText:
-	text "オスッ！"
-
-	para "どうだ？　ついでに　ここで"
-	line "カラテ　れんしゅう　していくか！"
+	text "嘿呀！"
+	para "如何？要顺便"
+	line "在这里练习一下空手道吗？"
 	done
 
 FightingDojoBlackbelt1Text:
@@ -304,8 +299,9 @@ FightingDojoHitmonchanPokeBallText:
 	jp TextScriptEnd
 
 .Text:
-	text "ウスッ！　うなる　こぶし！"
-	line "エビワラーに　するか？"
+	text "嘿呀！"
+	line "于是你要选择"
+	cont "拳击大师快拳郎吗？"
 	done
 
 FightingDojoBetterNotGetGreedyText:

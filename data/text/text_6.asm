@@ -1,158 +1,162 @@
 _SurfingGotOnText::
-	text "<PLAYER>は　@"
-	text_ram wNameBuffer
-	text "にのった！"
+	text "<PLAYER>乘上了"
+	line "@"
+	text_ram wBattleMenuCurrentPP
+	text "！"
 	prompt
 
 _SurfingNoPlaceToGetOffText::
-	text "おりる　ばしょが　ない！"
+	text "没有可以"
+	line "下来的地方！"
 	prompt
 
 _VitaminStatRoseText::
-	text_ram wNameBuffer
-	text "の　@"
+	text_ram wBattleMenuCurrentPP
+	text "的"
+	line "@"
 	text_ram wStringBuffer
-	text "の"
-	line "きそ　ポイントが　あがった！"
+	text "基础点数提高了！"
 	prompt
 
 _VitaminNoEffectText::
-	text "つかっても　こうかが　ないよ"
+	text "就算使用"
+	line "也不会有效果哦。"
 	prompt
 
 _ThrewBaitText::
-	text "<PLAYER>は　エサを　なげた！"
+	text "<PLAYER>"
+	line "投出了诱饵！"
 	done
 
 _ThrewRockText::
-	text "<PLAYER>は　いしを　なげた！"
+	text "<PLAYER>"
+	line "投出了石块！"
 	done
 
 _PlayedFluteNoEffectText::
-	text "#のふえを　ふいた！"
-
-	para "うーん！"
-	line "すばらしい　ねいろだ！"
+	text "吹响了"
+	line "#之笛。"
+	para "嗯嗯！"
+	line "多么优美的声音！"
 	prompt
 
 _FluteWokeUpText::
-	text "すべての　#が"
-	line "めを　さました！"
+	text "所有#"
+	line "都醒过来了！"
 	prompt
 
 _CoinCaseNumCoinsText::
-	text "あなたの　コイン"
-	line "@"
+	text "你的代币数量：@"
 	text_bcd wPlayerCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text "まい"
+	text_start
 	prompt
 
 _ItemfinderFoundItemText::
-	text "おッ！"
-	line "マシンが　はんのう　してるぞ！"
-	cont "ちかくに　アイテムが　うまってる！"
+	text "哦！"
+	line "机器有反应了！"
+	cont "附近埋着道具！"
 	prompt
 
 _ItemfinderFoundNothingText::
-	text "<⋯>　<⋯>　ふう！"
-	line "<⋯>　なんにも　はんのう　しない"
+	text "…… …… 呼！"
+	line "……毫无反应。"
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "どのわざの"
-	line "ポイントをふやす？"
+	text "增加哪个"
+	line "招式的点数？"
 	done
 
 _RestorePPWhichTechniqueText::
-	text "どのわざを"
-	line "かいふくする？"
+	text "要回复"
+	line "哪个招式？"
 	done
 
 _PPMaxedOutText::
 	text_ram wStringBuffer
-	text "は　これいじょう"
-	line "ふやすことが　できません"
+	text_start
+	line "无法再增加了。"
 	prompt
 
 _PPIncreasedText::
 	text_ram wStringBuffer
-	text "の"
-	line "わざポイントが　ふえた！"
+	text "的"
+	line "招式点数增加了！"
 	prompt
 
 _PPRestoredText::
-	text "わざポイントが"
-	line "かいふくした！"
+	text "招式点数回复了！"
 	prompt
 
 _BootedUpTMText::
-	text "<TM>を　きどうした！"
+	text "启动了招式学习器！"
 	prompt
 
 _BootedUpHMText::
-	text "ひでんマシンを　きどうした！"
+	text "启动了秘传学习器！"
 	prompt
 
 _TeachMachineMoveText::
-	text "なかには　@"
+	text "里面记录着"
+	line "@"
 	text_ram wStringBuffer
-	text "が"
-	line "きろくされていた！"
-
-	para "@"
+	text "！"
+	para "要让#学习"
+	line "@"
 	text_ram wStringBuffer
-	text "を"
-	line "#に　おぼえさせますか？"
+	text "吗？"
 	done
 
 _MonCannotLearnMachineMoveText::
-	text_ram wNameBuffer
-	text "と　@"
+	text_ram wBattleMenuCurrentPP
+	text "和"
+	line "@"
 	text_ram wStringBuffer
-	text "は"
-	line "あいしょうが　わるかった！"
-
+	text "不匹配！"
 	para "@"
 	text_ram wStringBuffer
-	text "は　おぼえられない！"
+	text_start
+	line "是学不会的！"
 	prompt
 
 _ItemUseNotTimeText::
-	text "オーキドの　ことば<⋯>"
-	line "<PLAYER>よ！　こういうものには"
-	cont "つかいどきが　あるのじゃ！"
+	text "博士说过……"
+	line "<PLAYER>！"
+	cont "这种东西"
+	cont "是要看场合来"
+	cont "用的啊！"
 	prompt
 
 _ItemUseNotYoursToUseText::
-	text "たいせつな　あずかりものです！"
-	next "つかうことは　できません！"
+	text "重要的寄存物品"
+	line "是无法使用的！"
 	prompt
 
 _ItemUseNoEffectText::
-	text "つかっても　こうかがないよ"
+	text "就算使用"
+	line "也不会有效果哦。"
 	prompt
 
 _ThrowBallAtTrainerMonText1::
-	text "<TRAINER>に　ボールを　はじかれた！"
+	text "球被训练家击飞了！"
 	prompt
 
 _ThrowBallAtTrainerMonText2::
-	text "ひとの　ものを　とったら　どろぼう！"
+	text "拿别人东西的是小偷！"
 	prompt
 
 _NoCyclingAllowedHereText::
-	text "ここでは　じてんしゃに"
-	next "のることは　できません"
+	text "这里不能骑自行车。"
 	prompt
 
 _NoSurfingHereText::
-	text "ここでは@"
-	text_ram wNameBuffer
-	text "に"
-	line "のることは　できません"
+	text "不能使用"
+	line "@"
+	text_ram wBattleMenuCurrentPP
+	text "冲浪！"
 	prompt
 
 _BoxFullCannotThrowBallText::
-	text "ボックスに　あずけている　#が"
-	line "いっぱいなので　つかえません！"
+	text "盒子已满"
+	line "无法使用！"
 	prompt

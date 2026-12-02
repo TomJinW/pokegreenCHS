@@ -29,7 +29,6 @@ Route18Gate2FRightBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "およいでる　ひとが　みえる！"
+	text "使用望远镜观看！"
+	para "看见有人在游泳！"
 	done

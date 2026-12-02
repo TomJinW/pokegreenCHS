@@ -1,109 +1,109 @@
 _RockTunnel1FHiker1BattleText::
-	text "この　ながーい"
-	line "トンネルを　ぬける　つもりか！"
+	text "你想穿过这条"
+	line "长长的隧道吗？"
 	done
 
 _RockTunnel1FHiker1EndBattleText::
-	text "おいらの　まけだ"
+	text "我输了。"
 	prompt
 
 _RockTunnel1FHiker1AfterBattleText::
-	text "たまに　でる　イワークは"
-	line "レベルが　たかいと　しめつけてくる"
-	cont "きを　つけなよ"
+	text "偶尔出现的大岩蛇"
+	line "等级很高，还会把你捆住。"
+	cont "要小心点哦。"
 	done
 
 _RockTunnel1FHiker2BattleText::
-	text "えーと"
-	line "みちに　まよったかな？"
+	text "那个，"
+	line "我迷路了么？"
 	done
 
 _RockTunnel1FHiker2EndBattleText::
-	text "たたかってる"
-	line "ばあいじゃ　なかった"
-	cont "でぐちは　どっち　だっけ？"
+	text "刚才就不应该"
+	line "和你战斗的。出口在哪呢？"
 	prompt
 
 _RockTunnel1FHiker2AfterBattleText::
-	text "１２ばん　どうろに"
-	line "#が　ねてたろ？"
-	cont "おれも　こまって　まわりみちだ"
+	text "有只#睡在"
+	line "１２号道路上吧？"
+	cont "我也拿它没办法，"
+	cont "只好绕道了。"
 	done
 
 _RockTunnel1FHiker3BattleText::
-	text "おれは"
-	line "やまに　すんで　ながい"
-	cont "よそものに　でかい　つらは　させん"
+	text "我住在山里很久了。"
+	line "外来者休想在我面前放肆。"
 	done
 
 _RockTunnel1FHiker3EndBattleText::
-	text "やるなあ"
+	text "很厉害啊。"
 	prompt
 
 _RockTunnel1FHiker3AfterBattleText::
-	text "おまえ　みこみが　ある"
-	line "やまおとこに　ならんか？"
+	text "你很有前途。"
+	line "要不要来当一名登山男？"
 	done
 
 _RockTunnel1FSuperNerdBattleText::
-	text "#　ファイトー！"
-	line "レディー　ゴー！"
+	text "#斗士！"
+	line "前来拜访！"
 	done
 
 _RockTunnel1FSuperNerdEndBattleText::
-	text "やぶれたのか"
+	text "被打败了么。"
 	prompt
 
 _RockTunnel1FSuperNerdAfterBattleText::
-	text "ズバットでも"
-	line "とって　かえろうかな<⋯>"
+	text "捉到超音蝠"
+	line "就回去吧……"
 	done
 
 _RockTunnel1FCooltrainerF1BattleText::
-	text "きゃ　びっくり！"
-	line "うすぐらい　からって"
-	cont "へんな　こと　しないで！"
+	text "呀啊，吓死我了！"
+	line "不要因为这里很黑，"
+	cont "就做奇怪的事情啊！"
 	done
 
 _RockTunnel1FCooltrainerF1EndBattleText::
-	text "<⋯>　くらくて"
-	line "よく　みえないんだもん"
+	text "……都是因为这里"
+	line "太黑，我看不见才会输的。"
 	prompt
 
 _RockTunnel1FCooltrainerF1AfterBattleText::
-	text "トンネルにも　#　いるのね"
-	line "さっき　ワンリキーが　いたわ"
+	text "隧道里有#。"
+	line "我刚才看见腕力了。"
 	done
 
 _RockTunnel1FCooltrainerF2BattleText::
-	text "#　さがしに　きて"
-	line "こんな　とこまで　きちゃった！"
+	text "我是来找#的，"
+	line "找着找着就找到这里来了！"
 	done
 
 _RockTunnel1FCooltrainerF2EndBattleText::
-	text "もう　#　ないわ"
+	text "我已经"
+	line "没有#了。"
 	prompt
 
 _RockTunnel1FCooltrainerF2AfterBattleText::
-	text "かわいい　かお　して"
-	line "けっこう　つよい　じゃない"
+	text "你不但长得可爱，"
+	line "而且实力强大。"
 	done
 
 _RockTunnel1FCooltrainerF3BattleText::
-	text "あ　それは　#！"
-	line "さっそく　はじめましょ！"
+	text "啊，是#！"
+	line "那我们快开始对战吧！"
 	done
 
 _RockTunnel1FCooltrainerF3EndBattleText::
-	text "でなおして　くるわ"
+	text "今后再来吧。"
 	prompt
 
 _RockTunnel1FCooltrainerF3AfterBattleText::
-	text "エキサイト　して"
-	line "あせ　かいちゃったわ"
+	text "我好激动，"
+	line "浑身都是汗。"
 	done
 
 _RockTunnel1FSignText::
-	text "ここは　イワヤマ　トンネル"
-	line "ハナダ　シティ　<⋯>　シオン　タウン"
+	text "这里是岩山隧道"
+	line "华蓝市　……　紫苑镇"
 	done

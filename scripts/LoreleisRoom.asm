@@ -132,22 +132,18 @@ LoreleisRoomLoreleiText:
 	jp TextScriptEnd
 
 LoreleisRoomLoreleiBattleText:
-	text "#　リーグへ　ようこそ！"
-
-	para "わたしが　してんのうの　カンナ！"
-
-	para "こおり　#　つかわせたら"
-	line "みぎに　でる　ものは　いないわ"
-
-	para "あいてを　こおらせるって"
-	line "とっても　きょうりょくよ！"
-
-	para "だって　こおっちゃったら"
-	line "あんたの　#"
-	cont "ぜんぜん　うごけ　ないんだから"
-
-	para "<⋯>　あははッ！"
-	line "じゃ　かくごは　いいかしら！"
+	text "欢迎来到"
+	line "#联盟！"
+	para "我是四天王中的科拿！"
+	para "只要能让我用"
+	line "冰属性#，"
+	cont "就绝对没人能赢得过我！"
+	para "能冻住对方"
+	line "可是很厉害的哦！"
+	para "因为如果被冻住，"
+	line "你的#就无法动弹了！"
+	para "……啊哈哈！"
+	line "你做好觉悟了吧！"
 	done
 
 LoreleisRoomLoreleiEndBattleText:

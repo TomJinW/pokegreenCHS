@@ -242,28 +242,27 @@ ViridianGymGiovanniText:
 	text_end
 
 .ReceivedEarthBadgeText:
-	text "はー　はーッ！"
-	line "はげしい　たたかい　だった！"
-	cont "きみの　かちだ！"
-	cont "いま<⋯>"
-	cont "その　あかしに"
-	cont "グリーン　バッジを　わたそう！@"
-	sound_level_up ; probably supposed to play SFX_GET_ITEM_1 but the wrong music bank is loaded
+	text "呼——呼——！"
+	line "真是一场激烈的对战！"
+	cont "……确实是你赢了！"
+	para "为了证明"
+	line "刚才所发生的一切，"
+	cont "就把绿色徽章给你吧！@"
+	sound_level_up
 	text_end
 
 .PostBattleAdviceText:
-	text "このような　まけかたを　しては"
-	line "ぶかたちに　しめしが　つかない！"
-	cont "<ROCKET>は<⋯>"
-	cont "ほんじつを　もって　かいさんする！"
-
-	para "わたしは"
-	line "#の　しゅぎょうを"
-	cont "いちから　しなおす　つもりだ！"
-
-	para "いつの　ひか<⋯>"
-	line "また　あおう！"
-	cont "<⋯>　さらばだ！@"
+	text "以这样的方式输给你，"
+	line "我确实没有办法"
+	cont "向部下交代！"
+	cont "火箭队……"
+	cont "就从今天起正式解散！"
+	para "我自己，"
+	line "则决定从头开始"
+	cont "#的修行！"
+	para "希望有一天……"
+	line "我们还能有机会见面！"
+	cont "……再见了！@"
 	text_waitbutton
 	text_end
 
@@ -272,19 +271,18 @@ ViridianGymGiovanniEarthBadgeInfoText:
 	text_end
 
 ViridianGymGiovanniReceivedTM27Text:
-	text "<PLAYER>は　サカキから"
-	line "<TM>２７を　もらった！@"
+	text "<PLAYER>从坂木那里"
+	line "得到了TM27！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>２７は　じわれ　だ！"
-	line "じわれに　さそいこまれた　てきは"
-	cont "いちげきで　ダウン　する！"
-	cont "さいきょうの　わざだ！"
-
-	para "おれが　むかし<⋯>　ここで"
-	line "#　ジムを　やってる　とき"
-	cont "つくった　ものだ<⋯>"
+	para "招式学习器２７"
+	line "是“地裂”！"
+	para "被引诱陷入地裂的话"
+	line "就会被一击打倒！"
+	cont "是最强的招式！"
+	para "这是我从前……"
+	line "在这里经营#道馆时"
+	cont "所制作的东西……"
 	done
 
 ViridianGymGiovanniTM27NoRoomText:

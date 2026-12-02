@@ -281,12 +281,13 @@ ConnectCableText:
 	text_end
 
 TradedForText:
-	text "<PLAYER>は　@"
-	text_ram wInGameTradeGiveMonName
-	text "と"
+	text "<PLAYER>用"
 	line "@"
+	text_ram wInGameTradeGiveMonName
+	text "交换了"
+	cont "@"
 	text_ram wInGameTradeReceiveMonName
-	text "を　こうかんした！@"
+	text "！@"
 	sound_get_key_item
 	text_pause
 	text_end

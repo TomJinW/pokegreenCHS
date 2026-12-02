@@ -192,10 +192,10 @@ BillsHouseBillSSTicketText:
 	text_end
 
 .SSTicketReceivedText:
-	text "<PLAYER>は　マサキから"
-	line "@"
+	text "<PLAYER>从正辉那里"
+	line "得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_key_item
 	text_promptbutton
 	text_end

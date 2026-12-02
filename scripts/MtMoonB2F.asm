@@ -224,8 +224,8 @@ MtMoonB2FSuperNerdTheresAPokemonLabText:
 	text_end
 
 MtMoonB2FSuperNerdThenThisIsMineText:
-	text "それじゃ"
-	line "これは　ぼくの　ものだ！@"
+	text "那么"
+	line "剩下的这个就归我了。@"
 	sound_get_key_item
 	text_end
 
@@ -354,7 +354,7 @@ MtMoonB2FHelixFossilText:
 	jp TextScriptEnd
 
 .YouWantText:
-	text "かいの　カセキに　する？"
+	text "要选贝壳化石吗？"
 	done
 
 MtMoonB2FReceivedFossilText:
@@ -362,10 +362,10 @@ MtMoonB2FReceivedFossilText:
 	jp PrintText
 
 .Text:
-	text "<PLAYER>は"
+	text "<PLAYER>得到了"
 	line "@"
 	text_ram wStringBuffer
-	text "を　てにいれた！@"
+	text "！@"
 	sound_get_key_item
 	text_waitbutton
 	text_end
@@ -376,6 +376,7 @@ MtMoonB2FYouHaveNoRoomText:
 	jp TextScriptEnd
 
 .Text:
-	text "なーんだ　もう　もてないじゃん@"
+	text "哎呀！"
+	line "已经拿不下了……@"
 	text_waitbutton
 	text_end

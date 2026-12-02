@@ -57,16 +57,18 @@ RockTunnelPokecenterBenchGuyText::
 	text_end
 
 SafariZoneWestRestHouseStoolText::
-	text "ぼくも　#とり　したいなー"
+	text "我也想捕捉"
+	line "#。"
 	done
 
 SafariZoneEastRestHouseStoolText::
-	text "はしゃぎすぎて　つかれちゃった<⋯>"
+	text "玩过头了，"
+	line "好累啊……"
 	done
 
 SafariZoneNorthRestHouseStoolText::
-	text "シルフのチーフが　サファリゾーンの"
-	line "どこかに　かくれてるんだって！"
+	text "西尔佛的老板，"
+	line "正藏身于狩猎地带的某处！"
 	done
 
 VermilionCityPokecenterBenchGuyText::

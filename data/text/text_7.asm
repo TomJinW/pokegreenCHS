@@ -1,147 +1,149 @@
 _ThrewAwayItemText::
-	text_ram wNameBuffer
-	text "を"
-	line "すてました！"
+	text "丢弃了"
+	line "@"
+	text_ram wBattleMenuCurrentPP
+	text "。"
 	prompt
 
 _IsItOKToTossItemText::
+	text "即将丢弃"
+	line "@"
 	text_ram wStringBuffer
-	text "を　すてます"
-	line "ほんとに　よろしいですか？"
+	text "，可以吗？"
 	prompt
 
 _TooImportantToTossText::
-	text "それは　とても　たいせつなモノです"
-	line "すてることは　できません！"
+	text "这个东西"
+	line "至关重要，"
+	para "千万不能丢弃！"
 	prompt
 
 _AlreadyKnowsText::
-	text_ram wNameBuffer
-	text "は　すでに"
+	text_ram wBattleMenuCurrentPP
+	text "已经学会了"
 	line "@"
 	text_ram wStringBuffer
-	text "を　おぼえています"
+	text "！"
 	prompt
 
 _ConnectCableText::
-	text "じゃあ"
-	line "ケーブルを　つないで<⋯>と"
+	text "嗯，就像这样"
+	line "用连接线连接……"
 	prompt
 
 _WannaTrade1Text::
-	text "おれ　@"
+	text "我正在找"
+	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "　さがしてるんだ！"
-
-	para "きみ　もってたら　@"
+	text "！"
+	para "你有的话，能不能和我的"
+	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "と"
-	line "こうかんしようぜ？"
+	text "交换呢？"
 	done
 
 _NoTrade1Text::
-	text "そんなー"
-	line "<⋯>まっ　いっか"
+	text "……"
+	line "什么嘛。"
 	done
 
 _WrongMon1Text::
-	text "<⋯>なんだ"
+	text "那才不是"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "じゃ　ないじゃん"
-
-	para "もし　つかまえたら"
-	line "まっさきに　ここへ　こいよ！"
+	text "！"
+	para "等你捉到以后，"
+	line "再来我这里吧！"
 	done
 
 _Thanks1Text::
-	text "サンキュー"
+	text "Thank you."
 	done
 
 _AfterTrade1Text::
-	text "おれの　やった"
+	text "我的"
 	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "　イイだろ？"
+	text "很不错吧？"
 	done
 
 _WannaTrade2Text::
-	text "これこれ"
-	line "きみ　@"
+	text "这边这边，"
+	line "你有@"
 	text_ram wInGameTradeGiveMonName
-	text "　もっとる？"
-
-	para "わしの　@"
+	text "吗？"
+	para "不和老夫的@"
 	text_ram wInGameTradeReceiveMonName
-	text "と"
-	line "こうかん　しないか？"
+	text_start
+	line "交换吗？"
 	done
 
 _NoTrade2Text::
-	text "まー　ムリに　とは　いわんが<⋯>"
+	text "算了，不行的话"
+	line "就没什么好说的了。"
 	done
 
 _WrongMon2Text::
-	text "<⋯>む？"
+	text "但这并不是"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "では　ないじゃないか"
-
-	para "てに　いれた　ときは"
-	line "よろしく　たのむよ"
+	text "啊。"
+	para "等你有的时候"
+	line "请多关照一下哦。"
 	done
 
 _Thanks2Text::
-	text "ありがとよ"
+	text "谢谢哦！"
 	done
 
 _AfterTrade2Text::
-	text "こうかんした　@"
+	text "交换过来的@"
 	text_ram wInGameTradeReceiveMonName
 	text_start
-	line "つよくなったかい？"
+	line "变强了吗？"
 	done
 
 _WannaTrade3Text::
-	text "ねー　きみ"
+	text "喂——你有"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "　もってる？"
-
-	para "わたしの　@"
+	text "吗？"
+	para "要和我的"
+	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "と"
-	line "とりかえて　くれない？"
+	text "交换吗？"
 	done
 
 _NoTrade3Text::
-	text "イヤなら　しょーがないな"
+	text "不要的话，"
+	line "就没办法了呢。"
 	done
 
 _WrongMon3Text::
-	text "<⋯>　これ"
+	text "……你并没有"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "じゃ　ないわー"
-
-	para "てに　いれたら"
-	line "ぜったい　とりかえてよねっ！"
+	text "啊。"
+	para "如果你捉到了，"
+	line "记得来和我交换！"
 	done
 
 _Thanks3Text::
-	text "ありがとね"
+	text "非常感谢！"
 	done
 
 _AfterTrade3Text::
 	text_ram wInGameTradeReceiveMonName
-	text "　げんき？"
-	line "わたしの　@"
+	text_start
+	line "过得还好吗？"
+	para "我的@"
 	text_ram wInGameTradeGiveMonName
-	text "は　げんきよ"
+	text_start
+	line "很有精神哦！"
 	done
 
 _UsedCutText::
-	text_ram wNameBuffer
-	text "は"
-	line "いあいぎりで　きりまくった！"
+	text_ram wBattleMenuCurrentPP
+	text_start
+	line "使用了居合斩！"
 	prompt

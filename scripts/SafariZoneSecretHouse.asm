@@ -33,10 +33,10 @@ SafariZoneSecretHouseFishingGuruText:
 	text_end
 
 .ReceivedHM03Text:
-	text "<PLAYER>は　かかりいん　から"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

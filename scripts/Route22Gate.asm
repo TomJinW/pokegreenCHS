@@ -95,8 +95,8 @@ Route22GateGuardICantLetYouPassText:
 	text_end
 
 Route22GateGuardGoRightAheadText:
-	text "おおーッ！"
-	line "それは　たしかに　グレーバッジ！"
-	cont "どうぞ　とおって　ください！@"
+	text "噢～～！"
+	line "那确实是灰色徽章！"
+	cont "你可以过去了！@"
 	sound_get_item_1
 	text_end

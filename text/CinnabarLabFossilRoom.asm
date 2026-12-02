@@ -1,72 +1,61 @@
 _CinnabarLabFossilRoomScientist1Text::
-	text "はいー！"
-
-	para "わたしは　エラーイ　はかせ"
-
-	para "いつも　めずらしい　カセキ"
-	line "けんきゅう　してる　アルよ！"
-
-	para "あなた！"
-	line "いい　カセキ　もってるか？"
+	text "是啰～！"
+	para "我是熊厉害博士的啰！"
+	para "我致力于研究"
+	line "罕见的#的啰！"
+	para "你啰！"
+	line "有没有了不得的化石的啰？"
 	prompt
 
 _CinnabarLabFossilRoomScientist1NoFossilsText::
-	text "もってない　アルね<⋯>"
+	text "你没有的啰……"
 	done
 
 _CinnabarLabFossilRoomScientist1GoForAWalkText::
-	text "ちょっと　じかん　かかるよ！"
-
-	para "そこらへんを　すこし　"
-	line "ブラブラ　してくると　よろしー！"
+	text "需要花一点时间哦！"
+	para "你就在这附近稍微"
+	line "溜达溜达吧——！"
 	done
 
 _CinnabarLabFossilRoomScientist1FossilIsBackToLifeText::
-	text "おそいねー！"
-
-	para "もう　カセキ　いきかえったよー！"
-
-	para "やっぱり　カセキは"
+	text "你来得好晚啊～！"
+	para "你的化石已经"
+	line "恢复生气了哦——！"
+	para "果然化石就是"
 	line "@"
 	text_ram wStringBuffer
-	text "　だった　アルね！"
+	text "的啰！"
 	prompt
 
 _CinnabarLabFossilRoomScientist1SeesFossilText::
-	text "おお！"
-	line "それは　@"
-	text_ram wNameBuffer
+	text "哇喔！那个是"
+	line "@"
+	text_ram wBattleMenuCurrentPP
 	text "！"
-
-	para "おお　むかしの　#"
+	para "它是很久很久以前的#"
 	line "@"
 	text_ram wStringBuffer
-	text "　いう　カセキね！"
-
-	para "わたしの　つくった"
-	line "カセキ　さいせい　マシンで"
-
-	para "これ！"
-	line "いきかえらせて　みせるね！"
+	text "的化石啰！"
+	para "让我用我研发的化石再生器"
+	line "把它复活给你看的啰！"
 	done
 
 _CinnabarLabFossilRoomScientist1TakesFossilText::
-	text "はいー！　じゃ　それ"
-	line "はやく　こっちに　よこす　よろし！"
-
-	para "<PLAYER>は　へんな　はかせに"
-	line "@"
-	text_ram wNameBuffer
-	text "を　あずけた！"
+	text "好——！那就"
+	line "快把它交给我吧！"
+	para "<PLAYER>把@"
+	text_ram wBattleMenuCurrentPP
+	text_start
+	line "交给了奇怪的博士！"
 	prompt
 
 _CinnabarLabFossilRoomScientist1GoForAWalkText2::
-	text "ちょっと　じかん　かかるよ！"
-
-	para "そこらへんを　すこし　"
-	line "ブラブラ　してくると　よろしー！"
+	text "需要花一点时间哦！"
+	para "你就在这附近稍微"
+	line "溜达溜达吧——！"
 	done
 
 _CinnabarLabFossilRoomScientist1ComeAgainText::
-	text "じゃー！　また　くる　よろし！"
+	text "再见啰！"
+	line "等你再来的啰！"
 	done

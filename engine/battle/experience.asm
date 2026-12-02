@@ -368,10 +368,10 @@ ExpPointsText:
 	text_end
 
 GrewLevelText:
-	text_ram wNameBuffer
-	text "は"
-	line "レベル@"
+	text_ram wBattleMenuCurrentPP
+	text "上升到了"
+	line "等级@"
 	text_decimal wCurEnemyLevel, 1, 3
-	text "　に　あがった！@"
+	text "！@"
 	sound_level_up
 	text_end

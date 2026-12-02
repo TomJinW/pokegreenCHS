@@ -127,22 +127,20 @@ SilphCo2FSilphWorkerFText:
 	jp TextScriptEnd
 
 .PleaseTakeThisText:
-	text "きゃあ！"
-	line "だめよ　たすけてー！"
-
-	para "<⋯>　あら？"
-	line "<ROCKET>　じゃない"
-	cont "ごめんなさい"
-	cont "あたし　てっきり<⋯>"
-	cont "これ　うちの　せいひん　なの"
-	cont "あげる　から　ゆるしてね"
+	text "哇哇！"
+	line "来人啊！救命！！"
+	para "……咦？"
+	line "你不是火箭队的人啊……"
+	cont "不好意思，是我误会了……"
+	cont "我把我们公司的产品送你，"
+	cont "你就原谅我吧！"
 	prompt
 
 .ReceivedTM36Text:
-	text "<PLAYER>は　おねえさんから"
-	line "@"
+	text "<PLAYER>从船长那里"
+	line "得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

@@ -156,19 +156,18 @@ VermilionGymLTSurgeThunderBadgeInfoText:
 	text_end
 
 VermilionGymLTSurgeReceivedTM24Text:
-	text "<PLAYER>は　マチスから"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_key_item
 	text_start
-
-	para "<TM>２４は"
-	line "でんき　ビリビリ　１０まんボルト"
-
-	para "エレクトリック　#に"
-	line "おしえて　くだサーイ！"
+	para "招式学习器２４是"
+	line "电属性麻麻十万伏特！"
+	para "Please教给"
+	line "electric#噢！"
 	done
+	text_end
 
 VermilionGymLTSurgeTM24NoRoomText:
 	text_far _VermilionGymLTSurgeTM24NoRoomText

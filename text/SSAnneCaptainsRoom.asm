@@ -1,47 +1,36 @@
 _SSAnneCaptainsRoomCaptainIFeelMuchBetterText::
-	text "せんちょう『ふう<⋯>　ありがとう"
-	line "だいぶ　ラクに　なった　みたいだ"
-
-	para "<⋯>なになに　なんだ"
-	line "ひでんの　わざを　みに　きたのか"
-
-	para "げんきな　ときなら　じまんの"
-	line "いあいぎりを　みせるんだがなあ<⋯>"
-
-	para "そうだ！"
-	line "かわりに　これを　あげよう！"
-
-	para "これを　きみの　"
-	line "#に　おしえれば"
-	cont "いつでも　いあいぎりが　みれる！"
+	text "船长：噢……真是感谢你！"
+	line "现在我感觉好多了……"
+	para "什么……？"
+	line "你想要看我表演居合斩？"
+	para "要是我身体状态还行的话"
+	line "就能展示给你看了……"
+	para "对啊！虽然不能亲自展示，"
+	line "但我可以把这个给你啊！"
+	para "让你的#学会的话，"
+	line "不论什么时候，你都可以"
+	cont "看它表演居合斩了！"
 	prompt
 
 _SSAnneCaptainsRoomCaptainNotSickAnymoreText::
-	text "せんちょう『<⋯>ふう！"
-
-	para "らくに　なったし<⋯>"
-	line "そろそろ　じかんだ！"
-
-	para "もうすぐ　サント·アンヌは"
-	line "しゅっぱつ　するよ！"
-
-	para "また　クチバに　くる　ときまで"
-	line "ごきげんよう！"
+	text "船长：呼。"
+	para "这会儿我感觉好多了！"
+	line "差不多该起航了。"
 	done
 
 _SSAnneCaptainsRoomCaptainHM01NoRoomText::
-	text "なんとー！"
-	line "にもつが　いっぱいだ！"
+	text "什么嘛——！"
+	line "行李已满了！"
 	done
 
 _SSAnneCaptainsRoomTrashText::
-	text "あんまり　みないほうが"
-	line "いい　みたいだ<⋯>"
+	text "貌似还是"
+	line "别去看比较好啊……"
 	done
 
 _SSAnneCaptainsRoomSeasickBookText::
-	text "ふなよい　しない"
-	line "ふなのり　にゅうもん<⋯>"
-	cont "<⋯>これは"
-	cont "せんちょうが　よんでいる　ほんだ！"
+	text "《保证不晕船的"
+	line "乘船入门手册》……"
+	cont "……"
+	cont "这是船长正在读的书！"
 	done

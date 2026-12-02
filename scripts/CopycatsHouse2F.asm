@@ -53,36 +53,33 @@ CopycatsHouse2FCopycatText:
 	text_end
 
 .ReceivedTM31Text:
-	text "<PLAYER>は　むすめさんから"
-	line "@"
+	text "<PLAYER>从模仿少女"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>３１の　なかは"
-	line "わたしの　だいすきな　ものまね！"
-
-	para "あなたの　すきな　#に"
-	line "つかって　あげて！@"
+	para "招式学习器３１里面"
+	line "是我最喜欢的“模仿”！"
+	para "给你喜欢的#"
+	line "使用吧！@"
 	text_waitbutton
 	text_end
 
 .TM31ExplanationText:
-	text "<PLAYER>『やあ！　さっきは"
-	line "<TM>　ありがとう！"
-
-	para "<PLAYER>『<⋯>　なーに？"
-
-	para "<PLAYER>『ぼくの　まね　して"
-	line "そんなに　たのしい　かい？"
-
-	para "モノマネむすめ『うん<⋯>！"
-	line "とっても　たのしいー！"
+	text "<PLAYER>：呀！刚才的"
+	line "招式学习器３１谢谢了！"
+	para "<PLAYER>："
+	line "……什～么？"
+	para "<PLAYER>：模仿我"
+	line "有那么愉快吗？"
+	para "模仿少女：嗯……！"
+	line "非～常愉快哦！"
 	done
 
 .TM31NoRoomText:
-	text "にもつが　いっぱいね！@"
+	text "行李已满了呢！"
+	line "@"
 	text_waitbutton
 	text_end
 

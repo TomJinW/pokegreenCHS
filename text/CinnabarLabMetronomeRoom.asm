@@ -1,51 +1,43 @@
 _CinnabarLabMetronomeRoomScientist1Text::
-	text "ちッちッ　ちッ！"
-	line "いい　<TM>を　つくったぜ！"
-
-	para "#に　こいつを　おしえりゃ"
-	line "たのしく　なるぜ！"
+	text "嘁、嘁、嘁！"
+	line "做出个好招式学习器了！"
+	para "#学会这玩意的话，"
+	line "会变得很欢乐的！"
 	prompt
 
 _CinnabarLabMetronomeRoomScientist1TM35ExplanationText::
-	text "ちッ　ちッちッ！"
-	line "これは　ゆびをふる　おと　だぜ！"
-
-	para "ゆびをふると　#は"
-	line "のうみそが　しげき　されて"
-	cont "ふだん　やらないような　わざを"
-	cont "いろいろ　くりだすぜ！"
+	text "嘁、嘁、嘁！"
+	line "这就是“挥指”哦！"
+	para "挥动手指的#的大脑"
+	line "会受到刺激，从而使出"
+	cont "各种平常它不会的招式哦！"
 	done
 
 _CinnabarLabMetronomeRoomScientist1TM35NoRoomText::
-	text "にもつが　おおくて　もてないぞ"
+	text "你的行李鼓鼓囊囊的，"
+	line "拿不下了哦。"
 	done
 
 _CinnabarLabMetronomeRoomScientist2Text::
-	text "そう！　イーブイは"
-	line "３しゅるいの　#に"
-	cont "しんか　する　かのうせいが　ある！"
+	text "是啊！伊布有着能进化成"
+	line "３种#的可能性！"
 	done
 
 _CinnabarLabMetronomeRoomPCText::
-	text "<PC>に"
-	line "でんしメールが　とどいてる！"
-
-	para "<⋯>　<⋯>　<⋯>"
-
-	para "でんせつの　とり#は"
-	line "３しゅるい<⋯>　ファイヤー"
-	cont "サンダー　フリーザー<⋯>"
-	cont "しかし　どこに　いるのか"
-	cont "まだ　わかって　ません"
-
-	para "こんど　ハナダ　どうくつに"
-	line "ちょうさに　いきます"
-	cont "<⋯>　まずは　ほうこく　まで"
-	cont "#　ちょうさ　たい"
-
-	para "<⋯>　<⋯>　<⋯>"
+	text "电脑里"
+	line "收到了一封邮件！"
+	para "……"
+	para "有三只传说中的鸟#，"
+	line "分别是火焰鸟、"
+	cont "闪电鸟和急冻鸟。"
+	para "可是现在依然没有人知晓"
+	line "究竟能在哪里遇到它们。"
+	para "接下来我们将"
+	line "前去华蓝洞窟调查。"
+	para "总之先报告到这里。"
+	line "……#调查队敬上"
 	done
 
 _CinnabarLabMetronomeRoomAmberPipeText::
-	text "コハクの　パイプが　ある！"
+	text "有一根琥珀的烟斗！"
 	done

@@ -80,6 +80,7 @@ RocketHideoutElevatorText:
 	jp TextScriptEnd
 
 .AppearsToNeedKeyText:
-	text "カギが　ひつよう　みたいだな@"
+	text "看来需要钥匙"
+	line "才能启动它。@"
 	text_waitbutton
 	text_end

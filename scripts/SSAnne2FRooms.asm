@@ -132,9 +132,9 @@ SSAnne2FRoomsGentleman4Text:
 	jp TextScriptEnd
 
 .Text:
-	text "にんげんを　のせて"
-	line "みずの　うえ　はしる　#"
-	cont "みたこと　ある　アルよ！"
+	text "没错没错！"
+	line "我见过载着人在水上移动的"
+	cont "#！"
 	done
 
 SSAnne2FRoomsGrampsText:
@@ -144,8 +144,9 @@ SSAnne2FRoomsGrampsText:
 	jp TextScriptEnd
 
 .Text:
-	text "ほそい　き　なら　#の"
-	line "いあいぎりで　きりたおせる　じゃろ"
+	text "细枝小树的话，可以用"
+	line "#招式“居合斩”"
+	cont "来砍倒！"
 	done
 
 SSAnne2FRoomsGentleman5Text:
@@ -155,11 +156,10 @@ SSAnne2FRoomsGentleman5Text:
 	jp TextScriptEnd
 
 .Text:
-	text "セキチク　シティ　サファリ　ゾーン"
-	line "いった　こと　あるかね？"
-
-	para "あそこは　めずらしい　#が"
-	line "たくさん　いた！"
+	text "不知道你去没去过"
+	line "浅红市的狩猎地带呢？"
+	para "那里有许许多多"
+	line "少见的#！"
 	done
 
 SSAnne2FRoomsLittleBoyText:
@@ -169,9 +169,9 @@ SSAnne2FRoomsLittleBoyText:
 	jp TextScriptEnd
 
 .Text:
-	text "パパも　ぼくも"
-	line "サファリ　ゾーン　だいすき！"
-	cont "また　あそびに　いきたいな！"
+	text "爸爸和我都"
+	line "最喜欢狩猎地带了！"
+	cont "好想再去那里玩儿啊！"
 	done
 
 SSAnne2FRoomsBrunetteGirlText:
@@ -181,9 +181,9 @@ SSAnne2FRoomsBrunetteGirlText:
 	jp TextScriptEnd
 
 .Text:
-	text "せんちょうさん　みたんだけど"
-	line "ぐあい　わるいって"
-	cont "まっさおな　かお　してたよ！"
+	text "我看到船长先生了。"
+	line "他说他有些不舒服，"
+	cont "脸色也很糟糕呢！"
 	done
 
 SSAnne2FRoomsBeautyText:
@@ -193,6 +193,6 @@ SSAnne2FRoomsBeautyText:
 	jp TextScriptEnd
 
 .Text:
-	text "けっこう　おおい　らしいわ！"
-	line "ふなよい　する　ひと！"
+	text "好像有好多人"
+	line "容易晕船呢！"
 	done

@@ -1,4 +1,4 @@
 _Route12Gate1FGuardText::
-	text "２かいは　みはらしの　よい"
-	line "てんぼうだいに　なってます"
+	text "２楼是可以鸟瞰美景的"
+	line "展望台。"
 	done

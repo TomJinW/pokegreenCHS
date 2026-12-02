@@ -1,18 +1,18 @@
 _LoreleisRoomLoreleiEndBattleText::
-	text "<⋯>　なんて　やつなの！"
+	text "真是个厉害的家伙！"
 	prompt
 
 _LoreleisRoomLoreleiAfterBattleText::
-	text "すこしは　できる　みたいね！"
-	line "わかった<⋯>！"
-	cont "つぎの　へやに　すすむと　いいわ！"
-
-	para "#　リーグ　しんの　パワーは"
-	line "まだまだ<⋯>！"
-	cont "こんな　ものじゃ　ないわよ！"
+	text "比我预想中有本事呢！"
+	line "好吧……！"
+	cont "你可以前往下一个房间了！"
+	para "不过，"
+	line "#联盟真正的力量"
+	cont "还在后头呢……！"
+	cont "可没有你想的那么简单！"
 	done
 
 _LoreleisRoomLoreleiDontRunAwayText::
-	text "だれかの　こえが　きこえる<⋯>"
-	line "「にげては　ならん！」"
+	text "听到了某人的声音："
+	line "“不能逃走呀！”"
 	done

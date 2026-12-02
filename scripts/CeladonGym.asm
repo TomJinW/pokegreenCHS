@@ -146,20 +146,19 @@ CeladonGymRainbowBadgeInfoText:
 	text_end
 
 CeladonGymReceivedTM21Text:
-	text "<PLAYER>は　エリカ　から"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>２１の　なかは"
-	line "メガドレイン　です"
-
-	para "あたえた　ダメージの　はんぶんが"
-	line "#の　えいように　なる"
-	cont "すばらしい　わざ　です"
+	para "招式学习器２１是"
+	line "“超级吸取”。"
+	para "这个优秀的招式能把"
+	line "向对方造成的伤害中的一半"
+	cont "转化为#的营养。"
 	done
+	text_end
 
 CeladonGymTM21NoRoomText:
 	text_far _CeladonGymTM21NoRoomText
@@ -172,20 +171,19 @@ CeladonGymCooltrainerF1Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF1BattleText:
-	text "あッ！　おとこ！"
-
-	para "ここは　ねー！　おんなのこ　しか"
-	line "はいっちゃ　いけないの！"
+	text "喂，男生！"
+	para "这里只允许"
+	line "女生进来呢！"
 	done
 
 CeladonGymCooltrainerF1EndBattleText:
-	text "らんぼう　なんだから"
+	text "你可真粗鲁。"
 	prompt
 
 CeladonGymCooltrainerF1AfterBattleText:
-	text "ベー！"
-	line "エリカさんに"
-	cont "やられ　ちゃえば　いいのよ"
+	text "呸！"
+	line "真希望莉佳能替我"
+	cont "好好教训教训你。"
 	done
 
 CeladonGymBeauty1Text:
@@ -195,21 +193,19 @@ CeladonGymBeauty1Text:
 	jp TextScriptEnd
 
 CeladonGymBeauty1BattleText:
-	text "あら！"
-	line "おんな　ばっかりで"
-	cont "たいくつ　してたのよ！"
+	text "哎呀！这里只有女孩，"
+	line "我正好觉得有些无聊呢！"
 	done
 
 CeladonGymBeauty1EndBattleText:
-	text "やんなっちゃう"
+	text "我讨厌你。"
 	prompt
 
 CeladonGymBeauty1AfterBattleText:
-	text "くさに　よわい　のは"
-	line "みず　タイプ　だけ　じゃ　ないわ"
-
-	para "じめん　タイプ　と　いわ　タイプも"
-	line "わたし　たちの　えじきよ！"
+	text "草属性不止是对"
+	line "水属性有优势哦。"
+	para "在我们面前，地面属性和"
+	line "岩石属性也只有挨打的份！"
 	done
 
 CeladonGymCooltrainerF2Text:
@@ -219,18 +215,18 @@ CeladonGymCooltrainerF2Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF2BattleText:
-	text "あれー！　あんた　さっき"
-	line "ここ　のぞいてた　おとこ　じゃない？"
+	text "嗯？你是不是刚才"
+	line "在偷窥这里的男生……？"
 	done
 
 CeladonGymCooltrainerF2EndBattleText:
-	text "おめめ　ぱちくり"
+	text "头晕目眩。"
 	prompt
 
 CeladonGymCooltrainerF2AfterBattleText:
-	text "あんた"
-	line "ほんとに　のぞき　じゃない？"
-	cont "さいきん　おおい　のよ"
+	text "你"
+	line "真的没有偷窥吗？"
+	cont "我们最近抓到很多哦。"
 	done
 
 CeladonGymBeauty2Text:
@@ -240,23 +236,22 @@ CeladonGymBeauty2Text:
 	jp TextScriptEnd
 
 CeladonGymBeauty2BattleText:
-	text "ねえ<⋯>　みて！"
-	line "これ　わたしの　#！"
-
-	para "くさ　タイプは　そだてる　のが"
-	line "らくな　ところが　いいわ"
+	text "那个……快看！"
+	line "这是我的#！"
+	para "草属性#很好的，"
+	line "它们很容易培育的。"
 	done
 
 CeladonGymBeauty2EndBattleText:
-	text "やーん！"
+	text "不要啊！"
 	prompt
 
 CeladonGymBeauty2AfterBattleText:
-	text "うちの　ジムは　つかう　#"
-	line "ぜーんぶ　くさ　タイプ！"
-
-	para "だって　#の　ほかに"
-	line "いけばな　きょうしつ　やってるから"
+	text "我们道馆使用的#"
+	line "全部都是草属性的！"
+	para "因为这里除了是"
+	line "#道馆，"
+	cont "还兼做插花教室。"
 	done
 
 CeladonGymCooltrainerF3Text:
@@ -266,19 +261,20 @@ CeladonGymCooltrainerF3Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF3BattleText:
-	text "こら！　むし　#　とか"
-	line "ほのお　#　は　きらい　なの"
-	cont "ここに　もち　こまないでよ！"
+	text "喂！我们讨厌"
+	line "虫#或火#！"
+	cont "别把它们带到这里来！"
 	done
 
 CeladonGymCooltrainerF3EndBattleText:
-	text "あ！　こいつう！"
+	text "啊！你这家伙！"
 	prompt
 
 CeladonGymCooltrainerF3AfterBattleText:
-	text "きみねー！　リーダーの　エリカさんは"
-	line "おしとやか　だけど　このへん　じゃ"
-	cont "ゆうめいな　<TRAINER>　なんだから！"
+	text "你听好了！我们的馆主莉佳"
+	line "虽然是一名淑女，"
+	cont "但也是这里远近闻名的"
+	cont "训练家！"
 	done
 
 CeladonGymBeauty3Text:
@@ -288,19 +284,20 @@ CeladonGymBeauty3Text:
 	jp TextScriptEnd
 
 CeladonGymBeauty3BattleText:
-	text "あなた　ごしゅみは<⋯>？"
-	line "<⋯>　はい！"
-	cont "#を　しょうしょう"
+	text "你的兴趣是……？"
+	line "……对了！"
+	cont "让我们玩会#对战吧！"
 	done
 
 CeladonGymBeauty3EndBattleText:
-	text "けっこうな　おてまえで"
+	text "你真是本领高强。"
 	prompt
 
 CeladonGymBeauty3AfterBattleText:
-	text "わたし　らいしゅう　おみあい　なの"
-	line "#　さそわれても　はしたない"
-	cont "たたかい　しない　ように　しなきゃ"
+	text "我下周就要去相亲了。"
+	line "如果到时候被邀请进行"
+	cont "#对战的话，"
+	cont "我可一定得保持风度才行。"
 	done
 
 CeladonGymCooltrainerF4Text:
@@ -310,19 +307,18 @@ CeladonGymCooltrainerF4Text:
 	jp TextScriptEnd
 
 CeladonGymCooltrainerF4BattleText:
-	text "タマムシ　ジムに　ようこそ！"
-
-	para "おんなのこ　だからって"
-	line "ゆだん　しない　ほうが　いいわよ！"
+	text "欢迎光临玉虹道馆！"
+	para "别因为这里全都是女生"
+	line "就放松警惕了哦！"
 	done
 
 CeladonGymCooltrainerF4EndBattleText:
-	text "やる　じゃない！"
+	text "你可真厉害啊！"
 	prompt
 
 CeladonGymCooltrainerF4AfterBattleText:
-	text "きょうは　つよい　#"
-	line "もって　こなかった　から<⋯>"
-
-	para "こんど　やる　ときは　まけないわ"
+	text "今天我没带"
+	line "厉害的#……"
+	para "所以下次再较量时，"
+	line "我是不会输给你的。"
 	done

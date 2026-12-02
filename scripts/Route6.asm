@@ -48,7 +48,8 @@ Route6CooltrainerM1EndBattleText:
 
 Route6CooltrainerM1AfterBattleText: ; used by both COOLTRAINER_M1 and COOLTRAINER_F1
 Route6CooltrainerF1AfterBattleText:
-	text "<⋯>　<⋯>　ひそ　ひそ<⋯>"
+	text "…………"
+	line "窸窸窣窣……"
 	done
 
 Route6CooltrainerF1Text:

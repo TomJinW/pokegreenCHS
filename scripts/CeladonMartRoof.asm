@@ -139,99 +139,88 @@ CeladonMartRoofLittleGirlGiveHerWhichDrinkText:
 	text_end
 
 CeladonMartRoofLittleGirlYayFreshWaterText:
-	text "わーい！"
-
-	para "おいしいみず　くれるの？"
-
-	para "ごちそう　さま！"
-
-	para "おれいに　わたしの　たからもの"
-	line "これ　あげるね！@"
+	text "哇～哦！"
+	para "这个美味之水"
+	line "是送给我的吗？"
+	para "多谢款待！"
+	para "作为回礼，"
+	line "就把我的宝物送给你吧！@"
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlReceivedTM13Text:
-	text "<PLAYER>は　おんなのこ　から"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_start
-
 	para "@"
 	text_ram wStringBuffer
-	text "の　なかは"
-	line "れいとうビーム　なの！"
-
-	para "たまに　あいてを"
-	line "こおらせる　ことが　あるわ@"
+	text "是"
+	line "“冰冻光束”哦！"
+	para "它有时可以让对方"
+	line "陷入冰冻状态！@"
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlYaySodaPopText:
-	text "わーい！"
-
-	para "サイコソーダ　くれるの？"
-
-	para "ごちそうさま！"
-
-	para "おれいに　わたしの　たからもの"
-	line "これ　あげるね！@"
+	text "哇～哦！"
+	para "这个劲爽汽水"
+	line "是送给我的吗？"
+	para "多谢款待！"
+	para "作为回礼，"
+	line "就把我的宝物送给你吧！@"
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlReceivedTM48Text:
-	text "<PLAYER>は　おんなのこから"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_start
-
 	para "@"
 	text_ram wStringBuffer
-	text "の　なかは"
-	line "いわなだれ　なの！"
-
-	para "たまに　あいてを"
-	line "きぜつ　させる　ことが　あるわ@"
+	text "是"
+	line "“岩崩”哦！"
+	para "它有时可以让对方"
+	line "害怕哦！@"
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlYayLemonadeText:
-	text "わーい！"
-
-	para "ミックスオレ　くれるの？"
-
-	para "ごちそうさま！"
-
-	para "おれいに　わたしの　たからもの"
-	line "これ　あげるね！@"
+	text "哇～哦！"
+	para "这个果汁牛奶"
+	line "是送给我的吗？"
+	para "多谢款待！"
+	para "作为回礼，"
+	line "就把我的宝物送给你吧！@"
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlReceivedTM49Text:
-	text "<PLAYER>は　おんなのこから"
-	line "<TM>４９を　もらった！@"
+	text "<PLAYER>从女孩那里"
+	line "得到了TM49！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>４９の　なかは"
-	line "トライアタック　なの！"
-
-	para "たまに　あいてを"
-	line "まひ　させる　ことが　あるわ@"
+	para "招式学习器４９是"
+	line "“三重攻击”！"
+	cont "有时可以让对方"
+	cont "陷入麻痹状态呢。@"
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlNoRoomText:
-	text "にもつ　いっぱいよ！@"
+	text "你已经拿不下了！"
+	done
 	text_waitbutton
 	text_end
 
 CeladonMartRoofLittleGirlImNotThirstyText:
-	text "うーん！"
-	line "やっぱり　がまん　する！@"
+	text "嗯……！"
+	line "我还是再忍一忍好了！@"
 	text_waitbutton
 	text_end
 

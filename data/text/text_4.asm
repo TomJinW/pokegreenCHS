@@ -1,159 +1,152 @@
 _PokemartGreetingText::
-	text "ようこそ！"
-	next "おさがしものですか？"
+	text "欢迎光临！"
+	next "请问您想要什么？"
 	done
 
 _PokemonFaintedText::
-	text_ram wNameBuffer
-	text "は　ちからつきた"
+	text_ram wBattleMenuCurrentPP
+	text_start
+	line "倒下了！"
 	done
 
 _PlayerBlackedOutText::
-	text "<PLAYER>の　てもとには"
-	line "たたかえる#が　もういない！"
-
-	para "<PLAYER>は"
-	line "めのまえが　まっくらに　なった！"
+	text "<PLAYER>的手上"
+	line "没有可以战斗的#！"
+	para "<PLAYER>的眼前"
+	line "一片漆黑！"
 	prompt
 
 _RepelWoreOffText::
-	text "スプレーの　こうかがきれた"
+	text "喷雾的效果消失了。"
 	done
 
 _PokemartBuyingGreetingText::
-	text "ゆっくり　ごらんになって　ください"
+	text "请慢慢挑选。"
 	done
 
 _PokemartTellBuyPriceText::
 	text_ram wStringBuffer
-	text "ですね"
-	line "@"
+	text "吗？"
+	line "一共是¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "円に　なりますが？"
+	text "。"
+	cont "可以吗？"
 	done
 
 _PokemartBoughtItemText::
-	text "はい　どうぞ"
-	line "まいど　ありがとう　ございます"
+	text "请拿好。"
+	line "谢谢惠顾。"
 	prompt
 
 _PokemartNotEnoughMoneyText::
-	text "おかねが　たりないようですね"
+	text "您的钱不够呢！"
 	prompt
 
 _PokemartItemBagFullText::
-	text "それいじょう　もちきれませんね"
-	line "いらないモノを　せいりしてください"
+	text "您已经拿不下了呢！"
 	prompt
 
 _PokemonSellingGreetingText::
-	text "どれを　うっていただけますか？"
+	text "要卖什么呢？"
 	done
 
 _PokemartTellSellPriceText::
-	text "それでしたら　@"
+	text "那么，我退您"
+	line "¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "円で　"
-	line "おひきとりいたしましょう"
+	text "吧。"
 	done
 
 _PokemartItemBagEmptyText::
-	text "かいとれる　しなものは"
-	line "おもちで　ないようです"
+	text "您没有任何"
+	line "可以出售的道具。"
 	prompt
 
 _PokemartUnsellableItemText::
-	text "<⋯>そのしなものに　おねだんを"
-	line "おつけするわけには　まいりません"
+	text "我不能收购"
+	line "那个道具。"
 	prompt
 
 _PokemartThankYouText::
-	text "ありがとう　ございました"
+	text "欢迎再次光临！"
 	done
 
 _PokemartAnythingElseText::
-	text "そのほかに　わたくしどもで"
-	line "おちからに　なれることは？"
+	text "还有什么"
+	line "其他需要吗？"
 	done
 
 _WhichMoveToForgetText::
-	text "どの　わざを"
-	next "わすれさせたい？"
+	text "要忘记"
+	next "哪个招式呢？"
 	done
 
 _AbandonLearningText::
-	text "それでは<⋯>　@"
+	text "那么，要放弃学习"
+	line "@"
 	text_ram wStringBuffer
-	text "を"
-	line "おぼえるのを　あきらめますか？"
+	text "吗？"
 	done
 
 _DidNotLearnText::
 	text_ram wLearnMoveMonName
-	text "は　@"
+	text "没有学习"
+	line "@"
 	text_ram wStringBuffer
-	text "を"
-	line "おぼえずに　おわった！"
+	text "就结束了！"
 	prompt
 
 _TryingToLearnText::
 	text_ram wLearnMoveMonName
-	text "は　あたらしく"
-	line "@"
+	text_start
+	line "想要学习@"
 	text_ram wStringBuffer
-	text "を　おぼえたい<⋯>！"
-
-	para "しかし　@"
+	text "！"
+	para "但是，@"
 	text_ram wLearnMoveMonName
-	text "は　わざを　４つ"
-	line "おぼえるので　せいいっぱいだ！"
-
-	para "@"
+	text_start
+	line "已经学习了４个招式。"
+	para "为了学习@"
 	text_ram wStringBuffer
-	text "の　かわりに"
-	line "ほかの　わざを　わすれさせますか？"
+	text_start
+	line "要忘记其他的招式吗？"
 	done
 
 _HMCantDeleteText::
-	text "それは　たいせつなわざです"
-	line "わすれさせることは　できません！"
+	text "这是非常重要的招式"
+	line "无法忘记！"
 	prompt
 
 _PokemonCenterWelcomeText::
-	text "ようこそ！"
-	line "#センターへ"
-
-	para "ここでは　#の"
-	line "たいりょく　かいふくを　いたします"
+	text "欢迎光临！"
+	line "这里是#中心。"
+	para "我们能让您的#"
+	line "完全恢复健康！"
 	prompt
 
 _NeedYourPokemonText::
-	text "それでは"
-	line "あずからせて　いただきます！"
+	text "那么，"
+	line "就交给我吧！"
 	done
 
 _PokemonFightingFitText::
-	text "おまちどうさまでした！"
-	line "おあずかりした　#は"
-	cont "みんな　げんきに　なりましたよ！"
+	text "交给我的#"
+	line "全都变得精力充沛了哦！"
 	prompt
 
 _CableClubNPCAreaReservedFor2FriendsLinkedByCableText::
-	text "こちらは　ともだちと"
-	line "つうしんケーブルを　つないだ"
-
-	para "かたがたを　とくべつに！"
-	line "ごあんない　いたして　おります"
+	text "这里是留给"
+	line "使用连接线的两位朋友"
+	cont "而专门设置的地方。"
 	done
 
 _CableClubNPCWelcomeText::
-	text "つうしん　ケーブル　クラブに"
-	line "ようこそ！"
+	text "欢迎来到"
+	line "连接线俱乐部！"
 	done
 
 _CableClubNPCPleaseApplyHereHaveToSaveText::
-	text "うけつけは　こちらです"
-
-	para "つうしんを　はじめるまえに"
-	line "レポートを　かきます"
+	text "请在这里登记。"
+	para "在开始连接之前，"
+	line "必须先进行记录。"
 	done

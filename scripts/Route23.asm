@@ -247,22 +247,20 @@ Route23YouDontHaveTheBadgeYetText:
 	jp TextScriptEnd
 
 Route23OhThatIsTheBadgeText:
-	text "ここから　さきは<⋯>"
-	line "@"
-	text_ram wNameBuffer
-	text "　バッジを"
-	cont "もった　もの　だけが　すすめる！"
-
-	para "むむッ<⋯>！"
-	line "それは　@"
-	text_ram wNameBuffer
-	text "　バッジ！@"
+	text "前方只有携带@"
+	text_ram wBattleMenuCurrentPP
+	text "的人"
+	line "才能通行！"
+	para "那那……！"
+	line "那是@"
+	text_ram wBattleMenuCurrentPP
+	text "没错！@"
 	sound_get_item_1
 	text_start
-
-	para "わかった<⋯>！"
-	line "この　さきへ　すすみなさい！"
+	para "我明白了……"
+	line "请往前走吧！"
 	done
+	text_end
 
 Route23VictoryRoadGateSignText:
 	text_far _Route23VictoryRoadGateSignText

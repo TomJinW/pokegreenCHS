@@ -1,4 +1,4 @@
 _BrunosRoomBrunoDontRunAwayText::
-	text "だれかの　こえが　きこえる<⋯>"
-	line "「にげては　ならん！」"
+	text "听到了某人的声音："
+	line "“不能逃走呀！”"
 	done

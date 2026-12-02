@@ -87,6 +87,7 @@ DisplayNamingScreen:
 	set BIT_NO_TEXT_DELAY, [hl]
 	call GBPalWhiteOutWithDelay3
 	call ClearScreen
+	call LoadFontTilePatterns ; CHS: the keyboard writes kana tiles directly; the DFS may have reused them
 	call UpdateSprites
 	ld b, SET_PAL_GENERIC
 	call RunPaletteCommand

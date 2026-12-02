@@ -1,3 +1,3 @@
 _CeladonMansionRoofHouseSignText::
-	text "わしは　なんでも　おみとおし！"
+	text "我啥都知道！"
 	done

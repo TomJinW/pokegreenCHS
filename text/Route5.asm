@@ -1,4 +1,4 @@
 _Route5UndergroundPathSignText::
-	text "ここから　ちか　つうろ"
-	line "ハナダ　シティ　<⋯>　クチバ　シティ"
+	text "前方是地下通道"
+	line "华蓝市　……　枯叶市"
 	done

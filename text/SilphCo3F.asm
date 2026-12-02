@@ -1,44 +1,40 @@
 _SilphCo3FSilphWorkerMWhatShouldIDoText::
-	text "ぼく　シルフ　カンパニーの"
-	line "しゃいんです<⋯>　おろおろ"
+	text "我……我是……"
+	line "我是西尔佛公司的员工……"
 	done
 
 _SilphCo3FSilphWorkerMYouSavedUsText::
-	text "<PLAYER>くんと"
-	line "#の　おかげで"
-	cont "ほんと　たすかったよ"
+	text "多亏了你和你的#，"
+	line "我们才能得救！"
 	done
 
 _SilphCo3FRocketBattleText::
-	text "おれたちの　じゃまを　する"
-	line "やつは　じゃま　なのだ！"
+	text "妨碍我们的家伙"
+	line "都很碍眼！"
 	done
 
 _SilphCo3FRocketEndBattleText::
-	text "まいった！"
+	text "唔！我输了！"
 	prompt
 
 _SilphCo3FRocketAfterBattleText::
-	text "<⋯>　では　ヒントだ！"
-	line "しまってる　ドアの　カギは"
-	cont "カード　キーで　あけられる"
+	text "……那么，给你一个提示。"
+	line "可以用钥匙卡"
+	cont "打开关闭的大门。"
 	done
 
 _SilphCo3FScientistBattleText::
-	text "わたしは"
-	line "シルフ　カンパニーより"
-	cont "<ROCKET>に　みかた　する！"
+	text "比起西尔佛公司，"
+	line "我更愿意支持火箭队！"
 	done
 
 _SilphCo3FScientistEndBattleText::
-	text "やるねえ！"
+	text "有两下子啊！"
 	prompt
 
 _SilphCo3FScientistAfterBattleText::
-	text "<⋯>　なに"
-
-	para "<ROCKET>の　れんちゅうが"
-	line "おもう　ぞんぶん"
-	cont "#の　けんきゅうを"
-	cont "させて　くれるって　いったんでね"
+	text "……干嘛？"
+	para "火箭队的人说了，"
+	line "今后我想怎么研究#"
+	cont "就怎么研究#。"
 	done

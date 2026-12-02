@@ -170,24 +170,19 @@ OakSpeechText1:
 	text_end
 
 OakSpeechText2:
-	text "この　せかいには"
-	line "ポケット　モンスターと　よばれる"
-
-	para "いきもの　たちが"
-	line "いたるところに　すんでいる！@"
-; BUG: The cry played does not match the sprite displayed.
+	text "在这个世界上，"
+	line "到处生活着一种"
+	cont "叫做精灵#的生物！@"
 	sound_cry_nidorina
 	text_start
-
-	para "その　#　という　いきものを"
-	line "ひとは　ペットに　したり"
-	cont "しょうぶに　つかったり···"
-
-	para "そして···"
-
-	para "わたしは　この　#の"
-	line "けんきゅうを　してる　というわけだ"
+	para "对有些人来说，"
+	line "#是他们的宠物，"
+	cont "也有人把它们用于对战。"
+	para "至于我……"
+	para "作为一名博士，"
+	line "我正在研究它们。"
 	prompt
+	text_end
 
 IntroducePlayerText:
 	text_far _IntroducePlayerText

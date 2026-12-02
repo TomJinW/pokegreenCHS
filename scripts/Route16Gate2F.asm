@@ -25,8 +25,8 @@ Route16Gate2FLittleGirlText:
 	jp TextScriptEnd
 
 .Text:
-	text "うふふ！"
-	line "これから　サイクリングに　いくの"
+	text "呜呵呵！"
+	line "所以就来自行车道了。"
 	done
 
 Route16Gate2FLeftBinocularsText:
@@ -35,9 +35,8 @@ Route16Gate2FLeftBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "タマムシ　デパートが　みえる！"
+	text "使用望远镜观看！"
+	para "看见了玉虹百货公司！"
 	done
 
 Route16Gate2FRightBinocularsText:
@@ -46,8 +45,7 @@ Route16Gate2FRightBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "むこうに　うみの　うえを　とおる"
-	line "ながーい　みちが　みえる！"
+	text "使用望远镜观看！"
+	para "看见一条长长的道路"
+	line "横跨在海上！"
 	done

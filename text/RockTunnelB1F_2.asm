@@ -1,19 +1,19 @@
 _RockTunnelB1FHiker3AfterBattleText::
-	text "おれも　ぼうずに　まけない"
-	line "#を　そだてて　おくぜ！"
+	text "今后我培育出的#"
+	line "肯定不会输给你的！"
 	done
 
 _RockTunnelB1FSuperNerd3BattleText::
-	text "いえに　いる　ときは"
-	line "#の　イラスト　とか　かいてる"
+	text "平时在家的时候，"
+	line "我会画画#的插画。"
 	done
 
 _RockTunnelB1FSuperNerd3EndBattleText::
-	text "ああ<⋯>"
-	line "ぼく　くたびれた"
+	text "呼……"
+	line "累死我了。"
 	prompt
 
 _RockTunnelB1FSuperNerd3AfterBattleText::
-	text "ぼくは　たたかうの　むいて　ないな"
-	line "かえって　イラスト　でも　かいてよう"
+	text "看来我不擅长战斗。"
+	line "还是回家画画去吧。"
 	done

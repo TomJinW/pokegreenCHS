@@ -580,67 +580,59 @@ ItemUseBall:
 	jp RemoveItemFromInventory
 
 ItemUseBallText00:
-;"It dodged the thrown ball!"
-;"This pokemon can't be caught"
-	text "よけられた！"
-	line "こいつは　つかまりそうにないぞ！"
+	text "被躲开了！"
+	para "这家伙"
+	line "似乎捉不了的样子！"
 	prompt
 
 ItemUseBallText01:
-;"You missed the pokemon!"
-	text "#に"
-	line "うまく　あたらなかった！"
+	text "没能顺利"
+	line "投中#！"
 	prompt
 
 ItemUseBallText02:
-;"Darn! The pokemon broke free!"
-	text "ざんねん！　#が"
-	line "ボールから　でてしまった！"
+	text "不行！#从"
+	line "球里挣脱出来了！"
 	prompt
 
 ItemUseBallText03:
-;"Aww! It appeared to be caught!"
-	text "ああ！"
-	line "つかまえたと　おもったのに！"
+	text "啊啊！"
+	line "还以为捉到了！"
 	prompt
 
 ItemUseBallText04:
-;"Shoot! It was so close too!"
-	text "おしい！"
-	line "あと　ちょっとの　ところだったのに！"
+	text "可惜啊！"
+	line "就还差一点点了！"
 	prompt
 
 ItemUseBallText05:
-;"All right! {MonName} was caught!"
-;play sound
-	text "やったー！"
-	line "@"
+	text "太好了！"
+	line "捉到@"
 	text_ram wEnemyMonNick
-	text "を　つかまえたぞ！@"
+	text "了！@"
 	sound_caught_mon
 	text_promptbutton
 	text_end
 
 ItemUseBallText07:
-;"X was transferred to Bill's PC"
+	text "将@"
 	text_ram wBoxMonNicks
-	text "は　マサキの　ところへ"
-	line "てんそうされた！"
+	text_start
+	line "传送到了正辉的电脑！"
 	prompt
 
 ItemUseBallText08:
-;"X was transferred to someone's PC"
+	text "将@"
 	text_ram wBoxMonNicks
-	text "は　だれかの　<PC>に"
-	line "てんそうされた！"
+	text_start
+	line "传送到了某人的电脑！"
 	prompt
 
 ItemUseBallText06:
-;"New DEX data will be added..."
-;play sound
+	text "@"
 	text_ram wEnemyMonNick
-	text "の　データが　あたらしく"
-	line "#ずかんに　セーブされます！@"
+	text "的资料"
+	line "被添加到#图鉴里了！@"
 	sound_dex_page_added
 	text_promptbutton
 	text_end
@@ -2334,25 +2326,29 @@ BoxFullCannotThrowBallText:
 	text_end
 
 ItemUseText00:
-	text "<PLAYER>は@"
+	text "<PLAYER>使用了@"
 	text_low
 	text_ram wStringBuffer
-	text "を　つかった！"
+	text "！"
 	done
+	text_end
 
 GotOnBicycleText:
-	text "<PLAYER>は@"
+	text "<PLAYER>骑上了@"
 	text_low
 	text_ram wStringBuffer
-	text "に　のった"
+	text "！"
 	prompt
+	text_end
 
 GotOffBicycleText:
-	text "<PLAYER>は@"
+	text "<PLAYER>@"
 	text_low
+	text "从@"
 	text_ram wStringBuffer
-	text "から　おりた"
+	text "上下来了。"
 	prompt
+	text_end
 
 ; restores bonus PP (from PP Ups) when healing at a pokemon center
 ; also, when a PP Up is used, it increases the current PP by one PP Up bonus

@@ -124,24 +124,24 @@ HiddenCoins:
 INCLUDE "data/events/hidden_coins.asm"
 
 FoundHiddenCoinsText::
-	text "<PLAYER>は"
-	line "コインを　@"
+	text "<PLAYER>找到了"
+	line "@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text "まい　みつけた！@"
+	text "枚代币！@"
 	sound_get_item_2
 	text_end
 
 DroppedHiddenCoinsText::
-	text "<PLAYER>は"
-	line "コイン　を@"
+	text "<PLAYER>找到了"
+	line "@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text "まい　みつけた！@"
+	text "枚代币！@"
 	sound_get_item_2
 	text_start
-
-	para "しかし　<PLAYER>は"
-	line "なんまいか　おとしてしまった！"
+	para "哎呀！"
+	line "有一些代币掉了出来！"
 	done
+	text_end
 
 FindHiddenItemOrCoinsIndex:
 	ld a, [wHiddenEventY]

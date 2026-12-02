@@ -138,7 +138,7 @@ CableClubNPCPleaseApplyHereHaveToSaveText:
 	text_end
 
 CableClubNPCPleaseWaitText:
-	text "しょうしょう　おまち　ください@"
+	text "请您稍等。@"
 	text_pause
 	text_end
 

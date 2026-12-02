@@ -97,8 +97,8 @@ BikeShopClerkOhThatsAVoucherText:
 	text_end
 
 BikeShopExchangedVoucherText:
-	text "<PLAYER>は　ひきかえけんで"
-	line "じてんしゃを　もらった！@"
+	text "<PLAYER>用兑换券"
+	line "得到了自行车！@"
 	sound_get_key_item
 	text_end
 

@@ -1,60 +1,53 @@
 _NameRatersHouseNameRaterWantMeToRateText::
-	text "はい　はい！"
-	line "わたしは　せいめい　はんだんし"
-	cont "いうなれば　なまえの　うらないです"
-
-	para "はい　あなたの　#の"
-	line "ニックネーム　うらなって　あげるよ"
+	text "嗨、嗨！"
+	line "我是姓名鉴定师。"
+	cont "也就是看名字算命的。"
+	para "来，让我算算"
+	line "你的#的昵称吧。"
 	done
 
 _NameRatersHouseNameRaterWhichPokemonText::
-	text "どの　#の"
-	line "ニックネームを　うらなうかね？"
+	text "你想算哪只"
+	line "#的昵称啊？"
 	prompt
 
 _NameRatersHouseNameRaterGiveItANiceNameText::
-	text "うーむ　@"
-	text_ram wNameBuffer
-	text "か<⋯>"
-	line "なかなか"
-	cont "いい　ニックネームを　つけたね"
-
-	para "でもねー"
-	line "もう　すこしだけ　いい　なまえ"
-
-	para "わたしが　つけて　あげようか？"
-	line "どうかな？"
+	text_ram wBattleMenuCurrentPP
+	text "吗……"
+	line "取得不错嘛。"
+	para "不过～"
+	line "要不要我帮你"
+	cont "取个更好的名字啊？"
+	cont "怎么样？"
 	done
 
 _NameRatersHouseNameRaterWhatShouldWeNameItText::
-	text "そうか　では"
-	line "どんな　ニックネームに　しようかな"
+	text "是吗，那"
+	line "取个什么昵称好呢。"
 	prompt
 
 _NameRatersHouseNameRaterPokemonHasBeenRenamedText::
-	text "よし　これから"
-	line "この　#は　@"
+	text "好！从今天起"
+	line "这只#就叫"
+	cont "@"
 	text_ram wBuffer
-	text "だ！"
-
-	para "まえより　いい　なまえ　じゃないか"
-	line "よかったな！"
+	text "啦！"
+	para "不觉得"
+	line "比之前的名字更棒吗？"
+	cont "太好了太好了！"
 	done
 
 _NameRatersHouseNameRaterComeAnyTimeYouLikeText::
-	text "そうか"
-	line "わかった　また　きなさいよ"
+	text "这样啊。"
+	line "知道了，你有空再来吧。"
 	done
 
 _NameRatersHouseNameRaterATrulyImpeccableNameText::
-	text "うむ　@"
-	text_ram wNameBuffer
-	text "か！"
-	line "これは　すばらしい　ニックネームだ"
-	cont "けちの　つけようもない！"
-
-	para "これからも　@"
-	text_ram wNameBuffer
-	text "を"
-	line "かわいがって　あげなさいよ！"
+	text_ram wBattleMenuCurrentPP
+	text "吗！"
+	line "这昵称好听到无可挑剔！"
+	para "今后你也要好好爱护"
+	line "@"
+	text_ram wBattleMenuCurrentPP
+	text "哦！"
 	done

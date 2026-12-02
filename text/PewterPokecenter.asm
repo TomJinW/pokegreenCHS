@@ -1,12 +1,11 @@
 _PewterPokecenterGentlemanText::
-	text "なに！？"
-
-	para "<ROCKET>が　オツキミやまで<⋯>"
-	line "<⋯>ん？　でんわ　してるんだ！"
-
-	para "じゃま　しないで　くれ！"
+	text "你说什么！？"
+	para "火箭队在月见山……"
+	line "干什么……？"
+	cont "没看我打电话呢吗？"
+	para "别碍事，去别处玩去！"
 	done
 
 _PewterPokecenterJigglypuffText::
-	text "プリン『ぷうー　ぷぷうー"
+	text "胖丁：胖～胖～！"
 	done

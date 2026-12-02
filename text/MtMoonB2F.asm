@@ -1,95 +1,89 @@
 _MtMoonB2FHelixFossilYouWantText::
-	text "こうらの　カセキに　する？"
+	text "要选贝壳化石吗？"
 	done
 
 _MtMoonB2FSuperNerdTheyreBothMineText::
-	text "こら　まてよ！"
-
-	para "この　カセキは"
-	line "ぼくが　みつけたんだ"
-	cont "ふたつ　とも　ぼくのだ！"
+	text "你给我站住！"
+	para "这化石"
+	line "是我先找到的！"
+	cont "两个都是我的！"
 	done
 
 _MtMoonB2FSuperNerdOkIllShareText::
-	text "わかった！"
-	line "おまえにも　わけて　やるよ"
+	text "好吧！"
+	line "我也分你一点好了。"
 	prompt
 
 _MtMoonB2fSuperNerdEachTakeOneText::
-	text "ぼくと　おまえで"
-	line "カセキを　１こ　ずつ　だ！"
-	cont "ひとり　じめは　ダメだぞ！"
+	text "我和你"
+	line "１人１个化石！"
+	cont "不许独吞！"
 	done
 
 _MtMoonB2FSuperNerdTheresAPokemonLabText::
-	text "ここから　すごく　とおいけど"
-	line "グレン　タウンに"
-	cont "#　けんきゅうじょが　ある"
-
-	para "カセキを　よみがえらせる"
-	line "けんきゅうも　してる　らしいぜ"
+	text "虽然离这里很远……"
+	line "在红莲镇有一座研究所，"
+	para "据说有人在那里"
+	line "研究如何让化石复活！"
 	done
 
 _MtMoonB2FRocket1BattleText::
-	text "カセキは"
-	line "<ROCKET>が　みつけるのだ！"
-	cont "ふっかつ　させれば"
-	cont "いい　かねもうけに　なる！"
+	text "火箭队会找到这些化石。"
+	line "把它们都复活了的话，"
+	cont "能卖个好价钱！"
 	done
 
 _MtMoonB2FRocket1EndBattleText::
-	text "うー　おこったぞ！"
+	text "哼！我生气了！"
 	prompt
 
 _MtMoonB2FRocket1AfterBattleText::
-	text "おれを　おこらせた"
-	line "おまえは　<ROCKET>の"
-	cont "ブラック　リストに　のるぜ"
+	text "我真的生气了！"
+	line "你已经上了我们火箭队的"
+	cont "黑名单了！"
 	done
 
 _MtMoonB2FRocket2BattleText::
-	text "#　マフィア"
-	line "<ROCKET>は"
-	cont "こわくて　つよい　のだ！"
+	text "身为#黑手党的火箭队"
+	line "可是很恐怖，很强大的！"
 	done
 
 _MtMoonB2FRocket2EndBattleText::
-	text "しくじったか！"
+	text "失手了吗！"
 	prompt
 
 _MtMoonB2FRocket2AfterBattleText::
-	text "くそ！"
-	line "なかまが　だまっちゃ　いねえぞ"
+	text "可恶！"
+	line "我同伴不会放过你的。"
 	done
 
 _MtMoonB2FRocket3BattleText::
-	text "おれたちは"
-	line "だいじな　しごとを　してるんだ！"
-	cont "こどもは　おうちへ　かえりな"
+	text "我们正在做重要的工作！"
+	line "小孩子就快点回家去。"
 	done
 
 _MtMoonB2FRocket3EndBattleText::
-	text "なかなか　やるな"
+	text "你还真有两下子。"
 	prompt
 
 _MtMoonB2FRocket3AfterBattleText::
-	text "カセキを　みつけたら"
-	line "ばしょだけ　おしえて"
-	cont "さっさと　かえるんだな！"
+	text "如果发现了化石，"
+	line "你就过来告诉我一声，"
+	cont "然后赶紧给我回家去！"
 	done
 
 _MtMoonB2FRocket4BattleText::
-	text "おうっ！"
-	line "おとなの　せかいに"
-	cont "くびを　つっこむと　あぶないぜ！"
+	text "喂！"
+	line "大人之间的事情，"
+	cont "小孩子家家的少管！"
 	done
 
 _MtMoonB2FRocket4EndBattleText::
-	text "あたま　くるぜ"
+	text "怒气攻心！"
 	prompt
 
 _MtMoonB2FRocket4AfterBattleText::
-	text "にんげんが　うまれる　まえから"
-	line "この　あたりには"
-	cont "#が　すんでた　らしいぜ"
+	text "人类还没诞生之前，"
+	line "#好像"
+	cont "就住在这里了……"
 	done

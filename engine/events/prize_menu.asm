@@ -43,7 +43,7 @@ CeladonPrizeMenu::
 	ret
 
 RequireCoinCaseText:
-	text "コインケースを　もっていない！@"
+	text "你没有代币盒呢！@"
 	text_waitbutton
 	text_end
 
@@ -257,7 +257,7 @@ UnknownPrizeData:
 	db $00,$01,$00,$01,$00,$01,$00,$00,$01
 
 HereYouGoText: ; unreferenced
-	text "はい　どうぞ@"
+	text "请拿好！@"
 	text_waitbutton
 	text_end
 
@@ -266,17 +266,19 @@ SoYouWantPrizeText:
 	text_end
 
 SorryNeedMoreCoinsText:
-	text "おきゃくさん　コイン　たりないよ@"
+	text "这位客人，"
+	line "您的代币不够呢。@"
 	text_waitbutton
 	text_end
 
 PrizeRoomBagIsFullText:
-	text "おきゃくさん　もう　もてないよ@"
+	text "这位客人，"
+	line "您已经拿不下了。@"
 	text_waitbutton
 	text_end
 
 OhFineThenText:
-	text "あっ　そう@"
+	text "哦，好的。@"
 	text_waitbutton
 	text_end
 

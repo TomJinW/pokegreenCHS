@@ -175,11 +175,11 @@ TryingToLearn:
 
 LearnedMove1Text:
 	text_ram wLearnMoveMonName
-	text "は　あたらしく"
+	text "学会了"
 	line "@"
 	text_ram wStringBuffer
-	text "を　おぼえた！@"
-	sound_get_item_1 ; plays SFX_GET_ITEM_1 in the party menu (rare candy) and plays SFX_LEVEL_UP in battle
+	text "！@"
+	sound_get_item_1
 	text_promptbutton
 	text_end
 
@@ -209,18 +209,17 @@ OneTwoAndText:
 	ret
 
 PoofForgotAndText:
-	text "　ポカン！@"
+	text "空！@"
 	text_pause
 	text_start
-
 	para "@"
 	text_ram wLearnMoveMonName
-	text "は　@"
-	text_ram wNameBuffer
-	text "の"
-	line "つかいかたを　きれいに　わすれた！"
-
-	para "そして<⋯>！"
+	text_start
+	line "把@"
+	text_ram wBattleMenuCurrentPP
+	text "的使用方法"
+	cont "忘得干干净净了！"
+	para "于是……！"
 	prompt
 
 HMCantDeleteText:

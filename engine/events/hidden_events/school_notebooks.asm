@@ -6,17 +6,13 @@ PrintNotebookText:
 	jp PrintPredefTextID
 
 TMNotebook::
-	text "<TM>の　パンフレットだ！"
-	line "<⋯>　<⋯>"
-
-	para "<TM>は"
-	line "ぜんぶで　５０しゅるい！"
-
-	para "ひでんマシンは"
-	line "つかっても　なくならない　タイプ"
-	cont "ぜんぶで　５しゅるい　あります"
-
-	para "<⋯>　シルフ　カンパニー@"
+	text "是招式学习器的小册子！"
+	para "…………"
+	para "招式学习器"
+	line "一共有５０种！"
+	para "另外，还有５种可以"
+	line "反复使用的秘传学习器。"
+	para "……西尔佛公司@"
 	text_waitbutton
 	text_end
 
@@ -54,8 +50,8 @@ TurnPageText:
 	text_end
 
 ViridianSchoolNotebookText5:
-	text "おんなのこ『あー！"
-	line "ノート　みちゃ　だめ！@"
+	text "小女孩：啊～！"
+	line "你不可以看我的笔记！@"
 	text_waitbutton
 	text_end
 

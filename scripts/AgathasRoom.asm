@@ -133,37 +133,32 @@ AgathasRoomAgathaText:
 	jp TextScriptEnd
 
 AgathasRoomAgathaBattleText:
-	text "あたしは　してんのうの　キクコ！"
-
-	para "あんた　オーキドの　ジジイに"
-	line "かわいがられてんだって！"
-
-	para "ジジイ　むかしは　つよくて"
-	line "いい　おとこ　だった！"
-	cont "いまじゃ　みる　かげも　ないがね！"
-
-	para "#　ずかん"
-	line "つくってる　ようじゃ　だめだ！"
-	cont "#は　たたかわせる　ものさ"
-
-	para "<PLAYER><⋯>！　あんたにも"
-	line "ホントの　たたかいって　ものを"
-	cont "おしえて　やる！"
+	text "我是四天王中的菊子！"
+	para "听说大木老头"
+	line "十分疼爱你啊！"
+	para "别看他现在是个老头子，"
+	line "他当年可是个"
+	cont "强大的好男人！"
+	cont "可惜现在已经不复当年！"
+	para "制作什么#图鉴，"
+	line "在我看来完全是一种错误！"
+	cont "因为#"
+	cont "是为战斗而生的！"
+	para "<PLAYER>啊……！"
+	line "让我来告诉你"
+	cont "什么是真正的战斗吧！"
 	done
 
 AgathasRoomAgathaEndBattleText:
-	text "ほっほう！"
-	line "たいした　もんだよ！"
+	text "呵呵！"
+	line "你可真是了不起！"
 	prompt
 
 AgathasRoomAgathaAfterBattleText:
-	text "あんたの　かち　だ！"
-	line "ジジイが　めを　つける　だけの"
-	cont "ことは　ある！"
-
-	para "もう　これ　いじょう"
-	line "あたしが　いう　ことは　ない！"
-	cont "つぎの　へやに　すすみな！"
+	text "你赢了！你确实拥有"
+	line "能被大木老头看中的实力！"
+	para "这以外我无话可说了！"
+	line "去下一个房间吧！"
 	done
 
 AgathasRoomAgathaDontRunAwayText:

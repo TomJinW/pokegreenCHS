@@ -35,8 +35,8 @@ Route12Gate2FBrunetteGirlText:
 	text_end
 
 .ReceivedTM39Text:
-	text "<PLAYER>は　おんなのこから"
-	line "<TM>３９を　もらった！@"
+	text "<PLAYER>从女孩那里"
+	line "得到了TM39！@"
 	sound_get_item_1
 	text_end
 
@@ -63,9 +63,8 @@ Route12Gate2FRightBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "#　タワーが　みえる！"
+	text "使用望远镜观看！"
+	para "看见了#塔！"
 	done
 
 GateUpstairsScript_PrintIfFacingUp:

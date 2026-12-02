@@ -1,12 +1,11 @@
 _ViridianSchoolHouseBrunetteGirlText::
-	text "ふー"
-	line "ノートの　なかの　こと"
-	cont "わたし　ぜんぶ　おぼえるの"
+	text "呼～"
+	line "我要把笔记里的所有内容"
+	cont "都清清楚楚地记住！"
 	done
 
 _ViridianSchoolHouseCooltrainerFText::
-	text "はい！"
-
-	para "こくばんに　かかれてる　こと"
-	line "ちゃんと　みて！"
+	text "没错！"
+	para "要好好阅读"
+	line "黑板上写的内容啊！"
 	done

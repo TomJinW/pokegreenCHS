@@ -62,10 +62,10 @@ OaksAideHereYouGoText:
 	text_end
 
 OaksAideGotItemText:
-	text "<PLAYER>は　じょしゅ　から"
+	text "<PLAYER>得到了"
 	line "@"
 	text_ram wOaksAideRewardItemName
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

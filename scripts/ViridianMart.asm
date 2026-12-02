@@ -86,13 +86,12 @@ ViridianMartClerkYouCameFromPalletTownText:
 	text_end
 
 ViridianMartClerkParcelQuestText:
-	text "オーキド　はかせを　しってるね？"
-
-	para "これ　たのまれてるんだけど"
-	line "わたして　くれるかい！"
-
-	para "<PLAYER>は　ショップから"
-	line "とどけものを　あずかった！@"
+	text "你认识大木博士吧？"
+	para "他拜托我给他送去这个，"
+	line "能不能麻烦你帮我把这个"
+	cont "交给大木博士呢？"
+	para "<PLAYER>从商店那里"
+	line "得到了包裹！@"
 	sound_get_key_item
 	text_end
 

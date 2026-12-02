@@ -1,68 +1,63 @@
 _SSAnne2FRoomsBeautyText::
-	text "せかい　じゅうを　たび　してきたが"
-	line "ねむって　ばかりの　あいつを"
-	cont "みつけたときは　ほんとに　あきれた"
-
-	para "たしか<⋯>！"
-	line "こんな　#　だった"
-	prompt
+	text "好像有好多人"
+	line "容易晕船呢！"
+	done
 
 _SSAnne2FRoomsGentleman1BattleText::
-	text "わかもの　との　しょうぶ　こそ"
-	line "じんせいの　たのしみ！"
+	text "与年轻人的对战"
+	line "才是人生的乐趣！"
 	done
 
 _SSAnne2FRoomsGentleman1EndBattleText::
-	text "いい　しょうぶ！"
-	line "わかがえる　ようだ"
+	text "一场不错的对战。"
+	line "我好像重返年轻了。"
 	prompt
 
 _SSAnne2FRoomsGentleman1AfterBattleText::
-	text "１５ねん　まえ　なら"
-	line "わたしが　かって　いた　だろう！"
+	text "如果是１５年以前，"
+	line "赢的应该是我吧！"
 	done
 
 _SSAnne2FRoomsFisherBattleText::
-	text "おれが　つった"
-	line "じまんの　さかなを　みろ！"
+	text "你看，这可都是"
+	line "我钓到的鱼哟！"
 	done
 
 _SSAnne2FRoomsFisherEndBattleText::
-	text "もう　からっぽ！"
+	text "一条鱼都没了！"
 	prompt
 
 _SSAnne2FRoomsFisherAfterBattleText::
-	text "<⋯>　パーティ？"
-
-	para "せんじょう　パーティは"
-	line "もう　おわった　ころ　じゃないかな"
+	text "……派对？"
+	para "游轮派对现在"
+	line "差不多要结束了吧。"
 	done
 
 _SSAnne2FRoomsGentleman2BattleText::
-	text "きみは<⋯>　つよい　#と"
-	line "めずらしい　#"
-	cont "どっちに　かちを　かんじるかね？"
+	text "强大的#和"
+	line "珍稀的#……"
+	cont "你觉得哪种更有价值？"
 	done
 
 _SSAnne2FRoomsGentleman2EndBattleText::
-	text "やる　ものだね！"
+	text "你可真厉害啊！"
 	prompt
 
 _SSAnne2FRoomsGentleman2AfterBattleText::
-	text "わたしは<⋯>　めずらしくて"
-	line "つよい　#が　ほしいねえ"
+	text "我想要……"
+	line "既强大又珍稀的#。"
 	done
 
 _SSAnne2FRoomsCooltrainerFBattleText::
-	text "あら　せんじょう　パーティでは"
-	line "みかけ　なかった　けど<⋯>？"
+	text "哎？我好像"
+	line "从来没在派对上见到过你？"
 	done
 
 _SSAnne2FRoomsCooltrainerFEndBattleText::
-	text "てかげん　してよ"
+	text "还请手下留情！"
 	prompt
 
 _SSAnne2FRoomsCooltrainerFAfterBattleText::
-	text "いいな　つよい　#！"
-	line "いいな<⋯>　いいな<⋯>！"
+	text "你的#真强啊！"
+	line "真好啊……真好啊……"
 	done

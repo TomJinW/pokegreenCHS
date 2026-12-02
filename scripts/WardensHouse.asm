@@ -69,13 +69,12 @@ WardensHouseWardenText:
 	text_end
 
 .GaveTheGoldTeethText:
-	text "えんちょうは　<PLAYER>から"
-	line "きんのいればを　もらった！@"
+	text "园长从<PLAYER>那里"
+	line "得到了金假牙！@"
 	sound_get_item_1
 	text_start
-
-	para "もらった　いればを"
-	line "いそいで　くちに　はめた！"
+	para "园长急忙把假牙"
+	line "装进了嘴里！"
 	prompt
 
 .ThanksText:
@@ -83,10 +82,10 @@ WardensHouseWardenText:
 	text_end
 
 .ReceivedHM04Text:
-	text "<PLAYER>は　えんちょうから"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

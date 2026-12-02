@@ -1,8 +1,8 @@
 _Route2SignText::
-	text "ここは　２ばん　どうろ"
-	line "トキワ　シティ　<⋯>　ニビ　シティ"
+	text "这里是２号道路"
+	line "常青市　……　深灰市"
 	done
 
 _Route2DiglettsCaveSignText::
-	text "ここは　ディグダの　あな"
+	text "地鼠洞穴"
 	done

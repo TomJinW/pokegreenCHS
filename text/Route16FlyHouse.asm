@@ -1,21 +1,14 @@
 _Route16FlyHouseBrunetteGirlHM02ExplanationText::
-	text "ひでんマシン０２は　そらをとぶ！"
-	line "とても　べんりな"
-	cont "すばらしい　わざ　なの！"
-
-	para "だいじに　つかってね！"
+	text "秘传学习器０２"
+	line "是“飞翔”！"
+	cont "这是个非常方便的招式！"
+	para "你要妥善使用哦！"
 	done
 
 _Route16FlyHouseBrunetteGirlHM02NoRoomText::
-	text "あなた　にもつ　いっぱいよ"
+	text "你的行李已满了哦。"
 	done
 
 _Route16FlyHouseFearowText::
-	text "あらま<⋯>！"
-	line "みつかっちゃったわね！"
-
-	para "わたしの　こと"
-	line "だれにも　いわないで"
-	cont "これ　あげる　から"
-	cont "<⋯>　おねがいよ"
-	prompt
+	text "大嘴雀：啁～～！"
+	done

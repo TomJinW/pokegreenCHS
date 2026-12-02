@@ -1,36 +1,36 @@
 _PokemonMansionB1FBurglarBattleText::
-	text "<⋯>　ありゃ　こまった"
-	line "みちに　まよったぞ"
+	text "……这下麻烦了。"
+	line "我迷路了。"
 	done
 
 _PokemonMansionB1FBurglarEndBattleText::
-	text "ひゅー　どろどろ"
+	text "啊哇！"
 	prompt
 
 _PokemonMansionB1FBurglarAfterBattleText::
-	text "まえに　すんでた　ひとの"
-	line "どうぐが　けっこう　おちてるぜ"
+	text "你在这里能找到很多"
+	line "以前住户掉落的道具。"
 	done
 
 _PokemonMansionB1FScientistBattleText::
-	text "ここは　ひろくて"
-	line "けんきゅうするには　いい　ばしょだ"
+	text "这里很大，"
+	line "对于研究来说是个好地方。"
 	done
 
 _PokemonMansionB1FScientistEndBattleText::
-	text "なにを　するのかね"
+	text "接下来"
+	line "做什么好呢。"
 	prompt
 
 _PokemonMansionB1FScientistAfterBattleText::
-	text "きに　いったよ！"
-	line "ここに　すめば"
-	cont "けんきゅうも　はかどるな<⋯>"
+	text "我很满意！"
+	line "住在这里的话，我的研究"
+	cont "也会有所进展的……"
 	done
 
 _PokemonMansionB1FDiaryText::
-	text "にっき　９がつ１にち"
-	line "#　ミュウツーは　つよすぎる"
-
-	para "ダメだ<⋯>"
-	line "わたしの　てには　おえない！"
+	text "日记　９月１日"
+	line "超梦实在太强了。"
+	para "不行……"
+	line "我应付不来！"
 	done

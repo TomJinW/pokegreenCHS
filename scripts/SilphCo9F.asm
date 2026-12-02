@@ -157,16 +157,16 @@ SilphCo9FNurseText:
 	jp TextScriptEnd
 
 .YouLookTiredText:
-	text "つかれてる　みたいよ！"
-	line "かみんしつで　やすんで　いったら？"
+	text "你看上去很累呢！"
+	line "到休息室里小睡一下吧？"
 	prompt
 
 .DontGiveUpText:
-	text "がんばって！"
+	text "要加油哦！"
 	done
 
 .ThankYouText:
-	text "たすかったわ　ありがと"
+	text "终于得救了……谢谢你！"
 	done
 
 SilphCo9FRocket1Text:

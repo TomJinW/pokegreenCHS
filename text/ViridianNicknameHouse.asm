@@ -1,21 +1,21 @@
 _ViridianNicknameHouseBaldingGuyText::
-	text "ニックネームを　かんがえることは"
-	line "たのしい<⋯>が　むずかしい！"
-
-	para "こった　ニックネームも　いいが"
-	line "おぼえやすいのが　いちばん　やな！"
+	text "起昵称虽然很有趣……"
+	line "但也很困难！"
+	para "虽然有深度的昵称也不错，"
+	line "不过我还是喜欢"
+	cont "好记的昵称！"
 	done
 
 _ViridianNicknameHouseLittleGirlText::
-	text "うちの　とうちゃんも"
-	line "#　だいすきなのよ！"
+	text "我爸爸也"
+	line "非常喜欢#哦！"
 	done
 
 _ViridianNicknameHouseSpearowText::
-	text "オニチャン『チュ　チュン！"
+	text "小烈：啾啾～！"
 	done
 
 _ViridianNicknameHouseSpearySignText::
-	text "オニスズメ"
-	line "めいめい　「オニチャン」"
+	text "烈雀"
+	line "名字：小烈"
 	done

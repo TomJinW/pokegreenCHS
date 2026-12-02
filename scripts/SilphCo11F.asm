@@ -315,10 +315,10 @@ SilphCo11FSilphPresidentText:
 	text_end
 
 .ReceivedMasterBallText:
-	text "<PLAYER>は　しゃちょうから"
-	line "@"
+	text "<PLAYER>从社长那里"
+	line "得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_key_item
 	text_end
 
@@ -391,6 +391,6 @@ SilphCo11FPorygonText: ; unreferenced
 	jp TextScriptEnd
 
 .Text:
-	text "モニター　がめんに"
-	line "#が　うつってる！"
+	text "屏幕的画面上"
+	line "显示着#！"
 	done

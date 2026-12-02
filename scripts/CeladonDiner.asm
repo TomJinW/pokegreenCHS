@@ -54,10 +54,10 @@ CeladonDinerGymGuideText:
 	text_end
 
 .ReceivedCoinCaseText:
-	text "<PLAYER>は　おっさん　から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "<PLAYER>从大木那里"
+	line "得到了@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_key_item
 	text_end
 

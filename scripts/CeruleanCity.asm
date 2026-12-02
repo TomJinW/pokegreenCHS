@@ -321,14 +321,13 @@ CeruleanCityRocketText:
 	text_end
 
 .ReceivedTM28Text:
-	text "<PLAYER>は　<ROCKET>いんから"
-	line "<TM>２８を　とりかえした！@"
+	text "<PLAYER>"
+	line "拿回了TM28！@"
 	sound_get_item_1
 	text_start
-
-	para "そ　それじゃ<⋯>！"
-	line "おれは　たいさん　するから！"
-	cont "<⋯>　<⋯>　ばいばーい！@"
+	para "那么……！"
+	line "我就先撤了！"
+	cont "……拜拜～！@"
 	text_waitbutton
 	text_end
 

@@ -325,10 +325,10 @@ SwitchEnemyMon:
 
 AIBattleWithdrawText:
 	text_ram wTrainerName
-	text "は"
-	line "@"
+	text_start
+	line "换下了@"
 	text_ram wEnemyMonNick
-	text "をひっこめた！"
+	text "！"
 	prompt
 
 AIUseFullHeal:
@@ -454,10 +454,11 @@ AIPrintItemUse_:
 
 AIBattleUseItemText:
 	text_ram wTrainerName
-	text "は　@"
-	text_ram wEnemyMonNick
-	text "に"
+	text "对"
 	line "@"
-	text_ram wNameBuffer
-	text "を　つかった"
+	text_ram wEnemyMonNick
+	text_start
+	cont "使用了@"
+	text_ram wBattleMenuCurrentPP
+	text "！"
 	prompt

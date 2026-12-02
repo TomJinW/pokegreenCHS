@@ -276,8 +276,8 @@ GameCornerFishingGuruText:
 	text_end
 
 .Received10CoinsText:
-	text "<PLAYER>は　おじさんから"
-	line "コイン　１０まい　もらった！@"
+	text "<PLAYER>从叔叔那里"
+	line "得到了10枚代币！@"
 	sound_get_item_1
 	text_end
 
@@ -355,8 +355,8 @@ GameCornerClerk2Text:
 	text_end
 
 .Received20CoinsText:
-	text "<PLAYER>は　おにいさんから"
-	line "コイン　２０まい　もらった！@"
+	text "<PLAYER>从大哥哥那里"
+	line "得到了20枚代币！@"
 	sound_get_item_1
 	text_end
 
@@ -408,8 +408,8 @@ GameCornerGentlemanText:
 	text_end
 
 .Received20CoinsText:
-	text "<PLAYER>は　おじさんから"
-	line "コイン　２０まい　もらった！@"
+	text "<PLAYER>从大哥哥那里"
+	line "得到了20枚代币！@"
 	sound_get_item_1
 	text_end
 

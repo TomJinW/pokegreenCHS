@@ -1,3 +1,4 @@
 _CeladonMansion2FMeetingRoomSignText::
-	text "ゲームフリーク　おうせつ　しつ"
+	text "GAME FREAK"
+	line "会客室"
 	done

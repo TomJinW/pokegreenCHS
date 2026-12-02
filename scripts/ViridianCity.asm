@@ -190,15 +190,14 @@ ViridianCityYoungster2Text:
 	text_end
 
 .OkThenText:
-	text "それなら　いいんだ！"
+	text "哦，那好吧！"
 	done
 
 .CaterpieAndWeedleDescriptionText:
-	text "キャタピーは　どくが　ないけど"
-	line "ビードルには　どくが　あるよ"
-
-	para "#が　さされないように"
-	line "きを　つけようね"
+	text "绿毛虫是没有毒的，"
+	line "可是独角虫有毒！"
+	para "你要注意不要让你的#"
+	line "被它扎到哦！"
 	done
 
 ViridianCityGirlText:
@@ -259,23 +258,21 @@ ViridianCityFisherText:
 	jp TextScriptEnd
 
 .YouCanHaveThisText:
-	text "ふあー！"
-	line "ひなたぼっこ　してて"
-	cont "ねむって　しまった！"
-
-	para "<⋯>　へんな　ゆめを　みた"
-	line "スリープが　ゆめを　くっていた！"
-	cont "<⋯>およ？　ぼく　いつのまに"
-	cont "<TM>　もってるけど？"
-
-	para "うーん"
-	line "きみが　わるい！"
-	cont "これ　きみに　あげる！"
+	text "哈啊……！"
+	line "想要晒会儿太阳，"
+	cont "结果居然就这么睡着了……"
+	para "我做了个很奇怪的梦……"
+	line "我梦见有只催眠貘"
+	cont "正在吃我的梦啊！"
+	cont "咦？我手里怎么会"
+	cont "拿着一个招式学习器咧？"
+	para "这简直太邪门了！"
+	line "给你吧，你快拿去！"
 	prompt
 
 .ReceivedTM42Text:
-	text "<PLAYER>は　にいちゃんから"
-	line "<TM>４２を　もらった！@"
+	text "<PLAYER>从大哥哥那里"
+	line "得到了TM42！@"
 	sound_get_item_2
 	text_end
 

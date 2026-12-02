@@ -1,13 +1,13 @@
 _Route18Gate1FGuardYouNeedABicycleText::
-	text "サイクリング　ロード　には"
-	line "じてんしゃで　いって　ください！"
+	text "请骑上自行车"
+	line "再来自行车道！"
 	done
 
 _Route18Gate1FGuardCyclingRoadUphillText::
-	text "サイクリング　ロード"
-	line "こちら　からは　のぼり　ざか　です"
+	text "自行车道"
+	line "从这里开始上坡。"
 	done
 
 _Route18Gate1FGuardExcuseMeText::
-	text "<⋯>　ちょっと　すいません！"
+	text "……稍微打扰一下！"
 	done

@@ -1,52 +1,51 @@
 _CeladonMartRoofLittleGirlGiveHerWhichDrinkText::
-	text "どれを　あげますか？"
+	text "要送她"
+	line "哪种饮料呢？"
 	done
 
 _CeladonMartRoofSuperNerdText::
-	text "ウチの　いもうと　あれでも"
-	line "#　<TRAINER>の　はしくれ！"
-
-	para "だけど<⋯>"
-	line "わがままで　イヤんなっちゃうよ"
+	text "别看我妹妹那个样子，"
+	line "她也算是"
+	cont "#训练家的一员！"
+	para "可是啊……"
+	line "她很任性，让我很是头疼。"
 	done
 
 _CeladonMartRoofLittleGirlImThirstyText::
-	text "えーん<⋯>！"
-	line "おにいちゃん！"
-	cont "ジュース　のみたいよー！"
+	text "呜呜……！"
+	line "人家想喝果汁嘛～！"
 	done
 
 _CeladonMartRoofLittleGirlGiveHerADrinkText::
-	text "えーん<⋯>！"
-	line "おにいちゃん！"
-	cont "ジュース　のみたいよー！"
-
-	para "のみものを　あげますか？"
+	text "呜呜……！"
+	line "人家想喝果汁嘛～！"
+	para "要送她饮料吗？"
 	done
 
 _CeladonMartRoofCurrentFloorSignText::
-	text "おくじょう　<⋯>　いこいの　ひろば"
-	line "　　　　　　<⋯>　じどう　はんばいき"
+	text "顶楼……　休息广场"
+	line "　　　　　自动贩卖机"
 	done
 
 _VendingMachineText1::
-	text "じどう　はんばいき　だ！"
-	line "ほしい　のみものは<⋯>　<⋯>"
+	text "是自动贩卖机！"
+	line "想要的饮料是……"
 	prompt
 
 _VendingMachineText4::
-	text "おかねが　たりないぞ！"
+	text "钱不够！"
 	done
 
 _VendingMachineText5::
 	text_ram wStringBuffer
-	text "が　でてきた！"
+	text_start
+	line "已滑落至取物口！"
 	done
 
 _VendingMachineText6::
-	text "これ　いじょう　もてない！"
+	text "已经拿不下了！"
 	done
 
 _VendingMachineText7::
-	text "やっぱり　やめた！"
+	text "还是不要了！"
 	done

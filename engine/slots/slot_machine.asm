@@ -610,7 +610,7 @@ SlotReward300Func:
 	ret
 
 YeahText:
-	text "やった！@"
+	text "中了！@"
 	text_pause
 	text_end
 

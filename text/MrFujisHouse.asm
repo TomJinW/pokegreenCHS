@@ -1,58 +1,54 @@
 _MrFujisHouseSuperNerdMrFujiIsntHereText::
-	text "おっかしいなー！"
-	line "フジ　ろうじんが　いないぞ！"
-	cont "どこに　いったのかな？"
+	text "奇了怪了！"
+	line "富士老人居然不在！"
+	cont "你说他究竟去了哪里呢？"
 	done
 
 _MrFujisHouseSuperNerdMrFujiHadBeenPrayingText::
-	text "フジ　ろうじん　カラカラの　れいを"
-	line "なぐさめに　いってたんだね"
+	text "原来富士老人"
+	line "是去给嘎啦嘎啦祭灵了啊。"
 	done
 
 _MrFujisHouseLittleGirlThisIsMrFujisHouseText::
-	text "ここは　もともと"
-	line "フジ　じいちゃんの　おうち　なの"
-
-	para "じいちゃん　やさしいのよ！"
-
-	para "すてられたり　かえなくなった"
-	line "#を　あずかって"
-	cont "せわ　してるの"
+	text "这里以前曾经是"
+	line "富士老人的家哦！"
+	para "老爷爷他人很好的！"
+	para "他收留并照顾了许多"
+	line "被遗弃的#"
+	cont "和难以培育的#呢。"
 	done
 
 _MrFujisHouseLittleGirlPokemonAreNiceToHugText::
-	text "はあ　あったかい<⋯>！"
-	line "#って　だっこ　すると"
-	cont "あったかいんだよねー！"
+	text "啊……暖暖的呢！"
+	line "没想到#抱起来"
+	cont "会让人觉得这么温暖！"
 	done
 
 _MrFujisHouseMrFujiIThinkThisMayHelpYourQuestText::
-	text "フジ『さて　<PLAYER>くん<⋯>"
-
-	para "#ずかん　づくりは"
-	line "#に　たいして"
-	cont "ふかい　あいじょうが　ないと"
-	cont "かんせいは　たいへん　むずかしい"
-
-	para "その　たすけに　なるか　わからんが"
-	line "これを　あなたに　さしあげよう！"
+	text "富士：好了，"
+	line "<PLAYER>……"
+	para "收集#图鉴需要训练家"
+	line "对#十足的爱。"
+	cont "如果缺少了这十足的爱，"
+	cont "图鉴就很难集齐了。"
+	para "虽然不知道是否能帮到你，"
+	line "我就把这个送给你吧！"
 	prompt
 
 _MrFujisHouseMrFujiPokeFluteNoRoomText::
-	text "にもつが　いっぱいだな"
+	text "行李已满了哪。"
 	done
 
 _MrFujisHouseMrFujiHasMyFluteHelpedYouText::
-	text "フジ『このあいだ　さしあげた"
-	line "ふえは　やくに　たってるかな？"
+	text "富士："
+	line "不知道之前送你的笛子"
+	cont "有没有帮到你呢？"
 	done
 
 _MrFujisHouseMrFujiPokedexText::
-	text "ごうか　しょうひんが　あたる！"
-	line "げっかん　#の　とも"
-	cont "ビッグ·プレゼント！"
-
-	para "<⋯>おうぼ　ほうほうは"
-
-	para "<⋯>あら　きりとって　ある！"
+	text "有机会获得豪华奖品！"
+	line "《#之友月刊》"
+	para "参加方法……"
+	para "……哎呀，"
+	line "这页被人剪掉了！"
 	done

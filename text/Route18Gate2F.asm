@@ -1,5 +1,4 @@
 _Route18Gate2FRightBinocularsText::
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "にしに　マサラ　タウンが　みえる"
+	text "使用望远镜观看！"
+	para "看见有人在游泳！"
 	done

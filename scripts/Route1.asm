@@ -32,10 +32,10 @@ Route1Youngster1Text:
 	text_end
 
 .GotPotionText:
-	text "<PLAYER>は"
-	line "「@"
+	text "<PLAYER>从船长那里"
+	line "得到了@"
 	text_ram wStringBuffer
-	text "」を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

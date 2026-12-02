@@ -1,103 +1,105 @@
 _RockTunnelB1FCooltrainerF1BattleText::
-	text "ガールスカウトは　やまで"
-	line "まよわない　ように　めじるしの"
-	cont "こえだを　おいて　あるくの"
+	text "女童军们为了不迷路，"
+	line "会用树枝在山上做记号哦。"
 	done
 
 _RockTunnelB1FCooltrainerF1EndBattleText::
-	text "やーん<⋯>！"
-	line "がんばったのに"
+	text "呀……！"
+	line "我都那么努力了。"
 	prompt
 
 _RockTunnelB1FCooltrainerF1AfterBattleText::
-	text "まけちゃったし"
-	line "きょうは　おうちに　かえろう"
+	text "既然输了，"
+	line "今天只好回家了！"
 	done
 
 _RockTunnelB1FHiker1BattleText::
-	text "はははーッ！"
-	line "おれの　パワーに　かてるか！"
+	text "哈哈哈！"
+	line "你能战胜我的力量吗！"
 	done
 
 _RockTunnelB1FHiker1EndBattleText::
-	text "おっとっと！"
-	line "パワー　まけ　したか！"
+	text "哎呀！"
+	line "我在力量上输了么！"
 	prompt
 
 _RockTunnelB1FHiker1AfterBattleText::
-	text "パワーに　こだわるのは"
-	line "かんがえながら　たたかうのが"
-	cont "にがて　だからだ！"
+	text "我之所以会一味地"
+	line "追求力量，是因为我不擅长"
+	cont "一边思考一边战斗！"
 	done
 
 _RockTunnelB1FSuperNerd1BattleText::
-	text "#　ずかん　つくってる？"
-	line "くそう！　ぼくも　やりたい！"
+	text "你在补全#图鉴吗？"
+	line "可恶！"
+	cont "我也想补全#图鉴！"
 	done
 
 _RockTunnelB1FSuperNerd1EndBattleText::
-	text "ああ　もう！　くやしい"
+	text "我朋友手上有"
+	line "好多好多可爱的#。"
+	cont "……我不甘心！"
 	prompt
 
 _RockTunnelB1FSuperNerd1AfterBattleText::
-	text "<⋯>　だからさ"
-	line "#　ずかん　かんせい　したら"
-	cont "ぼくに　くれない？"
+	text "……那么，当你完成"
+	line "#图鉴后，"
+	cont "能把它送给我吗？"
 	done
 
 _RockTunnelB1FSuperNerd2BattleText::
-	text "あの<⋯>"
-	line "#　コスプレ　しってます？"
+	text "请问……你了解"
+	line "#角色扮演吗？"
 	done
 
 _RockTunnelB1FSuperNerd2EndBattleText::
-	text "しょうが　ない　ですね"
+	text "那就没办法了呢。"
 	prompt
 
 _RockTunnelB1FSuperNerd2AfterBattleText::
-	text "コスプレって　いうのは"
-	line "ピッピの　きぐるみ　とか　つくって"
-	cont "#に　なりきるんです"
+	text "所谓角色扮演呢，"
+	line "就是制作皮皮之类的皮套"
+	cont "把自己打扮成#。"
 	done
 
 _RockTunnelB1FHiker2BattleText::
-	text "おれの"
-	line "#　テクニックで"
-	cont "ひーひー　いわせるぜ！"
+	text "我要用我#的技能"
+	line "打得你哭天喊地！"
 	done
 
 _RockTunnelB1FHiker2EndBattleText::
-	text "まいった！"
-	line "おまえの　ほうが　テクニシャンだ"
+	text "我输了！"
+	line "你才是技能大师。"
 	prompt
 
 _RockTunnelB1FHiker2AfterBattleText::
-	text "そうだな<⋯>"
-	line "やまの　#　には"
-	cont "いわ　タイプが　おおいぞ"
+	text "对了……"
+	line "山里的#有很多"
+	cont "都是岩石属性的。"
 	done
 
 _RockTunnelB1FCooltrainerF2BattleText::
-	text "たたかっても　いいけど<⋯>"
-	line "この　あたりには"
-	cont "あまり　きた　こと　ないの"
+	text "和你对战是没问题啦……"
+	line "不过我其实没怎么来过"
+	cont "这一带。"
 	done
 
 _RockTunnelB1FCooltrainerF2EndBattleText::
-	text "まけちゃった"
+	text "哦！输掉了！"
 	prompt
 
 _RockTunnelB1FCooltrainerF2AfterBattleText::
-	text "ちっちゃい　#が　すき"
-	line "おっきいのは　こわい　から　いや"
+	text "我还是喜欢"
+	line "小一点的#，"
+	cont "大#太可怕了。"
 	done
 
 _RockTunnelB1FHiker3BattleText::
-	text "おとこ　なら"
-	line "どーんと　ぶつかって　こい！"
+	text "好。"
+	line "你就尽情地放马过来吧！"
 	done
 
 _RockTunnelB1FHiker3EndBattleText::
-	text "どーんと！"
-	line "こっちが　やられた！"
+	text "哎呀！"
+	line "我被打败了！"
 	prompt

@@ -1,31 +1,28 @@
 _SafariZoneNorthRestHouseSignText::
-	text "きゅうけい　ハウス　<⋯>　いこい"
+	text "休息小屋 …… 喘口气"
 	done
 
 _SafariZoneNorthTrainerTips1Text::
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "トレジャー　ハウスは"
-	line "まだ　さきだ！　がんばろう！"
+	text "……有用的公告牌！"
+	para "财宝小屋"
+	line "还有些距离！加油！"
 	done
 
 _SafariZoneNorthSignText::
-	text "ここは　だい２　エリア"
+	text "区域２"
 	done
 
 _SafariZoneNorthTrainerTips2Text::
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "#は　くさむらの　なかに"
-	line "このんで　かくれる！"
-
-	para "なかなか　みつからない　ときは"
-	line "くさむらを　ジグザグに　あるこう！"
+	text "……有用的公告牌！"
+	para "#喜欢"
+	line "躲藏在草丛之中！"
+	para "当你实在是"
+	line "找不到#的时候，"
+	cont "就在草丛中转来转去吧！"
 	done
 
 _SafariZoneNorthTrainerTips3Text::
-	text "<⋯>　おとくな　けいじばん！"
-
-	para "トレジャー　ハウスを　みつけると"
-	line "ひでんマシンが　もらえるぞ！"
+	text "……有用的公告牌！"
+	para "只要你找到了财宝小屋，"
+	line "就能获得秘传学习器！"
 	done

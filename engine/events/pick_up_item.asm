@@ -45,10 +45,10 @@ PickUpItem:
 	ret
 
 FoundItemText:
-	text "<PLAYER>は"
+	text "<PLAYER>找到了"
 	line "@"
 	text_ram wStringBuffer
-	text "を　みつけた！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

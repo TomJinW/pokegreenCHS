@@ -19,8 +19,8 @@ GetDexRatedText:
 	text_end
 
 ClosedOaksPCText:
-	text "<⋯>　オーキドの　<PC>との"
-	line "せつぞくを　おわった！@"
+	text "……切断了"
+	line "与大木的电脑的连接！@"
 	text_waitbutton
 	text_end
 

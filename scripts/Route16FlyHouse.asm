@@ -30,8 +30,8 @@ Route16FlyHouseBrunetteGirlText:
 	text_end
 
 .ReceivedHM02Text:
-	text "<PLAYER>は　おんなのこから"
-	line "ひでんマシン０２を　もらった！@"
+	text "<PLAYER>从女孩那里"
+	line "得到了HM02！@"
 	sound_get_key_item
 	text_end
 
@@ -53,5 +53,5 @@ Route16FlyHouseFearowText:
 	jp TextScriptEnd
 
 .Text:
-	text "オニドリル『キュイン！"
+	text "大嘴雀：啁～～！"
 	done

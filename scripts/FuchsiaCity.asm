@@ -89,8 +89,9 @@ FuchsiaCityVoltorbSignText:
 	jp TextScriptEnd
 
 .Text:
-	text "なまえ　ビリリダマ"
-	line "モンスター　ボールに　そっくり！"
+	text "名字：霹雳电球"
+	para "长得和精灵球"
+	line "分毫不差！"
 	prompt
 
 FuchsiaCityKangaskhanSignText:
@@ -102,11 +103,10 @@ FuchsiaCityKangaskhanSignText:
 	jp TextScriptEnd
 
 .Text:
-	text "なまえ　ガルーラ"
-	line "なかの　よい　おやこ　#！"
-
-	para "おなかに　こどもを　いれて"
-	line "そだてて　います！"
+	text "名字：袋兽"
+	para "充满母性的#，"
+	line "会把自己的孩子放在"
+	cont "腹部前面的袋子里抚养。"
 	prompt
 
 FuchsiaCitySlowpokeSignText:
@@ -118,9 +118,9 @@ FuchsiaCitySlowpokeSignText:
 	jp TextScriptEnd
 
 .Text:
-	text "なまえ　ヤドン"
-	line "ひとなつこい　せいかくが　にんき！"
-	cont "うごきが　のろい　#！"
+	text "名字：呆呆兽"
+	para "因友好的性格而广为人知。"
+	line "行动迟缓的#。"
 	prompt
 
 FuchsiaCityLaprasSignText:
@@ -132,9 +132,9 @@ FuchsiaCityLaprasSignText:
 	jp TextScriptEnd
 
 .Text:
-	text "なまえ　ラプラス"
-	line "シー　ドラゴン　とも　よばれる"
-	cont "うみの　おうじゃ　です！"
+	text "名字：拉普拉斯"
+	para "又被称为“海龙”的"
+	line "海之王者。"
 	prompt
 
 FuchsiaCityFossilSignText:

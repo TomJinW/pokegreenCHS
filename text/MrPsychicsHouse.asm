@@ -1,18 +1,18 @@
 _MrPsychicsHouseMrPsychicYouWantedThisText::
-	text "<⋯>　<⋯>　わかった！"
-
-	para "これが　ほしい　のか！"
+	text "…………"
+	line "我明白了！"
+	para "你是想要这个吧！"
 	prompt
 
 _MrPsychicsHouseMrPsychicTM29ExplanationText::
-	text "<⋯>　わかってるな？"
-	line "<TM>２９は　サイコキネシス！"
-
-	para "<⋯>　うまく　いけば"
-	line "あいての　とくしゅ　のうりょくを"
-	cont "さげられる　かも　しれない！"
+	text "……你应该清楚的吧？"
+	line "招式学习器２９是"
+	cont "“精神强念”！"
+	para "……如果顺利的话，"
+	line "或许可以让对方的"
+	cont "特殊能力下降！"
 	done
 
 _MrPsychicsHouseMrPsychicTM29NoRoomText::
-	text "もちものが　いっぱいだ！"
+	text "持有物已满了！"
 	done

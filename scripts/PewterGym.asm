@@ -142,53 +142,47 @@ PewterGymBrockWaitTakeThisText:
 	text_end
 
 PewterGymReceivedTM34Text:
-	text "<PLAYER>は　タケシから"
-	line "<TM>３４を　もらった！@"
+	text "<PLAYER>从小刚那里"
+	line "得到了TM34！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>を　つかうと　#は"
-	line "すぐ　その　わざを　おぼえる！"
-	cont "ただし　マシンは　つかい　すてだ！"
-	cont "どの　#に　おぼえさせるか"
-	cont "よく　かんがえた　ほうが　いい"
-
-	para "ところで<⋯>"
-	line "<TM>３４には"
-	cont "がまん　が　はいっている！"
-
-	para "こうげき　されてる　とき"
-	line "じっと　たえて<⋯>　あとで"
-	cont "いっきに　２ばいにして　かえす！"
-	cont "おもしろい　わざだ！"
+	para "使用招式学习器，"
+	line "#就能立刻"
+	cont "学会招式了！"
+	para "但是学习器使用一次后"
+	line "就会消失，要让哪只"
+	cont "#来学习，"
+	cont "好好考虑一下比较好。"
+	cont "顺便说一句……"
+	para "招式学习器３４里"
+	line "包含着“忍耐”！"
+	para "在受到攻击的时候"
+	line "会先一动不动地忍耐……"
+	cont "之后再一口气双倍奉还！"
+	cont "是个很有趣的招式！"
 	done
+	text_end
 
 PewterGymTM34NoRoomText:
 	text_far _PewterGymTM34NoRoomText
 	text_end
 
 PewterGymBrockReceivedBoulderBadgeText:
-	text "きみを"
-	line "みくびって　いた　ようだ"
-
-	para "ぼくに　かった　あかしに"
-	line "#　リーグ　こうにん"
-	cont "グレー　バッジを　さずけよう！"
-
-	para "<PLAYER>は　タケシから"
-	line "グレー　バッジを　もらった！@"
-	sound_level_up ; probably supposed to play SFX_GET_ITEM_1 but the wrong music bank is loaded
+	text "我好像小看你了。"
+	para "为了证明你战胜了我，"
+	line "就把#联盟认证的"
+	cont "灰色徽章送给你吧！"
+	para "<PLAYER>从小刚那里"
+	line "得到了灰色徽章！@"
+	sound_level_up
 	text_start
-
-	para "グレー　バッジを　つけてると"
-	line "それだけで"
-	cont "きみの　#は　つよくなる！"
-
-	para "フラッシュ　という　わざを"
-	line "もっている　#は"
-	cont "たたかって　なくても　フラッシュを"
-	cont "つかえる　ように　なる！"
+	para "当你有了灰色徽章，"
+	line "你的#会变得更强！"
+	para "学会招式“闪光”的"
+	line "#即使在战斗外，"
+	cont "也能使用它了！"
 	prompt
+	text_end
 
 PewterGymCooltrainerMText:
 	text_asm

@@ -141,25 +141,22 @@ LancesRoomLanceText:
 	jp TextScriptEnd
 
 LancesRoomLanceBattleText:
-	text "そうか！　きみが　<PLAYER>！"
-
-	para "おれは　してんのうの　たいしょう！"
-	line "ドラゴン　つかいの　ワタルだ！"
-
-	para "しってるだろ　ドラゴンは"
-	line "せいなる　でんせつの　いきものだ！"
-
-	para "つかまえるのが　むずかしいけど"
-	line "うまく　そだてりゃ"
-	cont "つよさは　てんか　いっぴんだ"
-
-	para "からだも　じょうぶ　だし"
-	line "こてさきの　こうげきも　むださ！"
-	cont "<⋯>　さてと！"
-	cont "そろそろ　はじめよう！"
-
-	para "それとも　いまから"
-	line "シッポ　まいて　かえるかい！"
+	text "是嘛！原来你就是"
+	line "<PLAYER>啊！"
+	para "我是四天王的统帅！"
+	line "龙使者阿渡……！"
+	para "你应该也知道，"
+	line "龙是神圣的传说中的生物！"
+	para "虽然不容易捕捉，"
+	line "但是只要努力培养，"
+	cont "力量将会天下无双！"
+	para "它们的身体结实得很，"
+	line "耍小聪明的攻击"
+	cont "动不了它们一根汗毛！"
+	para "……那好吧！"
+	line "差不多可以开始了！"
+	para "还是说你现在准备"
+	line "卷铺盖回家呢？"
 	cont "<PLAYER>！"
 	done
 

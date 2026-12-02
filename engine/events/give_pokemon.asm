@@ -60,10 +60,10 @@ SetPokedexOwnedFlag:
 	jp PrintText
 
 GotMonText:
-	text "<PLAYER>は"
+	text "<PLAYER>得到了"
 	line "@"
-	text_ram wNameBuffer
-	text "を　てにいれた！@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_item_1
 	text_end
 

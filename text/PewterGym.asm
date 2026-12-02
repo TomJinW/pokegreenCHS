@@ -1,18 +1,16 @@
 _PewterGymBrockPreBattleText::
-	text "きたな！"
-	line "おれは　ニビ　#　ジム"
-	cont "リーダーの　タケシ！"
-
-	para "おれの　かたい　いしは"
-	line "おれの　#にも　あらわれる！"
-	cont "かたくて　がまん　づよい！"
-
-	para "そう！　つかうのは"
-	line "いわ　タイプ　ばっかりだ！"
-
-	para "ふはは！"
-	line "まけると　わかってて　たたかうか！"
-	cont "#　<TRAINER>の　さがだな"
-	cont "いいだろう！"
-	cont "かかって　こい！"
+	text "你来了啊！"
+	line "我是深灰市#道馆的"
+	cont "馆主小刚！"
+	para "我拥有硬石头般的毅力，"
+	line "我的#们也是一样！"
+	cont "硬如顽石，坚忍不拔！"
+	para "没错！我所使用的"
+	line "都是岩石属性的#！"
+	para "呵呵！明知会输，"
+	line "却还是要向我挑战吗？"
+	cont "这就是#训练家的"
+	cont "天性吧。"
+	para "好吧！"
+	line "你尽管上吧！"
 	done

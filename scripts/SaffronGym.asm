@@ -134,17 +134,14 @@ SaffronGymSabrinaText:
 	text_end
 
 .ReceivedMarshBadgeText:
-	text "まける　なんて<⋯>！"
-	line "とても　ショック！"
-	cont "でも　まけは　まけ<⋯>！"
-
-	para "わたしの　しょうぶの　あまさを"
-	line "いさぎよく　みとめるわ！"
-
-	para "かった　あかしに"
-	line "ゴールド　バッジを"
-	cont "あなたに　さしあげ　ましょう@"
-	sound_get_key_item ; actually plays the second channel of SFX_BALL_POOF due to the wrong music bank being loaded
+	text "我竟然输了……！"
+	line "太让人吃惊了！"
+	cont "但输了就是输了……！"
+	para "我承认"
+	line "是我太小看对战了！"
+	para "为了证明你的胜利，"
+	line "这枚金色徽章就送给你了。@"
+	sound_get_key_item
 	text_promptbutton
 	text_end
 
@@ -157,15 +154,16 @@ SaffronGymSabrinaMarshBadgeInfoText:
 	text_end
 
 SaffronGymSabrinaReceivedTM46Text:
-	text "<PLAYER>は　ナツメから"
-	line "<TM>４６を　もらった！@"
+	text "<PLAYER>从娜姿那里"
+	line "得到了TM46！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>４６は　サイコウェーブ！"
-	line "きょうりょくな　ねんぱが"
-	cont "おおきな　ダメージを　あたえるわ！"
+	para "招式学习器４６"
+	line "是“精神波”！"
+	para "能用强大的念力波"
+	line "造成巨大的伤害哦！"
 	done
+	text_end
 
 SaffronGymSabrinaTM46NoRoomText:
 	text_far _SaffronGymSabrinaTM46NoRoomText

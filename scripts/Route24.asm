@@ -139,20 +139,20 @@ Route24CooltrainerM1Text:
 	jp TextScriptEnd
 
 .YouBeatOurContestText:
-	text "おみごとーッ！"
-	line "５にんぬき　おめでとう！@"
+	text "干得漂亮！"
+	line "祝贺你击败我们的"
+	cont "５位训练家！@"
 	sound_get_item_1
 	text_start
-
-	para "しょうひんに"
-	line "これを　プレゼント　しよう！"
+	para "这是送给你的奖品！"
 	prompt
+	text_end
 
 .ReceivedNuggetText:
-	text "<PLAYER>は　なぞの<TRAINER>から"
-	line "@"
-	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "<PLAYER>从大木那里"
+	line "得到了@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_item_1
 	text_promptbutton
 	text_end

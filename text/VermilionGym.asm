@@ -1,17 +1,14 @@
 _VermilionGymLTSurgePreBattleText::
-	text "ヘーイ！"
-	line "プア　リトル　ボーイ！"
-
-	para "ユーの　ハンパな　パワーでは"
-	line "せんじょうじゃ　いき　のこれないネ"
-
-	para "ミーは　せんそうで"
-	line "エレクトリック　#　つかって"
-	cont "いき　のびたネ！"
-
-	para "みんな　ビリビリ　シビレて"
-	line "うごけナーイ！"
-
-	para "ユーも　おなじ　みち　たどる"
-	line "ちがい　ナーイ！"
+	text "嘿！"
+	line "Poor little boy!"
+	para "You那点半吊子power"
+	line "在战场上可是"
+	cont "活不下去的呢。"
+	para "Me在战争中可是依靠"
+	line "使用electric#"
+	cont "幸存下来了呢！"
+	para "因为它们把敌人都电得"
+	line "麻酥酥的而动不了了！"
+	para "You"
+	line "也将和他们的下场一样！"
 	done

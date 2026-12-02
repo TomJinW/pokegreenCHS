@@ -1,23 +1,19 @@
 _HallOfFameOakText::
-	text "オーキド『<⋯>　おほんッ！"
-	line "おめでとう！　<PLAYER>！"
-
-	para "ここは<⋯>"
-	line "れきだいの　#　リーグ"
-	cont "<TRAINER>の　もとで<⋯>"
-
-	para "かつやく　した　#　たちを"
-	line "えいえんに　きろく　して"
-	cont "たたえる　フロア　である！"
-
-	para "#　<TRAINER>は　ここに"
-	line "きろく　される　よろこびを"
-	cont "でんどういり　と　よんで　いる！"
-
-	para "<PLAYER>！　おまえは"
-	line "はげしい　たたかいの　すえ"
-	cont "リーグ　チャンピオンと　なった！"
-
-	para "ここに　<PLAYER>の　なまえと"
-	line "#　たちを　きろく　しよう！"
+	text "大木：……嗯哼！"
+	line "<PLAYER>！祝贺你！"
+	para "历代#联盟中，"
+	line "每一只在训练家身边"
+	cont "大展身手的#……"
+	para "都会被记录在这个楼层，"
+	line "作为永恒的表彰！"
+	para "#训练家们"
+	line "将这样的表彰"
+	cont "称为“登入名人堂”！"
+	cont "这是至高无上的喜悦！"
+	para "<PLAYER>！"
+	line "你在经历了激烈的对决后，"
+	cont "成为了联盟冠军！"
+	para "接下来就把<PLAYER>和"
+	line "#们的名字"
+	cont "也记录于此吧！"
 	done

@@ -281,11 +281,12 @@ ReviveText:
 	text_end
 
 RareCandyText:
-	text_ram wNameBuffer
-	text "の　レベルが@"
+	text_ram wBattleMenuCurrentPP
+	text_start
+	line "提高到等级@"
 	text_decimal wCurEnemyLevel, 1, 3
-	text "になった@"
-	sound_get_item_1 ; probably supposed to play SFX_LEVEL_UP but the wrong music bank is loaded
+	text "了！@"
+	sound_get_item_1
 	text_promptbutton
 	text_end
 

@@ -74,7 +74,7 @@ SaffronCityGentlemanText:
 	text_end
 
 SaffronCityPidgeotText:
-	text "ピジョット『ビビーッ！@"
+	text "大比鸟：比比～～！@"
 	sound_cry_pidgeot
 	text_end
 

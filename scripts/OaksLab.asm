@@ -879,16 +879,16 @@ OaksLabYouWantSquirtleText:
 	ld hl, .Text
 	jr OaksLabMonChoiceMenu
 .Text:
-	text "ふむ　みずの#"
-	line "ゼニガメに　きめるのじゃな？"
+	text "嗯，你决定了是水#"
+	line "杰尼龟了吗？"
 	done
 
 OaksLabYouWantBulbasaurText:
 	ld hl, .Text
 	jr OaksLabMonChoiceMenu
 .Text:
-	text "そうか！　しょくぶつ#"
-	line "フシギダネが　いいんじゃな？"
+	text "是嘛！是植物#"
+	line "妙蛙种子没错吧？"
 	done
 
 OaksLabMonChoiceMenu:
@@ -945,10 +945,10 @@ OaksLabMonEnergeticText:
 	text_end
 
 OaksLabReceivedMonText:
-	text "<PLAYER>は　オーキドから"
-	line "@"
-	text_ram wNameBuffer
-	text "を　もらった！@"
+	text "<PLAYER>从大木那里"
+	line "得到了@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_key_item
 	text_end
 
@@ -1061,64 +1061,51 @@ OaksLabOak1Text:
 	text_end
 
 .DeliverParcelText:
-	text "オーキド『おお！　<PLAYER>"
-
-	para "どーだい？"
-	line "わしの　やった#は<⋯>ほう"
-
-	para "だいぶ"
-	line "なついた　みたいだな？"
-
-	para "おまえ　#<TRAINER>の"
-	line "さいのうが　あるな！"
-
-	para "<⋯>え　わしに　わたす　ものが？"
-
-	para "<PLAYER>は　オーキド　はかせに"
-	line "とどけものを　わたした！@"
+	text "大木：哦哦！<PLAYER>，"
+	line "如何了？"
+	para "有没有和我给你的"
+	line "#……"
+	cont "变得更加亲密一点呢？"
+	para "你很有"
+	line "训练家的才能啊！"
+	para "……什么？"
+	line "你有东西要给我？"
+	para "<PLAYER>把包裹"
+	line "交给了大木博士！@"
 	sound_get_key_item
 	text_start
-
-	para "おお！　これは"
-	line "わしが　ちゅうもん　してた"
-
-	para "とくせいの　モンスターボールじゃ"
-	line "どうも　ありがとよ！"
+	para "哦哦！这不是"
+	line "我预订的特殊精灵球嘛。"
+	cont "真是谢谢你了！"
 	done
+	text_end
 
 .PokemonAroundTheWorldText:
 	text_far _OaksLabOak1PokemonAroundTheWorldText
 	text_end
 
 .GivePokeballsText:
-	text "オーキド『#を"
-	line "ただ　みつけただけ　では"
-	cont "くわしい　データを"
-	cont "てに　いれる　ことは　できん！"
-
-	para "かならず"
-	line "つかまえなければ　ならんのだ！"
-	cont "ほれ　そのために<⋯>"
-	cont "ひつような　どうぐを　わたそう！"
-
-	para "<PLAYER>は　５こ"
-	line "モンスターボールを　もらった！@"
+	text "大木：单只是"
+	line "发现#，是无法获取"
+	cont "#的详细信息的！"
+	para "你们必须"
+	line "将#捉住才行！"
+	cont "为了实现这一点，"
+	cont "我会给你这个重要的道具！"
+	para "<PLAYER>得到了"
+	line "５个精灵球！@"
 	sound_get_key_item
 	text_start
-
-	para "やせいの　#が"
-	line "とびだして　きたら　チャンス！"
-
-	para "モンスターボールを"
-	line "ポイ！と　なげれば"
-	cont "#を　つかまえ　られる！"
-
-	para "ただし<⋯>　うまく　とれるか"
-	line "どうかは　わからんぞ！"
-
-	para "げんきな　#は　にげやすいし"
-	line "うんも　あるからな！"
+	para "当野生的#"
+	line "扑过来时就是机会！"
+	para "“嗖”地一下丢出"
+	line "精灵球来捕获它吧！"
+	para "但是……也要明白并不是"
+	line "每一次都会顺利捉到！"
+	para "健康的#很容易逃脱，"
+	line "所以运气也是需要的！"
 	done
+	text_end
 
 .ComeSeeMeSometimesText:
 	text_far _OaksLabOak1ComeSeeMeSometimesText
@@ -1135,8 +1122,8 @@ OaksLabPokedexText:
 	jp TextScriptEnd
 
 .Text:
-	text "ずかん　みたいな　ものが　ある！"
-	line "なかは　しろいページ　ばっかりだ！"
+	text "有着像图鉴一样的东西！"
+	line "但里面的页面都是空白的！"
 	done
 
 OaksLabOak2Text:
@@ -1150,11 +1137,10 @@ OaksLabGirlText:
 	jp TextScriptEnd
 
 .Text:
-	text "ああ　みえても　オーキドはかせは"
-	line "#の　オーソリティなの！"
-
-	para "はかせを　そんけいする"
-	line "#　<TRAINER>も　おおいわよ！"
+	text "别看大木博士那个样子，"
+	line "他可是#界的权威哦！"
+	para "尊敬博士的#训练家"
+	line "也是大有人在呢！"
 	done
 
 OaksLabRivalFedUpWithWaitingText:
@@ -1164,8 +1150,8 @@ OaksLabRivalFedUpWithWaitingText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『じいさん！"
-	line "まちくたびれたぞー！"
+	text "<RIVAL>：爷爷！"
+	line "我等了好久呀！"
 	done
 
 OaksLabOakChooseMonText:
@@ -1175,31 +1161,25 @@ OaksLabOakChooseMonText:
 	jp TextScriptEnd
 
 .Text:
-	text "オーキド『<RIVAL>か？"
-	line "<⋯>　<⋯>　<⋯>"
-
-	para "おお　そうか"
-	line "わしが　よんだのじゃった！"
-	cont "ちょっと　まって　おれ！"
-
-	para "ほれ　<PLAYER>！"
-
-	para "そこに　３びき"
-	line "#が　いる　じゃろう！"
-
-	para "ほっほ！"
-
-	para "モンスターボールの　なかに"
-	line "#が　いれて　あるんじゃ"
-
-	para "むかしは　わしも　バリバリの"
-	line "#　<TRAINER>として"
-	cont "ならした　もの！"
-
-	para "おいぼれた　いまは　#も"
-	line "３びき　しか　のこっとらんが"
-	cont "おまえに　１ぴき　やろう！"
-	cont "<⋯>　さあ　えらべ！"
+	text "大木："
+	line "是<RIVAL>吗？"
+	cont "…… …… ……"
+	para "哦哦，我想起来了。"
+	line "是我叫你过来的！"
+	cont "稍微等我一下！"
+	para "快看，<PLAYER>！"
+	para "就在那边，"
+	line "有３只#！"
+	para "嚯嚯！"
+	para "它们就在"
+	line "这些精灵球里面呢！"
+	para "我年轻的时候，"
+	line "也是个很厉害的"
+	cont "#训练家呢！"
+	para "现在我老了，"
+	line "就只剩下３只了。"
+	cont "你可以选择其中１只！"
+	cont "那么，选吧！"
 	done
 
 OaksLabRivalWhatAboutMeText:
@@ -1209,8 +1189,8 @@ OaksLabRivalWhatAboutMeText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『あッ！　ずるい！"
-	line "じいさん！　おれにも　くれよお！"
+	text "<RIVAL>：啊！偏心！"
+	line "爷爷！我也想要！"
 	done
 
 OaksLabOakBePatientText:
@@ -1220,9 +1200,9 @@ OaksLabOakBePatientText:
 	jp TextScriptEnd
 
 .Text:
-	text "オーキド『まー！"
-	line "あわてるな　<RIVAL>！"
-	cont "おまえも　すきなものを　とれ！"
+	text "大木：嗨！着什么急呀"
+	line "<RIVAL>！"
+	cont "你也能选１只你喜欢的！"
 	done
 
 OaksLabOakDontGoAwayYetText:
@@ -1232,8 +1212,8 @@ OaksLabOakDontGoAwayYetText:
 	jp TextScriptEnd
 
 .Text:
-	text "オーキド『こら　どこへいく！"
-	line "もどってこんか！"
+	text "大木：喂，"
+	line "你要去哪里！？快回来！"
 	done
 
 OaksLabRivalIllTakeThisOneText:
@@ -1243,7 +1223,8 @@ OaksLabRivalIllTakeThisOneText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『じゃ　おれは　これ！"
+	text "<RIVAL>："
+	line "那我就选这只吧！"
 	done
 
 OaksLabRivalReceivedMonText:
@@ -1253,10 +1234,10 @@ OaksLabRivalReceivedMonText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>は　オーキドから"
-	line "@"
-	text_ram wNameBuffer
-	text "を　もらった！@"
+	text "<RIVAL>从大木那里"
+	line "得到了@"
+	text_ram wBattleMenuCurrentPP
+	text "！@"
 	sound_get_key_item
 	text_end
 
@@ -1267,12 +1248,12 @@ OaksLabRivalIllTakeYouOnText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『まてよ！　<PLAYER>！"
-	line "せっかく　じーさんに"
-	cont "#　もらったんだぜ！"
-
-	para "<⋯>　ちょっと"
-	line "おれの　あいて　してみろ！"
+	text "<RIVAL>：等一下"
+	line "<PLAYER>！"
+	cont "好不容易从爷爷那里"
+	cont "得到了#！"
+	para "……"
+	line "就稍微来比试一下吧！"
 	done
 
 OaksLabRivalIPickedTheWrongPokemonText:
@@ -1290,12 +1271,12 @@ OaksLabRivalSmellYouLaterText:
 	jp TextScriptEnd
 
 .Text:
-	text "<RIVAL>『よーし！"
-	line "ほかの　#と　たたかわせて"
-	cont "もっと　もっと　つよくするぜ！"
-
-	para "<PLAYER>！　じいさん！"
-	line "そんじゃ　あばよ！"
+	text "<RIVAL>：好！"
+	line "我会让我的#"
+	cont "和其他#战斗，"
+	cont "变得越来越强！"
+	para "<PLAYER>！爷爷！"
+	line "那就这样吧，我先闪了！"
 	done
 
 OaksLabRivalGrampsText:
@@ -1315,11 +1296,11 @@ OaksLabOakMyInventionPokedexText:
 	text_end
 
 OaksLabOakGotPokedexText:
-	text "オーキド『<PLAYER>　<RIVAL>"
-	line "これを　おまえたちに　あずける！"
-
-	para "<PLAYER>は　オーキドから"
-	line "#ずかんを　もらった！@"
+	text "大木：<PLAYER>、"
+	line "<RIVAL>，"
+	cont "这个就给你们了！"
+	para "<PLAYER>从大木那里"
+	line "得到了#图鉴！@"
 	sound_get_key_item
 	text_end
 
@@ -1338,6 +1319,6 @@ OaksLabScientistText:
 	jp TextScriptEnd
 
 .Text:
-	text "わたしも　はかせの　じょしゅ　として"
-	line "#を　けんきゅう　してます"
+	text "作为博士的助手，我也在"
+	line "做一些#的研究。"
 	done

@@ -1,50 +1,53 @@
 _SilphCo8FSilphWorkerMSilphIsFinishedText::
-	text "シルフは　のっとられて"
-	line "<⋯>　おわりかな"
+	text "西尔佛被占领了……"
+	line "是不是真的要完蛋了……"
 	done
 
 _SilphCo8FSilphWorkerMThanksForSavingUsText::
-	text "ありがとう　たすかった！"
+	text "谢谢你救了我！"
 	done
 
 _SilphCo8FRocket1BattleText::
-	text "ここから　さきは　いかせ　ないぜ！"
+	text "我不会"
+	line "让你再往前走了！"
 	done
 
 _SilphCo8FRocket1EndBattleText::
-	text "きあいが　たりんか"
+	text "在气势上输了么。"
 	prompt
 
 _SilphCo8FRocket1AfterBattleText::
-	text "はやく　ひきかえさないと"
-	line "<⋯>　なかまを　よぶぜ！"
+	text "快点回去！"
+	line "……不然我要叫人了！"
 	done
 
 _SilphCo8FScientistBattleText::
-	text "すき　かって　やられちゃ"
-	line "こまるんだぜ！"
+	text "你这么为所欲为，"
+	line "很令我们困扰啊。"
 	done
 
 _SilphCo8FScientistEndBattleText::
-	text "<⋯>？　まけたのか"
+	text "……？"
+	line "我输了吗？"
 	prompt
 
 _SilphCo8FScientistAfterBattleText::
-	text "どうだね？"
-	line "めいろの　ような"
-	cont "シルフ　ビルの　かんそうは？"
+	text "怎么样？"
+	line "对于这栋像迷宫一般的"
+	cont "西尔佛大楼有何感想？"
 	done
 
 _SilphCo8FRocket2BattleText::
-	text "おれこそは"
-	line "ロケット　４きょうだいの　ひとり！"
+	text "我正是"
+	line "火箭队四兄弟之一！"
 	done
 
 _SilphCo8FRocket2EndBattleText::
-	text "にいさん　まけたよ"
+	text "哥哥，"
+	line "我输了……"
 	prompt
 
 _SilphCo8FRocket2AfterBattleText::
-	text "まあ　いい"
-	line "あにきが　かたきを　とって　くれる"
+	text "算了。"
+	line "哥哥会替我报仇的。"
 	done

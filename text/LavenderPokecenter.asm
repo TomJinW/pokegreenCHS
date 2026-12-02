@@ -1,13 +1,12 @@
 _LavenderPokecenterGentlemanText::
-	text "<ROCKET>の　れんちゅう<⋯>"
-	line "おかね　もうけの　ためなら"
-	cont "どんな　わるい　ことでも　やるのさ"
+	text "火箭队的这群混蛋……"
+	line "为了聚财谋利，"
+	cont "什么坏事都做得出来！"
 	done
 
 _LavenderPokecenterLittleGirlText::
-	text "カラカラの　おかあさんが"
-	line "<ROCKET>から　にげる　ところ"
-	cont "わたしも　みたわ<⋯>"
-
-	para "にげる　とちゅうで　ころされたわ"
+	text "我也看到卡拉卡拉的妈妈"
+	line "从火箭队那里逃跑……"
+	cont "它在逃跑的途中，"
+	cont "被残忍的杀害了。"
 	done

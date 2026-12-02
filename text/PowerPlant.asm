@@ -1,3 +1,3 @@
 _PowerPlantVoltorbBattleText::
-	text "ビリリ！"
+	text "霹雳雳！"
 	done

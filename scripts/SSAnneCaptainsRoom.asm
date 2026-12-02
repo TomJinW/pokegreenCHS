@@ -79,10 +79,10 @@ SSAnneCaptainsRoomCaptainIFeelMuchBetterText:
 	text_end
 
 SSAnneCaptainsRoomCaptainReceivedHM01Text:
-	text "<PLAYER>は　せんちょう　から"
-	line "@"
+	text "<PLAYER>从船长那里"
+	line "得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_key_item
 	text_end
 

@@ -1,89 +1,78 @@
 _Museum1FScientist1ComeAgainText::
-	text "また　きてね"
+	text "以后再来哦！"
 	done
 
 _Museum1FScientist1WouldYouLikeToComeInText::
-	text "はいはい　こどもは　"
-	line "けんがくりょう　５０えん　です"
-
-	para "けんがく　しますか？"
+	text "好了好了。"
+	line "小孩的参观费是¥50。"
+	para "要参观吗？"
 	done
 
 _Museum1FScientist1ThankYouText::
-	text "はい　たしかに"
-	line "５０えん　いただき　ました！"
+	text "好的。"
+	line "收你¥50！"
 	done
 
 _Museum1FScientist1DontHaveEnoughMoneyText::
-	text "<⋯>あら"
-	line "おかねが　ないよ"
+	text "您的钱不够呢！"
 	prompt
 
 _Museum1FScientist1DoYouKnowWhatAmberIsText::
-	text "うらぐちから　タダで　はいろうなんて"
-	line "ちゃっかりもの　だね"
-
-	para "それより　きみ"
-	line "コハクって　しってる？"
+	text "居然想从后门逃票入场，"
+	line "你还真是会耍小聪明！"
+	para "对了，"
+	line "你知道什么是琥珀吗？"
 	done
 
 _Museum1FScientist1TheresALabSomewhereText::
-	text "コハクに　まじった"
-	line "むかしのいきものを　よみがえらせる"
-
-	para "そうだいな　じっけんを　どこかの"
-	line "けんきゅうじょが　してるんだって"
+	text "我听说有个研究所"
+	line "正在进行一个大实验。"
+	cont "他们似乎是要从琥珀里"
+	cont "复活出远古生物来。"
 	done
 
 _Museum1FScientist1AmberIsFossilizedTreeSapText::
-	text "おおむかし　きから　でた　しるが"
-	line "カセキの　ように　かたまった　ものを"
-
-	para "コハクと　いうんだよ"
+	text "我们把很久很久以前"
+	line "从树上滴落并凝结起来的"
+	cont "类似化石的物体"
+	cont "称为“琥珀”。"
 	done
 
 _Museum1FScientist1GoToOtherSideText::
-	text "あちらへ　おまわりください"
+	text "请绕到另外一边！"
 	done
 
 _Museum1FScientist1TakePlentyOfTimeText::
-	text "ごゆっくり　どうぞ！"
+	text "请慢慢参观！"
 	done
 
 _Museum1FScientist2TakeThisToAPokemonLabText::
-	text "しー！"
-	line "ないしょ　だけど　このコハク"
-
-	para "ポケモンの　いでんしが　のこってると"
-	line "おれは　にらんでるんだ！"
-
-	para "もし　いきかえらせたら"
-	line "#の　いちだい　はっけんだ！"
-
-	para "でも　ここの　なかまは"
-	line "おれの　いうこと　しんじないんだ"
-
-	para "⋯⋯それで"
-	line "きみに　たのみが　ある！"
-
-	para "これを　どこかの"
-	line "けんきゅうじょに　もって　いって"
-
-	para "しらべて　ほしいんだ！"
+	text "嘘……！"
+	line "偷偷告诉你，"
+	cont "我推测这个琥珀里面"
+	cont "留有#的遗传基因！"
+	para "如果能让它复活，"
+	line "那简直就是"
+	cont "#的一大发现！"
+	para "可惜这里的同事们"
+	line "没人把我说的话当回事。"
+	para "所以啊……"
+	line "我需要你的帮助！"
+	para "麻烦你拿着这个琥珀，"
+	line "找一家研究所，"
+	cont "请人帮我调查个究竟吧！"
 	prompt
 
 _Museum1FScientist2GetTheOldAmberCheckText::
-	text "<⋯>しー！"
-	line "コハク　よろしく　たのむよ！"
+	text "嘘……！"
+	line "琥珀的事就拜托你了！"
 	done
 
 _Museum1FScientist2YouDontHaveSpaceText::
-	text "もちものが　いっぱいだ"
+	text "你已经拿不下了！"
 	done
 
 _Museum1FOldAmberText::
-	text "ありがたや！　ありがたや！"
-
-	para "りゅうじん　さまの"
-	line "ほねを　おがめる　とは！"
+	text "这里有一块晶莹剔透的"
+	line "金黄色琥珀！"
 	done

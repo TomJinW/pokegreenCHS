@@ -236,11 +236,10 @@ CinnabarGymBlaineText:
 	text_end
 
 .ReceivedVolcanoBadgeText:
-	text "わしは　もえつきた！"
-
-	para "おまえに　こそ！"
-	line "クリムゾン　バッジは　ふさわしい！@"
-	sound_get_key_item ; actually plays the second channel of SFX_BALL_POOF due to the wrong music bank being loaded
+	text "我已经燃烧殆尽了！"
+	para "你正是！"
+	line "获得深红徽章的不二人选！@"
+	sound_get_key_item
 	text_waitbutton
 	text_end
 
@@ -253,22 +252,21 @@ CinnabarGymBlaineVolcanoBadgeInfoText:
 	text_end
 
 CinnabarGymBlaineReceivedTM38Text:
-	text "<PLAYER>は　カツラから"
-	line "@"
+	text "<PLAYER>从管理员"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_start
-
-	para "<TM>３８は"
-	line "もえる　おおわざ！　だいもんじ！"
-
-	para "だいもんじは"
-	line "ほのお　タイプの　#！"
-
-	para "ロコンや　リザードに"
-	line "おぼえさせると　よいぞ！"
+	para "招式学习器３８是"
+	line "“大字爆炎”"
+	cont "这个炽热的强大招式！"
+	para "你可以把大字爆炎"
+	line "教给火属性的#！"
+	para "让六尾或者火恐龙"
+	line "学会它一定没错！"
 	done
+	text_end
 
 CinnabarGymBlaineTM38NoRoomText:
 	text_far _CinnabarGymBlaineTM38NoRoomText
@@ -319,18 +317,19 @@ CinnabarGymSuperNerd2:
 	jp TextScriptEnd
 
 .BattleText:
-	text "どろぼうと　なのって　おりやすが"
-	line "あしを　あらって"
-	cont "#の　しゅぎょう　してまっせ"
+	text "俺曾经是个强盗，"
+	line "但是俺已经金盆洗手，"
+	cont "在此开始了俺的修行。"
 	done
 
 .EndBattleText:
-	text "まいりやした！"
+	text "我认输！"
 	prompt
 
 .AfterBattleText:
-	text "ひとの　#　みると"
-	line "つい　ぬすみたく　なっちゃうんでさ！"
+	text "俺只要一看到"
+	line "别人的#，就会产生"
+	cont "把它偷过来的冲动！"
 	done
 
 CinnabarGymSuperNerd3:
@@ -350,18 +349,18 @@ CinnabarGymSuperNerd3:
 	jp TextScriptEnd
 
 .BattleText:
-	text "#を　けんきゅう　しつくした"
-	line "ぼくに　かてるかい！"
+	text "你赢不了对#"
+	line "彻底研究过的我的！"
 	done
 
 .EndBattleText:
-	text "<⋯>！"
-	line "もっと　けんきゅう　しなきゃ"
+	text "……！"
+	line "还要研究更多呀。"
 	prompt
 
 .AfterBattleText:
-	text "むずかしい　はなしは"
-	line "きみに　いっても　わからないよ"
+	text "复杂的话"
+	line "对你说了你也听不懂。"
 	done
 
 CinnabarGymSuperNerd4:
@@ -381,19 +380,18 @@ CinnabarGymSuperNerd4:
 	jp TextScriptEnd
 
 .BattleText:
-	text "ただ　なんとなく　すき　なんで"
-	line "ほのお　#　つかってるぜ！"
+	text "我只是因为喜欢"
+	line "才使用火#的！"
 	done
 
 .EndBattleText:
-	text "<⋯>　もえた！"
+	text "……燃起来了！"
 	prompt
 
 .AfterBattleText:
-	text "おいらの　ゆめ<⋯>？"
-
-	para "どろぼう　#が　いりゃ"
-	line "ぜひ　つかって　みたいねー！"
+	text "咱的梦想……？"
+	line "要是有小偷#的话，"
+	cont "真想用用看哪——！"
 	done
 
 CinnabarGymSuperNerd5:
@@ -413,22 +411,22 @@ CinnabarGymSuperNerd5:
 	jp TextScriptEnd
 
 .BattleText:
-	text "おれは　カツラが　#"
-	line "はじめた　きっかけを　しってるぜ"
+	text "我知道夏伯"
+	line "成为训练家的契机！"
 	done
 
 .EndBattleText:
-	text "ありゃまあ"
+	text "哎呀！"
 	prompt
 
 .AfterBattleText:
-	text "リーダーの　カツラが"
-	line "やま　のぼりで　そうなん　したとき"
-	cont "くらい　やまみちを　てらして"
-	cont "ひのとり　#が　とんでった！"
-
-	para "その　おかげで　カツラは　ぶじ"
-	line "やまを　おりることが　できたのさ"
+	text "馆主夏伯在登山途中"
+	line "遇到山难时，"
+	cont "有一只燃烧着的"
+	cont "鸟#飞来，"
+	cont "帮他照亮了漆黑的山路！"
+	para "就因为这样，"
+	line "夏伯最后才能平安下山。"
 	done
 
 CinnabarGymSuperNerd6:
@@ -448,17 +446,20 @@ CinnabarGymSuperNerd6:
 	jp TextScriptEnd
 
 .BattleText:
-	text "いろんな　ジムに　いったけど"
-	line "おいらには　ここが　あってるねえ"
+	text "我去过许多道馆，"
+	line "感觉这座道馆才是"
+	cont "最适合我的。"
 	done
 
 .EndBattleText:
-	text "あー　あつかった"
+	text "好、"
+	line "好火热的战斗。"
 	prompt
 
 .AfterBattleText:
-	text "ギャロップ　キュウコン　あたりが"
-	line "ほのお　タイプで　にんきが　あるよ"
+	text "火属性#的话，"
+	line "烈焰马、九尾这一些"
+	cont "比较受欢迎。"
 	done
 
 CinnabarGymSuperNerd7:
@@ -478,18 +479,18 @@ CinnabarGymSuperNerd7:
 	jp TextScriptEnd
 
 .BattleText:
-	text "ほのおの　じゃくてんは"
-	line "エイチ　ツー　オー　と　いわれてる"
+	text "要说火的弱点，"
+	line "就是H2O了！"
 	done
 
 .EndBattleText:
-	text "へろへろ<⋯>"
+	text "软弱无力……"
 	prompt
 
 .AfterBattleText:
-	text "たしかに　ほのおは　みずに　よわい！"
-	line "でも　とかして　しまうから"
-	cont "こおり　#には　つよいよ"
+	text "确实，火比水弱！"
+	line "但是因为能融化冰，"
+	cont "所以比冰#要强哦。"
 	done
 
 CinnabarGymGymGuideText:

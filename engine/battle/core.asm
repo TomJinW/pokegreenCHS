@@ -3669,7 +3669,8 @@ ConfusedNoMoreText:
 	text_end
 
 SavingEnergyText: ; unreferenced
-	text "<USER>は　がまんしている"
+	text "<USER>"
+	line "正在忍耐！"
 	prompt
 
 UnleashedEnergyText:

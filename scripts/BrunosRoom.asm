@@ -130,33 +130,29 @@ BrunosRoomBrunoText:
 	jp TextScriptEnd
 
 BrunosRoomBrunoBattleText:
-	text "おれは　してんのうの　シバ！"
-
-	para "ひとも　#も"
-	line "たたかい　きたえれば"
-	cont "どこまでも　つよくなる！"
-
-	para "おれは　そんな　きたえ　ぬかれた"
-	line "#と　ともに　いきてきた！"
-	cont "そして　これからもな！"
-
-	para "<PLAYER>と　いったな！"
-
-	para "おれたちの　スーパー　パワーを"
-	line "うけて　みるが　いい！"
-
-	para "ウー！　ハーッ！"
+	text "我是四天王中的希巴！"
+	para "无论是人还是#，"
+	line "只要经历了战斗的锤炼，"
+	cont "就能使实力突破极限！"
+	para "我就是在这样的锤炼中"
+	line "和我的#"
+	cont "一起生活，一起成长！"
+	cont "今后也会如此！"
+	para "你叫<PLAYER>，对吧！"
+	para "你就好好见识一下"
+	line "我们的强大力量吧！"
+	para "哼——哈——！"
 	done
 
 BrunosRoomBrunoEndBattleText:
-	text "どうした　ことだ！"
-	line "<⋯>　おれが　まけるとは！"
+	text "怎么会这样！"
+	line "……我竟然输了！"
 	prompt
 
 BrunosRoomBrunoAfterBattleText:
-	text "まけちまったら"
-	line "おれの　でばんは　おわりだ！"
-	cont "くそッ！　つぎに　いって　くれ！"
+	text "既然输了，"
+	line "我们的登场也就到此为止！"
+	cont "可恶！你继续往前走吧！"
 	done
 
 BrunosRoomBrunoDontRunAwayText:

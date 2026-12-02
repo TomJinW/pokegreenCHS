@@ -146,8 +146,8 @@ Route16Biker4Text:
 	jp TextScriptEnd
 
 Route16Biker4BattleText:
-	text "こら　まて！"
-	line "ぶつかって　おいて　にげるな！"
+	text "你站住！"
+	line "撞了人就想跑吗！"
 	done
 
 Route16Biker4EndBattleText:

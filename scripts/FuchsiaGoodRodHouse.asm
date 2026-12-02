@@ -40,16 +40,14 @@ FuchsiaGoodRodHouseFishingGuruText:
 	text_end
 
 .ReceivedGoodRodText:
-	text "そうか！"
-	line "きみとは　きが　あいそうだ！"
-
-	para "これ　あげるから"
-	line "きみも　つり　まくりなさいよ！"
-
-	para "<PLAYER>は　つりおやじから"
-	line "@"
+	text "是吗！"
+	line "看来我和你很投缘嘛！"
+	para "给你这个，"
+	line "让你也来体会一下钓鱼吧！"
+	para "<PLAYER>从钓鱼大叔"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_end
 

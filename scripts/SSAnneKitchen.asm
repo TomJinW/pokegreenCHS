@@ -61,22 +61,19 @@ SSAnneKitchenCook7Text:
 	text_end
 
 .SalmonDuSaladText:
-	text "したびらめの　ムニエル！"
-
-	para "しかし　おきゃくさんに"
-	line "また　さかな？　と　いわれそうだ"
+	text "香煎鱼排！"
+	para "估计客人们又会抱怨"
+	line "“今天怎么又吃鱼？”……"
 	done
 
 .EelsAuBarbecueText:
-	text "さんまの　しおやき！"
-
-	para "<⋯>じゃ　おきゃく　さんに"
-	line "おこられるか？"
+	text "盐烤秋刀鱼！"
+	para "……上这道菜的话，"
+	line "客人应该会生气吧？"
 	done
 
 .PrimeBeefSteakText:
-	text "ぎゅう　フィレの　ステーキ！"
-
-	para "でも　ざいりょう"
-	line "にんずう　ぶん　あったかな？"
+	text "菲力牛排！"
+	para "不过……"
+	line "不知道食材够不够用啊？"
 	done

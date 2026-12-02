@@ -40,27 +40,23 @@ Route12SuperRodHouseFishingGuruText:
 	text_end
 
 .ReceivedSuperRodText:
-	text "そうか！"
-	line "きみとは　きが　あいそうだ！"
-
-	para "これ　あげるから"
-	line "きみも　つり　まくりなさいよ！"
-
-	para "<PLAYER>は　つりおやじから"
-	line "@"
+	text "是吗！"
+	line "看来我和你很投缘嘛！"
+	para "给你这个，"
+	line "让你也来体会一下钓鱼吧！"
+	para "<PLAYER>从钓鱼大叔"
+	line "那里得到了@"
 	text_ram wStringBuffer
-	text "を　もらった！@"
+	text "！@"
 	sound_get_item_1
 	text_start
-
-	para "つり　こそ"
-	line "おとこの　ロマン　だ！"
-
-	para "うみでも　かわでも！"
-
-	para "えんりょ　なく"
-	line "つりざおを　つかって　くれい！"
+	para "钓鱼就是"
+	line "属于大人的浪漫！"
+	para "无论是海还是河流！"
+	line "不需要多加思考，"
+	cont "用钓竿钓就完了！"
 	done
+	text_end
 
 .ThatsDisappointingText:
 	text_far _Route12SuperRodHouseFishingGuruThatsDisappointingText

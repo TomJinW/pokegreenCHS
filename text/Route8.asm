@@ -1,149 +1,148 @@
 _Route8SuperNerd1BattleText::
-	text "きみ　#　つよそう　だけど"
-	line "りかは　とくい　なのかい？"
+	text "你好像很擅长#对战，"
+	line "但理科成绩又如何呢？"
 	done
 
 _Route8SuperNerd1EndBattleText::
-	text "がーん！　ばったり"
+	text "啊！我输了！"
 	prompt
 
 _Route8SuperNerd1AfterBattleText::
-	text "ぼくは　やっぱり"
-	line "べんきょうの　ほうが　あってる"
+	text "果然还是学习"
+	line "比较适合我。"
 	done
 
 _Route8Gambler1BattleText::
-	text "よっしゃ！"
-	line "たたかって　うんだめし　するか"
+	text "好！让我们开始对战，"
+	line "比试下运气吧。"
 	done
 
 _Route8Gambler1EndBattleText::
-	text "<⋯>　きょうは"
-	line "しょうぶ　うん　わるし！"
+	text "……"
+	line "今天我的胜负运很差！"
 	prompt
 
 _Route8Gambler1AfterBattleText::
-	text "どうも　きょうは　ついてねえ"
-	line "じっと　してよう"
+	text "总觉得今天运气不好。"
+	line "我看我还是老实待着吧。"
 	done
 
 _Route8SuperNerd2BattleText::
-	text "あのね"
-	line "たたかい　には　せんりゃくが"
-	cont "ひつよう　なんだ"
+	text "那个，在战斗中，"
+	line "战术是必不可少的。"
 	done
 
 _Route8SuperNerd2EndBattleText::
-	text "りかい　できない！"
+	text "这不科学！"
 	prompt
 
 _Route8SuperNerd2AfterBattleText::
-	text "はじめに　ベトベター　だして<⋯>"
-	line "いいや　ほかので　いっきに<⋯>"
-	cont "<⋯>　うーん　ブツ　ブツ<⋯>"
+	text "首先派出臭泥……"
+	line "不，还是用别的，"
+	cont "一口气……"
+	cont "……嗯，哼、哼……"
 	done
 
 _Route8CooltrainerF1BattleText::
-	text "あたし　ニドラン　すき　だから"
-	line "たくさん　あつめてるの"
+	text "我喜欢尼多兰，"
+	line "所以收集了很多。"
 	done
 
 _Route8CooltrainerF1EndBattleText::
-	text "なんで　なんでー"
+	text "为什么，"
+	line "为什么——"
 	prompt
 
 _Route8CooltrainerF1AfterBattleText::
-	text "#って　そだって　くると"
-	line "かわいく　なくなって　きちゃう"
-	cont "しんか　しないほうが　かわいいわ！"
+	text "为什么#经过培育后"
+	line "就变得不可爱了啊。"
+	cont "还是不进化比较可爱呀！"
 	done
 
 _Route8SuperNerd3BattleText::
-	text "べんきょうも　いいけど<⋯>"
-	line "#も　いいね"
+	text "我很喜欢学习……"
+	line "也很喜欢#。"
 	done
 
 _Route8SuperNerd3EndBattleText::
-	text "<⋯>　わかった"
-	line "ぼくには　べんきょう　しか　ない"
+	text "……我懂了。"
+	line "适合我的只有学习。"
 	prompt
 
 _Route8SuperNerd3AfterBattleText::
-	text "たまには　そとの　くうき　すいに"
-	line "いこうと　おもったのに"
-	cont "ヤマブキの　ゲートの　せいで"
-	cont "みんな　ここで　あしどめだ"
+	text "难得想去外面"
+	line "呼吸下新鲜空气，"
+	cont "但大家却被金黄市大门"
+	cont "挡在了这里。"
 	done
 
 _Route8CooltrainerF2BattleText::
-	text "ニャース　って"
-	line "ちょー　かわいーの！"
-	cont "にゃー　にゃー　にゃー！"
+	text "喵喵超可爱的～！"
+	line "喵～喵～喵～！"
 	done
 
 _Route8CooltrainerF2EndBattleText::
-	text "そんにゃー！"
+	text "不会吧喵～！"
 	prompt
 
 _Route8CooltrainerF2AfterBattleText::
-	text "やーん！"
-	line "ポッポも　コラッタも　かわいー"
-	cont "あたし　まよっちゃう！"
+	text "哎呀～！"
+	line "波波和小拉达也好可爱～"
+	cont "选哪个好呢～好难选呀！"
 	done
 
 _Route8CooltrainerF3BattleText::
-	text "こうして　ならんでると"
-	line "はないち　もんめ　してる　みたい"
+	text "我们这样排成一排，"
+	line "好像在做游戏一样呢。"
 	done
 
 _Route8CooltrainerF3EndBattleText::
-	text "ひどーい！"
-	line "みんな　かわいい　#　なのに"
+	text "好过分！"
+	line "我的#这么可爱，"
+	cont "你却……"
 	prompt
 
 _Route8CooltrainerF3AfterBattleText::
-	text "ヤマブキ　シティの　けいびいん"
-	line "ゲート　とおらせて　くれないの"
-	cont "まじめ　だけど<⋯>　いじわるね"
+	text "金黄市的门卫不让我过去。"
+	line "虽然他很克忠职守……"
+	cont "但心眼却很坏！"
 	done
 
 _Route8Gambler2BattleText::
-	text "おれは　いまどき"
-	line "さすらいの　ギャンブラー！"
+	text "我现在是个"
+	line "四处流浪的赌徒！"
 	done
 
 _Route8Gambler2EndBattleText::
-	text "<⋯>！"
-	line "ここ　いちばんを　のがす　とは！"
+	text "……！我竟然会"
+	line "算漏这么重要的一步！"
 	prompt
 
 _Route8Gambler2AfterBattleText::
-	text "ギャンブルも　#も"
-	line "しょうぶには　かわりない！"
-	cont "はじめたら　やめられ　ないのさ"
+	text "赌博和#对战一样，"
+	line "都需要一决胜负！"
+	cont "开始后就再也停不下来了。"
 	done
 
 _Route8CooltrainerF4BattleText::
-	text "まるくって　ふわふわで"
-	line "ぬいぐるみ　みたいな　#！"
-	cont "<⋯>　なーんだ？"
+	text "圆圆的、软软的，"
+	line "像玩偶一样的#！"
+	cont "……是什么？"
 	done
 
 _Route8CooltrainerF4EndBattleText::
-	text "やめてー！"
-
-	para "わたしの　ピッピに"
-	line "らんぼう　しないでよう！"
+	text "住手！"
+	line "不许对我的皮皮动粗！"
 	prompt
 
 _Route8CooltrainerF4AfterBattleText::
-	text "つきのいしで　ピッピが　なんかに"
-	line "しんか　するって"
-	cont "#　ジャーナルで　よんだの"
-	cont "<⋯>　ほんと　かしら？"
+	text "#专刊上说，"
+	line "皮皮能依靠月之石"
+	cont "进化成某种#。"
+	cont "……这是真的吗？"
 	done
 
 _Route8UndergroundSignText::
-	text "ここから　ちかつうろ"
-	line "タマムシ　<⋯>　シオン"
+	text "前方是地下通道"
+	line "玉虹市　……　紫苑镇"
 	done
