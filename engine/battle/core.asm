@@ -1869,7 +1869,7 @@ DrawPlayerHUDAndHPBar:
 	hlcoord 18, 9
 	ld [hl], $73
 	ld de, wBattleMonNick
-	hlcoord 10, 8
+	hlcoord 9, 8 ; CHS: a 5-hanzi name (8 tiles) and the level end at column 19 (was 10, 8)
 	call CenterMonName
 	call PlaceString
 	push bc
@@ -1929,7 +1929,7 @@ DrawEnemyHUDAndHPBar:
 	call ClearScreenArea
 	callfar PlaceEnemyHUDTiles
 	ld de, wEnemyMonNick
-	hlcoord 2, 1
+	hlcoord 1, 1 ; CHS: a 5-hanzi name (8 tiles) and the level end before the pic (was 2, 1)
 	call CenterMonName
 	call PlaceString
 	ld h, b
