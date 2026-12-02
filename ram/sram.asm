@@ -17,7 +17,11 @@ sDFSRaw4Font:: ds 6 ; a 4x12 glyph strip
 sDFSCombineAddr:: dw ; tilemap address where the next hanzi can share a tile
 	ds 7
 sDFS8Font:: ds 2 * TILE_SIZE ; the 8x16 cell being built
-	ds $70 ; up to $b900
+; CHS: the screen under a two-option menu (DisplayTwoOptionMenu): its box
+; is at most 8 x 7 tiles with the border (TwoOptionMenuStrings, plus the row
+; a menu without a blank line gets)
+sTwoOptionMenuTiles:: ds 8 * 7
+	ds $70 - 8 * 7 ; up to $b900
 sDFSUsed:: ; one byte per cache entry; bit 0: on screen
 	ds DFS_CACHE_NUM
 	ds $100 - DFS_CACHE_NUM

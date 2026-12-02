@@ -207,7 +207,10 @@ DoBuySellQuitMenu:
 ; c = X of upper left corner of text region
 ; hl = address where the text box border should be drawn
 DisplayTwoOptionMenu:
-	push hl
+; CHS: rewritten for two-row hanzi. A menu without a blank line before its
+; first item gets one more row above it, so that the item's upper tiles do
+; not draw over the top border (the items stay where they were), and the
+; whole box area is saved and restored (sTwoOptionMenuTiles).
 	ld a, [wStatusFlags5]
 	set BIT_NO_TEXT_DELAY, a
 	ld [wStatusFlags5], a
@@ -236,10 +239,6 @@ DisplayTwoOptionMenu:
 	inc a
 .storeCurrentMenuItem
 	ld [wCurrentMenuItem], a
-	pop hl
-	push hl
-	push hl
-	call TwoOptionMenu_SaveScreenTiles
 	ld a, [wTwoOptionMenuID]
 	ld hl, TwoOptionMenuStrings
 	ld e, a
@@ -250,13 +249,30 @@ DisplayTwoOptionMenu:
 	dec a
 	jr nz, .menuStringLoop
 	ld a, [hli]
-	ld c, a
+	ld c, a ; width
 	ld a, [hli]
-	ld b, a
-	ld e, l
-	ld d, h
-	pop hl
+	ld b, a ; height
+	ld a, [hli] ; put blank line before first menu item?
+	ld e, [hl]
+	inc hl
+	ld d, [hl] ; the text
+	pop hl ; the box
+	and a
+	jr nz, .blankLine
 	push de
+	ld de, -SCREEN_WIDTH
+	add hl, de
+	pop de
+	inc b
+.blankLine
+	push de
+	push hl
+	push bc
+	call TwoOptionMenu_SaveScreenTiles
+	pop bc
+	pop hl
+	push hl
+	push bc
 	ld a, [wTwoOptionMenuID]
 	cp TRADE_CANCEL_MENU
 	jr nz, .notTradeCancelMenu
@@ -266,18 +282,12 @@ DisplayTwoOptionMenu:
 	call TextBoxBorder
 .afterTextBoxBorder
 	call UpdateSprites
+	pop bc
 	pop hl
-	ld a, [hli]
-	and a ; put blank line before first menu item?
-	ld bc, SCREEN_WIDTH + 2
-	jr z, .noBlankLine
+	pop de
+	push hl ; kept for TwoOptionMenu_RestoreScreenTiles (.restore)
+	push bc
 	ld bc, 2 * SCREEN_WIDTH + 2
-.noBlankLine
-	ld a, [hli]
-	ld e, a
-	ld a, [hli]
-	ld d, a
-	pop hl
 	add hl, bc
 	call PlaceString
 	xor a
@@ -285,7 +295,6 @@ DisplayTwoOptionMenu:
 	ld hl, wStatusFlags5
 	res BIT_NO_TEXT_DELAY, [hl]
 	call HandleMenuInput
-	pop hl
 	bit B_PAD_B, a
 	jr nz, .choseSecondMenuItem ; automatically choose the second option if B is pressed
 .pressedAButton
@@ -296,9 +305,7 @@ DisplayTwoOptionMenu:
 ; chose first menu item
 	ld a, CHOSE_FIRST_ITEM
 	ld [wMenuExitMethod], a
-	ld c, 15
-	call DelayFrames
-	call TwoOptionMenu_RestoreScreenTiles
+	call .restore
 	and a
 	ret
 .choseSecondMenuItem
@@ -307,52 +314,79 @@ DisplayTwoOptionMenu:
 	ld [wChosenMenuItem], a
 	ld a, CHOSE_SECOND_ITEM
 	ld [wMenuExitMethod], a
-	ld c, 15
-	call DelayFrames
-	call TwoOptionMenu_RestoreScreenTiles
+	call .restore
 	scf
 	ret
 
-; Some of the wider/taller two option menus will not have the screen areas
-; they cover be fully saved/restored by the two functions below.
-; The bottom and right edges of the menu may remain after the function returns.
+.restore
+; the box size and position are on the stack under the return address
+	ld c, 15
+	call DelayFrames
+	pop de
+	pop bc
+	pop hl
+	push de
+	jp TwoOptionMenu_RestoreScreenTiles
 
 TwoOptionMenu_SaveScreenTiles:
-	ld de, wBuffer
-	lb bc, 5, 6
-.loop
+; save the tiles under the box at hl, b x c inside its border
+	ld a, RAMG_SRAM_ENABLE
+	ld [rRAMG], a
+	xor a ; BANK(sTwoOptionMenuTiles)
+	ld [rRAMB], a
+	ld de, sTwoOptionMenuTiles
+	inc b
+	inc b
+	inc c
+	inc c
+.row
+	push bc
+	push hl
+.col
 	ld a, [hli]
 	ld [de], a
 	inc de
 	dec c
-	jr nz, .loop
-	push bc
-	ld bc, SCREEN_WIDTH - 6
+	jr nz, .col
+	pop hl
+	ld bc, SCREEN_WIDTH
 	add hl, bc
 	pop bc
-	ld c, $6
 	dec b
-	jr nz, .loop
+	jr nz, .row
+	ld a, RAMG_SRAM_DISABLE
+	ld [rRAMG], a
 	ret
 
 TwoOptionMenu_RestoreScreenTiles:
-	ld de, wBuffer
-	lb bc, 5, 6
-.loop
+; restore what TwoOptionMenu_SaveScreenTiles saved
+	ld a, RAMG_SRAM_ENABLE
+	ld [rRAMG], a
+	xor a ; BANK(sTwoOptionMenuTiles)
+	ld [rRAMB], a
+	ld de, sTwoOptionMenuTiles
+	inc b
+	inc b
+	inc c
+	inc c
+.row
+	push bc
+	push hl
+.col
 	ld a, [de]
 	inc de
 	ld [hli], a
 	dec c
-	jr nz, .loop
-	push bc
-	ld bc, SCREEN_WIDTH - 6
+	jr nz, .col
+	pop hl
+	ld bc, SCREEN_WIDTH
 	add hl, bc
 	pop bc
-	ld c, 6
 	dec b
-	jr nz, .loop
-	call UpdateSprites
-	ret
+	jr nz, .row
+	ld a, RAMG_SRAM_DISABLE
+	ld [rRAMG], a
+	jp UpdateSprites
 
 INCLUDE "data/yes_no_menu_strings.asm"
 
