@@ -79,7 +79,7 @@ SwitchStatsCancelText:
 	next "キャンセル@"
 
 AhText:
-	db "アッ！@"
+	db "アッ<!>@"
 
 PokedexMenuText:
 	db   "データをみる"

@@ -138,23 +138,23 @@ PrintSendOutMonMessage:
 	jp PrintText
 
 GoText:
-	text "ゆけっ！　@"
+	text "ゆけっ<!>　@"
 	text_asm
 	jr PrintPlayerMon1Text
 
 DoItText:
-	text "いってこい！　@"
+	text "いってこい<!>　@"
 	text_asm
 	jr PrintPlayerMon1Text
 
 GetmText:
-	text "がんばれ！　@"
+	text "がんばれ<!>　@"
 	text_asm
 	jr PrintPlayerMon1Text
 
 EnemysWeakText:
-	text "あいてが　よわっている！"
-	line "チャンスだ！　@"
+	text "あいてが　よわっている<!>"
+	line "チャンスだ<!>　@"
 	text_asm
 
 PrintPlayerMon1Text:
@@ -222,17 +222,17 @@ PlayerMon2Text:
 	ret
 
 EnoughText:
-	text "もういい！@"
+	text "もういい<!>@"
 	text_asm
 	jr PrintComeBackText
 
 OKExclamationText:
-	text "いいぞ！@"
+	text "いいぞ<!>@"
 	text_asm
 	jr PrintComeBackText
 
 GoodText:
-	text "よくやった！@"
+	text "よくやった<!>@"
 	text_asm
 	jr PrintComeBackText
 

@@ -89,7 +89,7 @@ CeladonCityFisherText:
 	text_end
 
 CeladonCityPoliwrathText:
-	text "ニョロボン『ゲロゲーロ！@"
+	text "ニョロボン『ゲロゲーロ<!>@"
 	text_asm
 	ld a, POLIWRATH
 	call PlayCry

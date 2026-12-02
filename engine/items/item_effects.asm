@@ -1771,7 +1771,7 @@ FluteWokeUpText:
 
 PlayedFluteHadEffectText:
 	text "<PLAYER>は"
-	line "#のふえを　ふいてみた！@"
+	line "#のふえを　ふいてみた<!>@"
 	text_promptbutton
 	text_asm
 	ld a, [wIsInBattle]

@@ -147,15 +147,15 @@ CableClubNPCLinkClosedBecauseOfInactivityText:
 IF DEF(_RED_VC) || DEF(_GREEN_VC)
 	text "それでは　また　おこしください"
 	done
-	text "けを　ちゅうし　いたします！"
+	text "けを　ちゅうし　いたします<!>"
 ELSE
 	text "まち　じかんが　ながいので"
-	line "うけつけを　ちゅうし　いたします！"
+	line "うけつけを　ちゅうし　いたします<!>"
 ENDC
 	vc_patch_end
 
 	para "ともだちと　れんらくを　とって"
-	line "もういちど　おこし　ください！"
+	line "もういちど　おこし　ください<!>"
 	done
 
 CableClubNPCPleaseComeAgainText:

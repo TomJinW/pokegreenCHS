@@ -175,8 +175,8 @@ PalletTownOakText:
 	jp TextScriptEnd
 
 .HeyWaitDontGoOutText:
-	text "オーキド『おーい！"
-	line "まてー！　まつんじゃあ！@"
+	text "オーキド『おーい<!>"
+	line "まてー<!>　まつんじゃあ<!>@"
 	text_asm
 	ld c, 10
 	call DelayFrames

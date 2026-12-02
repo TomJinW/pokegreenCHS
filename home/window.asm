@@ -30,6 +30,7 @@ HandleMenuInput_::
 	jr nz, .keyPressed
 	push hl
 	hlcoord 18, 11 ; coordinates of blinking down arrow in some menus
+	ld c, '　' ; CHS: what the arrow blinks with (pokeredCHS)
 	call HandleDownArrowBlinkTiming ; blink down arrow (if any)
 	pop hl
 	ld a, [wMenuJoypadPollCount]
@@ -205,6 +206,7 @@ EraseMenuCursor::
 ; That allows this to be called without worrying about if a down arrow should
 ; be blinking.
 HandleDownArrowBlinkTiming::
+; CHS: c = the tile shown when the arrow is off (pokeredCHS)
 	ld a, [hl]
 	ld b, a
 	ld a, '▼'
@@ -219,7 +221,7 @@ HandleDownArrowBlinkTiming::
 	dec a
 	ldh [hDownArrowBlinkCount2], a
 	ret nz
-	ld a, '　'
+	ld a, c
 	ld [hl], a
 	ld a, $ff
 	ldh [hDownArrowBlinkCount1], a

@@ -73,16 +73,16 @@ MtMoonPokecenterMagikarpSalesmanText:
 
 .IGotADealText
 	text "おじさん『ぼっちゃん"
-	line "あ·な·た·だけに<⋯>！"
+	line "あ·な·た·だけに<⋯><!>"
 	cont "いい　おはなしが　ありまして"
 
 	para "ひみつの　#　コイキングが"
 	line "なんと　たったの　５００円！"
-	cont "どうだい　かうかね？"
+	cont "どうだい　かうかね<?>"
 	done
 
 .NoText
-	text "そお？　ざんねんだねえ<⋯>"
+	text "そお<?>　ざんねんだねえ<⋯>"
 	done
 
 .NoMoneyText

@@ -336,9 +336,9 @@ IF DEF(_REV0)
 .DataCorruptedText
 	text_ram wStringBuffer
 	text "の　データが"
-	line "こわれています！"
+	line "こわれています<!>"
 	_cnt "でんげんを　きって"
-	scrl "やりなおしてください。"
+	scrl "やりなおしてください<。>"
 	done
 
 .MyString
@@ -348,7 +348,7 @@ IF DEF(_REV0)
 ENDC
 
 PleaseWaitString:
-	db "つうしんじゅんびちゅう！@"
+	db "つうしんじゅんびちゅう<!>@"
 
 CallCurrentTradeCenterFunction:
 	ld hl, TradeCenterPointerTable
@@ -909,7 +909,7 @@ WillBeTradedText:
 	text_end
 
 TradeCompleted:
-	db "こうかんしゅうりょう！@"
+	db "こうかんしゅうりょう<!>@"
 
 TradeCanceled:
 	db   "ざんねんながら"

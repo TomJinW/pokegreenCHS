@@ -170,20 +170,20 @@ LancesRoomLanceAfterBattleText:
 	cont "<PLAYER>！"
 
 	para "これからは　きみが"
-	line "#　リーグ　チャンピオンだ！"
+	line "#　リーグ　チャンピオンだ<!>"
 	cont "<⋯>　<⋯>　<⋯>"
 	cont "<⋯>　と　いいたい　とこだが"
 
 	para "じつは　きみは　もう　ひとり"
-	line "たたかわなくては　ならない！"
+	line "たたかわなくては　ならない<!>"
 	cont "その　<TRAINER>の　なまえは<⋯>"
 
-	para "<RIVAL>だ！"
-	line "かれは<⋯>　きみ　よりも　はやく！"
-	cont "おれたち　してんのうに　かった！"
+	para "<RIVAL>だ<!>"
+	line "かれは<⋯>　きみ　よりも　はやく<!>"
+	cont "おれたち　してんのうに　かった<!>"
 
 	para "いまや　かれこそ　#　リーグ"
-	line "しんの　チャンピオン　なのだ！@"
+	line "しんの　チャンピオン　なのだ<!>@"
 	text_asm
 	SetEvent EVENT_BEAT_LANCE
 	jp TextScriptEnd

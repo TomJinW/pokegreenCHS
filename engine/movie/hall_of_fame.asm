@@ -92,7 +92,7 @@ AnimateHallOfFame:
 	ret
 
 HallOfFameText:
-	db "でんどう　いり　おめでとう！@"
+	db "でんどう　いり　おめでとう<!>@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen

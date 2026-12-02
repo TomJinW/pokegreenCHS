@@ -278,12 +278,12 @@ PromptText::
 	cp LINK_STATE_BATTLING
 	jp z, .ok
 	ld a, '▼'
-	ldcoord_a 18, 16
+	ldcoord_a 18, 17 ; CHS: on the box's lower border, as in pokeredCHS
 .ok
 	call ProtectedDelay3
 	call ManualTextScroll
-	ld a, '　'
-	ldcoord_a 18, 16
+	ld a, '─'
+	ldcoord_a 18, 17
 
 DoneText::
 	call DecreaseDFSStack ; CHS: this leaves PlaceString without its "@"
@@ -298,12 +298,14 @@ DoneText::
 Paragraph::
 	push de
 	ld a, '▼'
-	ldcoord_a 18, 16
+	ldcoord_a 18, 17 ; CHS: on the box's lower border, as in pokeredCHS
 	call ProtectedDelay3
 	call ManualTextScroll
 	hlcoord 1, 13
 	lb bc, 4, 18
 	call ClearScreenArea
+	ld a, '─'
+	ldcoord_a 18, 17
 	ld c, 20
 	call DelayFrames
 	pop de
@@ -312,13 +314,13 @@ Paragraph::
 
 _ContText::
 	ld a, '▼'
-	ldcoord_a 18, 16
+	ldcoord_a 18, 17 ; CHS: on the box's lower border, as in pokeredCHS
 	call ProtectedDelay3
 	push de
 	call ManualTextScroll
 	pop de
-	ld a, '　'
-	ldcoord_a 18, 16
+	ld a, '─'
+	ldcoord_a 18, 17
 _ContTextNoPause::
 	push de
 	call ScrollTextUpOneLine
@@ -480,20 +482,20 @@ TextCommand_PROMPT_BUTTON::
 	cp LINK_STATE_BATTLING
 	jp z, TextCommand_WAIT_BUTTON
 	ld a, '▼'
-	ldcoord_a 18, 16 ; place down arrow in lower right corner of dialogue text box
+	ldcoord_a 18, 17 ; CHS: place down arrow on the dialogue text box's lower border (pokeredCHS)
 	push bc
 	call ManualTextScroll ; blink arrow and wait for A or B to be pressed
 	pop bc
-	ld a, '　'
-	ldcoord_a 18, 16 ; overwrite down arrow with blank space
+	ld a, '─'
+	ldcoord_a 18, 17 ; CHS: overwrite down arrow with the border
 	pop hl
 	jp NextTextCommand
 
 TextCommand_SCROLL::
 ; pushes text up two lines and sets the BC cursor to the border tile
 ; below the first character column of the text box.
-	ld a, '　'
-	ldcoord_a 18, 16 ; place blank space in lower right corner of dialogue text box
+	ld a, '─'
+	ldcoord_a 18, 17 ; CHS: the border where the down arrow was (pokeredCHS)
 	call ScrollTextUpOneLine
 	call ScrollTextUpOneLine
 	pop hl

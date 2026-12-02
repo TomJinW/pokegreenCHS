@@ -9,18 +9,18 @@
 ; written <?> <!> <。> in charmap.asm, so ？！。 here are the Chinese ones.
 
 	charmap "、", $01, $01
-	; charmap "。", $01, $02 ; CHS: charmap.asm maps it
+	charmap "。", $01, $02
 	charmap "～", $01, $03
 	charmap "“", $01, $04
 	charmap "”", $01, $05
 	charmap "《", $01, $06
 	charmap "》", $01, $07
-	; charmap "！", $01, $08 ; CHS: charmap.asm maps it
+	charmap "！", $01, $08
 	charmap "，", $01, $09
 	; charmap "２", $01, $0a ; one byte in charmap.asm
 	charmap "：", $01, $0b
 	charmap "；", $01, $0c
-	; charmap "？", $01, $0d ; CHS: charmap.asm maps it
+	charmap "？", $01, $0d
 	charmap "啊", $01, $0e
 	charmap "阿", $01, $0f
 	charmap "挨", $01, $10

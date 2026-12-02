@@ -53,12 +53,12 @@ FuchsiaGoodRodHouseFishingGuruText:
 
 .UnusedText:
 	para "つり　こそ"
-	line "おとこの　ロマン　だ！"
+	line "おとこの　ロマン　だ<!>"
 
 	para "へぼいつりざおは"
 	line "コイキングしか　つれ　なんだが"
 	line "この　いいつりざおなら"
-	line "もっと　いいもんが　つれるんじゃ！"
+	line "もっと　いいもんが　つれるんじゃ<!>"
 	done
 
 .ThatsSoDisappointingText:

@@ -321,42 +321,42 @@ SilphCo7FSilphWorkerM1Text:
 	jp TextScriptEnd
 
 .HaveThisPokemonText
-	text "あ<⋯>　ひとだ！"
+	text "あ<⋯>　ひとだ<!>"
 	line "<ROCKET>　じゃ　ないね"
 	cont "きみ<⋯>"
-	cont "たすけに　きてくれたのか！"
-	cont "おお　ありがとう！"
+	cont "たすけに　きてくれたのか<!>"
+	cont "おお　ありがとう<!>"
 
-	para "そうだ！"
+	para "そうだ<!>"
 	line "たすけに　きて　くれた　きみに"
-	cont "この　#を　わたそう！"
+	cont "この　#を　わたそう<!>"
 	prompt
 
 .LaprasDescriptionText
 	text "こいつは　ラプラスと　いって"
-	line "とても　あたまのいい　#だ！"
+	line "とても　あたまのいい　#だ<!>"
 
 	para "シルフの　けんきゅうしつで"
 	line "かっていたが<⋯>"
 	cont "ここに　いる　よりは"
-	cont "ずっと　いい　はずだ！"
+	cont "ずっと　いい　はずだ<!>"
 
 	para "きみなら　かわいがって　くれそうだし"
-	line "ラプラスも　よろこぶ　だろう！"
+	line "ラプラスも　よろこぶ　だろう<!>"
 
 	para "およぎが　とくい　だから"
 	line "うえに　のって"
-	cont "うみを　すすんでも　いいぞ！"
+	cont "うみを　すすんでも　いいぞ<!>"
 	done
 
 .IsOurPresidentOkText
 	text "さっき　<ROCKET>の　ボスが"
 	line "しゃちょうしつに　あがってったが"
-	cont "<⋯>　しゃちょうが　しんぱいだ！"
+	cont "<⋯>　しゃちょうが　しんぱいだ<!>"
 	done
 
 .SavedText
-	text "たすかったよ　ありがと！"
+	text "たすかったよ　ありがと<!>"
 	done
 
 SilphCo7FSilphWorkerM2Text:
@@ -375,7 +375,7 @@ SilphCo7FSilphWorkerM2Text:
 .AfterTheMasterBallText
 	text "<ROCKET>の　ねらいは"
 	line "#が　かならず　とれる"
-	cont "モンスターボール！"
+	cont "モンスターボール<!>"
 	cont "<⋯>　マスターボール　だろう"
 	done
 
@@ -405,9 +405,9 @@ SilphCo7FSilphWorkerM3Text:
 	done
 
 .YouChasedOffTeamRocketText
-	text "すごいなあ！"
+	text "すごいなあ<!>"
 	line "<ROCKET>の　れんちゅうを"
-	cont "おっぱらったんだって？"
+	cont "おっぱらったんだって<?>"
 	done
 
 SilphCo7FSilphWorkerM4Text:
@@ -424,14 +424,14 @@ SilphCo7FSilphWorkerM4Text:
 	jp TextScriptEnd
 
 .ItsReallyDangerousHereText
-	text "あなた<⋯>！"
-	cont "ここは　あぶないわよ！"
-	cont "たすけに　きた？"
+	text "あなた<⋯><!>"
+	cont "ここは　あぶないわよ<!>"
+	cont "たすけに　きた<?>"
 	cont "<⋯>　だめよ"
 	done
 
 .SafeAtLastText
-	text "たすかったわ　ありがと！"
+	text "たすかったわ　ありがと<!>"
 	done
 
 SilphCo7FRocket1Text:

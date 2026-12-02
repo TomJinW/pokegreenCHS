@@ -473,11 +473,11 @@ GameCornerPosterText:
 	jp TextScriptEnd
 
 .SwitchBehindPosterText:
-	text "あ！"
+	text "あ<!>"
 
 	para "ポスターの　うらに"
 	line "ひみつの　スイッチを　みつけた"
-	cont "おしてみよう！　<⋯>ポチッとな！@"
+	cont "おしてみよう<!>　<⋯>ポチッとな<!>@"
 	text_asm
 	ld a, SFX_SWITCH
 	call PlaySound

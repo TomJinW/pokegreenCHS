@@ -465,7 +465,7 @@ RivalsTextString:
 	db "ライバル@"
 
 NameTextString:
-	db "のなまえは？@"
+	db "のなまえは<?>@"
 
 NicknameTextString:
-	db "ニックネームは？@"
+	db "ニックネームは<?>@"

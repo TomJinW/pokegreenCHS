@@ -263,9 +263,11 @@
 	charmap "゜", $e4 ; Handakuten
 	charmap "゛", $e5 ; Dakuten
 
-	charmap "？", $e6
-	charmap "！", $e7
-	charmap "。", $e8
+	; CHS: the Japanese one-byte ？！。 are written <?> <!> <。> (as in pokegoldjpn),
+	; so that ？！。 are the two-byte Chinese punctuation of charmap_chs.asm
+	charmap "<?>", $e6
+	charmap "<!>", $e7
+	charmap "<。>", $e8
 
 	charmap "ァ", $e9 ; Katakana small "ア"
 	charmap "ゥ", $ea ; Katakana small "ウ"

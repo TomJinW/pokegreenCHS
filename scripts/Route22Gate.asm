@@ -82,7 +82,7 @@ Route22GateGuardNoBoulderbadgeText:
 	cont "#<TRAINER>だけ　とおれます"
 
 	para "あなたは　まだ"
-	line "グレーバッジを　もって　ませんね！@"
+	line "グレーバッジを　もって　ませんね<!>@"
 	text_asm
 	ld a, SFX_DENIED
 	call PlaySoundWaitForCurrent

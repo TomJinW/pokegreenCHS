@@ -68,7 +68,8 @@ WaitForTextScrollButtonPress::
 	jr z, .skipAnimation
 	call TownMapSpriteBlinkingAnimation
 .skipAnimation
-	hlcoord 18, 16
+	hlcoord 18, 17 ; CHS: on the text box's lower border (pokeredCHS)
+	ld c, '─'
 	call HandleDownArrowBlinkTiming
 	pop hl
 	call JoypadLowSensitivity

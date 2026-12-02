@@ -564,8 +564,8 @@ ShowPokedexDataInternal:
 	ret
 
 HeightWeightText:
-	db   "たかさ　　？？？ｍ"
-	next "おもさ　　？？？ｋｇ@"
+	db   "たかさ　　<?><?><?>ｍ"
+	next "おもさ　　<?><?><?>ｋｇ@"
 
 PokeText:
 	db "#@"

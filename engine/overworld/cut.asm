@@ -23,7 +23,7 @@ UsedCut:
 
 .NothingToCutText
 	text "いあいぎりで"
-	line "きれそうな　ものが　ありません！"
+	line "きれそうな　ものが　ありません<!>"
 	prompt
 
 .canCut

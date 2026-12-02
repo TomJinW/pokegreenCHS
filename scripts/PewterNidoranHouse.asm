@@ -8,7 +8,7 @@ PewterNidoranHouse_TextPointers:
 	dw_const PewterNidoranHouseMiddleAgedManText, TEXT_PEWTERNIDORANHOUSE_MIDDLE_AGED_MAN
 
 PewterNidoranHouseNidoranText:
-	text "ニドラン『バウバウ！@"
+	text "ニドラン『バウバウ<!>@"
 	text_asm
 IF DEF(_RED)
 	ld a, NIDORAN_M

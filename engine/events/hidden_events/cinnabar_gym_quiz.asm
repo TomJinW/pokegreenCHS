@@ -118,7 +118,7 @@ CinnabarGymQuiz_AskQuestion:
 
 CinnabarGymQuizCorrectText:
 	sound_get_item_1
-	text "あたり　です！"
+	text "あたり　です<!>"
 
 	para "さきへ　すすんで　いいです@"
 	text_promptbutton

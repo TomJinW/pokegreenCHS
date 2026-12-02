@@ -110,7 +110,7 @@ DiplomaSama:
 
 DiplomaCongrats:
 	db   "あなたは　#ずかんを"
-	next "みごと　かんせい　させました！"
+	next "みごと　かんせい　させました<!>"
 	next "その　いだいな　こうせきを"
 	next "しょうめい　します@"
 

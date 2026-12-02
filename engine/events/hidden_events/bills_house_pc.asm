@@ -50,7 +50,7 @@ BillsHouseMonitorText::
 
 BillsHouseInitiatedText::
 	text "<PLAYER>は　てんそうマシンの"
-	line "ぶんり　プログラムを　きどう　した！@"
+	line "ぶんり　プログラムを　きどう　した<!>@"
 	text_promptbutton
 	text_asm
 	ld a, SFX_STOP_ALL_MUSIC

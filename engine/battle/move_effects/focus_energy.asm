@@ -19,5 +19,5 @@ FocusEnergyEffect_:
 GettingPumpedText:
 	text_pause
 	text "<USER>は"
-	line "はりきっている！"
+	line "はりきっている<!>"
 	prompt

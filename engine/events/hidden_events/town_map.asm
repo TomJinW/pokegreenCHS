@@ -1,5 +1,5 @@
 TownMapText::
-	text "タウンマップだ！@"
+	text "タウンマップだ<!>@"
 	text_promptbutton
 	text_asm
 	ld a, $1

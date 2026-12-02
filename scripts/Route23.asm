@@ -231,7 +231,7 @@ Route23YouDontHaveTheBadgeYetText:
 	line "@"
 	text_ram wNameBuffer
 	text "　バッジを"
-	cont "もった　もの　だけが　すすめる！"
+	cont "もった　もの　だけが　すすめる<!>"
 
 	para "きみは　まだ"
 	line "@"

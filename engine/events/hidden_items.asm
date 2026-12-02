@@ -24,7 +24,7 @@ FoundHiddenItemText::
 	text "<PLAYER>は"
 	line "@"
 	text_ram wNameBuffer
-	text "を　みつけた！@"
+	text "を　みつけた<!>@"
 	text_asm
 	ld a, [wHiddenEventFunctionArgument] ; item ID
 	ld b, a

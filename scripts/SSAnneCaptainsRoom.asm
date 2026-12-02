@@ -41,12 +41,12 @@ SSAnneCaptainsRoomCaptainText:
 	jp TextScriptEnd
 
 SSAnneCaptainsRoomRubCaptainsBackText:
-	text "せんちょう『おえー<⋯>！"
+	text "せんちょう『おえー<⋯><!>"
 	line "ふなよいで<⋯>　すっかり　ダウンだ"
-	cont "くるしい<⋯>　<⋯>　うえ！"
+	cont "くるしい<⋯>　<⋯>　うえ<!>"
 
 	para "<PLAYER>は　せんちょうの"
-	line "せなかを　さすって　あげた！"
+	line "せなかを　さすって　あげた<!>"
 
 	para "すりすり<⋯>　すりすり<⋯>"
 	line "すりすり<⋯>　すりすり<⋯>@"

@@ -229,19 +229,19 @@ StartMenu_Pokemon::
 	jp .goBackToMap
 .warpToLastPokemonCenterText
 	text "さいごに　やすんだ"
-	line "#センターへ　とびます！"
+	line "#センターへ　とびます<!>"
 	done
 .cannotUseTeleportNowText
 	text "ここでは　@"
 	text_ram wNameBuffer
 	text "で"
-	line "テレポートすることは　できません！"
+	line "テレポートすることは　できません<!>"
 	prompt
 .cannotFlyHereText
 	text "ここでは　@"
 	text_ram wNameBuffer
 	text "で"
-	line "そらを　とぶことは　できません！"
+	line "そらを　とぶことは　できません<!>"
 	prompt
 .softboiled
 	ld hl, wPartyMon1MaxHP
@@ -280,7 +280,7 @@ StartMenu_Pokemon::
 	call PrintText
 	jp .loop
 .notHealthyEnoughText
-	text "たいりょくが　たりません！"
+	text "たいりょくが　たりません<!>"
 	prompt
 .goBackToMap
 	call RestoreScreenTilesAndReloadTilePatterns
@@ -291,7 +291,7 @@ StartMenu_Pokemon::
 	jp .loop
 .newBadgeRequiredText
 	text "あたらしい　バッジを　てにするまで"
-	line "まだ　つかえません！"
+	line "まだ　つかえません<!>"
 	prompt
 
 ; writes a blank tile to all possible menu cursor positions on the party menu

@@ -25,14 +25,14 @@ LavenderMartCooltrainerMText:
 	jp TextScriptEnd
 
 .ReviveText
-	text "げんきのかけらは　かった？"
+	text "げんきのかけらは　かった<?>"
 	line "ひんしじょうたいの　#を"
 	cont "げんきに　する　べんりな　どうぐさ"
 	done
 
 .NuggetText
 	text "この　あいだ　やまおくで"
-	line "きんのたまを　ひろい　ましてね！"
+	line "きんのたまを　ひろい　ましてね<!>"
 
 	para "つかえない　しなもの　ですが"
 	line "うったら　なんと　５０００円でした"

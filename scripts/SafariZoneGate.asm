@@ -150,7 +150,7 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	line "いろんな　#　とりほうだいの"
 	cont "ゲームが　たった　５００円！"
 
-	para "さっそく　やりますか？@"
+	para "さっそく　やりますか<?>@"
 	text_asm
 	ld a, MONEY_BOX
 	ld [wTextBoxID], a
@@ -213,34 +213,34 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	jp TextScriptEnd
 
 .MakePaymentText
-	text "それでは<⋯>！"
+	text "それでは<⋯><!>"
 	line "５００円　いただきまーす！"
 
 	para "ここでは　サファリ　せんようの"
-	line "モンスターボールを　つかいます！"
-	cont "<⋯>　これです！"
+	line "モンスターボールを　つかいます<!>"
+	cont "<⋯>　これです<!>"
 
 	para "<PLAYER>は　うけつけ　から"
-	line "サファリボール　３０こ　もらった！@"
+	line "サファリボール　３０こ　もらった<!>@"
 	sound_get_item_1
 	text_start
 
-	para "のこり　じかんが　なくなるか！"
+	para "のこり　じかんが　なくなるか<!>"
 	line "サファリボールが　なくなったら"
-	cont "メガホンで　しらせます！"
-	cont "では<⋯>！　ぐっど　らっく！"
+	cont "メガホンで　しらせます<!>"
+	cont "では<⋯><!>　ぐっど　らっく<!>"
 	done
 
 .PleaseComeAgainText
-	text "そうか<⋯>！　また　きて　ください"
+	text "そうか<⋯><!>　また　きて　ください"
 	done
 
 .NotEnoughMoneyText
-	text "あッ　おかねが　たりない！"
+	text "あッ　おかねが　たりない<!>"
 	done
 
 SafariZoneGateSafariZoneWorker1LeavingEarlyText:
-	text "もう　おわりに　する？@"
+	text "もう　おわりに　する<?>@"
 	text_asm
 	call YesNoChoice
 	ld a, [wCurrentMenuItem]
@@ -274,11 +274,11 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 
 .ReturnSafariBallsText
 	text "サファリボールの"
-	line "のこりは　ぜんぶ　ひきとります！"
+	line "のこりは　ぜんぶ　ひきとります<!>"
 	done
 
 .GoodLuckText
-	text "では　がんばって！"
+	text "では　がんばって<!>"
 	done
 
 SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText:
@@ -300,25 +300,25 @@ SafariZoneGateSafariZoneWorker2Text:
 	jp TextScriptEnd
 
 .FirstTimeHereText
-	text "こんちわ！"
-	line "サファリ　ゲームは　はじめて？"
+	text "こんちわ<!>"
+	line "サファリ　ゲームは　はじめて<?>"
 	done
 
 .SafariZoneExplanationText
 	text "サファリ　ゲームは"
-	line "４つの　ゾーンに　わかれてます！"
+	line "４つの　ゾーンに　わかれてます<!>"
 
 	para "それぞれに　めずらしい　#が"
 	line "せいそく　してますから"
 	cont "せんようの　サファリボールで"
-	cont "つかまえて　ください！"
+	cont "つかまえて　ください<!>"
 
 	para "ただし　じかんが　なくなるか"
 	line "サファリボールを　ぜんぶ　なげたら"
-	cont "ゲームは　おわり　だよ！"
+	cont "ゲームは　おわり　だよ<!>"
 	done
 
 .YoureARegularHereText
-	text "おっと　しつれい！"
-	line "じょうれん　さん　だったね！"
+	text "おっと　しつれい<!>"
+	line "じょうれん　さん　だったね<!>"
 	done

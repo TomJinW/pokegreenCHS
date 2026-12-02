@@ -207,10 +207,10 @@ StartBattle:
 	jr EnemyRan ; if b was greater than the random value, the enemy runs
 
 .outOfSafariBallsText
-	text "アナウンス『ピンポーン！"
+	text "アナウンス『ピンポーン<!>"
 
 	para "サファリ　ボールを"
-	line "ぜんぶ　なげました！"
+	line "ぜんぶ　なげました<!>"
 	prompt
 
 .playerSendOutFirstMon
@@ -2690,7 +2690,7 @@ MoveDisabledText:
 
 WhichTechniqueString:
 	db   "どのわざを"
-	next "ものまねする？@"
+	next "ものまねする<?>@"
 
 SelectMenuItem_CursorUp:
 	ld a, [wCurrentMenuItem]
@@ -2911,7 +2911,7 @@ PrintMenuItem:
 	jp Delay3
 
 DisabledText:
-	db "ふうじられている！@"
+	db "ふうじられている<!>@"
 
 TypeText:
 	db "わざタイプ@"
