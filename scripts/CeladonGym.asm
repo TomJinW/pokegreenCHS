@@ -130,60 +130,20 @@ CeladonGymErikaText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "はあーい<⋯>"
-	line "よい　おてんきね"
-	cont "きもち　いい<⋯>"
-
-	para "<⋯>　すー<⋯>　すー"
-	line "<⋯>　あら　いけない"
-	cont "ねて　しまったわ<⋯>　ようこそ"
-
-	para "わたくし　タマムシ　ジムの"
-	line "エリカと　もうします"
-
-	para "おはなを　いけるのが　しゅみで"
-	line "#は　くさタイプ　ばかり"
-
-	para "<⋯>　あら　やだ"
-	line "しあいの　もうしこみ　ですの？"
-
-	para "そんな<⋯>"
-	line "わたくし　まけませんわよ"
-	done
+	text_far _CeladonGymErikaPreBattleText
+	text_end
 
 .ReceivedRainbowBadgeText:
-	text "<⋯>！"
-	line "まいり　ましたわ"
-
-	para "さすが"
-	line "とのがたは　おつよい　ですわ"
-
-	para "この　レインボーバッジ"
-	line "さしあげ　なくては　なりませんね"
-	prompt
+	text_far _CeladonGymErikaReceivedRainbowBadgeText
+	text_end
 
 .PostBattleAdviceText:
-	text "あら　まあ<⋯>"
-	line "ずかんを　つくって　ますのね"
-	cont "ほんとに　えらいわ"
-
-	para "わたし　でしたら"
-	line "きれいな　#しか"
-	cont "ほしく　なりません　もの"
-	done
+	text_far _CeladonGymErikaPostBattleAdviceText
+	text_end
 
 CeladonGymRainbowBadgeInfoText:
-	text "レインボー　バッジで"
-	line "レベル５０　までの　#が"
-	cont "おとなしく　いうこと　きき　ます"
-
-	para "そして<⋯>　かいりきの　わざが"
-	line "たたかって　なくても　つかえます"
-
-	para "それから<⋯>"
-	line "よろしかったら"
-	cont "これも　おつかいに　なって！"
-	done
+	text_far _CeladonGymRainbowBadgeInfoText
+	text_end
 
 CeladonGymReceivedTM21Text:
 	text "<PLAYER>は　エリカ　から"
@@ -202,8 +162,8 @@ CeladonGymReceivedTM21Text:
 	done
 
 CeladonGymTM21NoRoomText:
-	text "おにもつ　いっぱい"
-	done
+	text_far _CeladonGymTM21NoRoomText
+	text_end
 
 CeladonGymCooltrainerF1Text:
 	text_asm

@@ -783,22 +783,16 @@ OaksLabRivalText:
 	jp TextScriptEnd
 
 .GrampsIsntAroundText:
-	text "<RIVAL>『なんだー　<PLAYER>か！"
-	line "オーキドの　じいさんなら　いねーよ"
-	done
+	text_far _OaksLabRivalGrampsIsntAroundText
+	text_end
 
 .GoAheadAndChooseText:
-	text "<RIVAL>『へへーんだ！　おれは"
-	line "おとな　だから　がっつかないのさ"
-
-	para "<PLAYER>から　さきに"
-	line "えらばせて　やるぜ！"
-	done
+	text_far _OaksLabRivalGoAheadAndChooseText
+	text_end
 
 .MyPokemonLooksStrongerText:
-	text "<RIVAL>『おれの　えらんだ"
-	line "#の　ほうが　つよそうだぜ"
-	done
+	text_far _OaksLabRivalMyPokemonLooksStrongerText
+	text_end
 
 OaksLabCharmanderPokeBallText:
 	text_asm
@@ -843,9 +837,8 @@ OaksLabSelectedPokeBallScript:
 	jp TextScriptEnd
 
 OaksLabThoseArePokeBallsText:
-	text "モンスターボールだ"
-	line "なかに　#が　はいってるぞ！"
-	done
+	text_far _OaksLabThoseArePokeBallsText
+	text_end
 
 OaksLabShowPokeBallPokemonScript:
 	ld a, OAKSLAB_OAK1
@@ -879,9 +872,8 @@ OaksLabYouWantCharmanderText:
 	ld hl, .Text
 	jr OaksLabMonChoiceMenu
 .Text:
-	text "ほう！　ほのおの#"
-	line "ヒトカゲに　するんじゃな？"
-	done
+	text_far _OaksLabScientistText
+	text_end
 
 OaksLabYouWantSquirtleText:
 	ld hl, .Text
@@ -949,9 +941,8 @@ OaksLabMonChoiceEnd:
 	jp TextScriptEnd
 
 OaksLabMonEnergeticText:
-	text "この　#は"
-	line "ほんとに　げんきが　いいぞ！"
-	prompt
+	text_far _OaksLabMonEnergeticText
+	text_end
 
 OaksLabReceivedMonText:
 	text "<PLAYER>は　オーキドから"
@@ -973,9 +964,8 @@ OaksLabLastMonScript:
 	jp TextScriptEnd
 
 OaksLabLastMonText:
-	text "オーキドはかせの　#"
-	line "さいごの　いっぴきだ<⋯>！"
-	done
+	text_far _OaksLabLastMonText
+	text_end
 
 OaksLabOak1Text:
 	text_asm
@@ -1059,23 +1049,16 @@ OaksLabOak1Text:
 	jp TextScriptEnd
 
 .WhichPokemonDoYouWantText:
-	text "オーキド『さあ　<PLAYER>"
-	line "どの　#に　する？"
-	done
+	text_far _OaksLabOak1WhichPokemonDoYouWantText
+	text_end
 
 .YourPokemonCanFightText:
-	text "オーキド『そうじゃ！"
-	line "やせいの　#が　でて　きても"
-
-	para "そいつを　たたかわせて　いけば"
-	line "となりまちへ　いける！"
-	done
+	text_far _OaksLabOak1YourPokemonCanFightText
+	text_end
 
 .RaiseYourYoungPokemonText:
-	text "オーキド『<PLAYER>も"
-	line "まけずに　#を"
-	cont "たたかわせて　そだてると　いいぞ！"
-	done
+	text_far _OaksLabOak1RaiseYourYoungPokemonText
+	text_end
 
 .DeliverParcelText:
 	text "オーキド『おお！　<PLAYER>"
@@ -1104,10 +1087,8 @@ OaksLabOak1Text:
 	done
 
 .PokemonAroundTheWorldText:
-	text "せかい　じゅうに　すんでいる"
-	line "#たちが"
-	cont "<PLAYER>を　まって　おるぞー！"
-	done
+	text_far _OaksLabOak1PokemonAroundTheWorldText
+	text_end
 
 .GivePokeballsText:
 	text "オーキド『#を"
@@ -1140,20 +1121,12 @@ OaksLabOak1Text:
 	done
 
 .ComeSeeMeSometimesText:
-	text "オーキド『ときどきは"
-	line "わしの　とこに　かおを　だせ！"
-
-	para "#ずかんの　ページが"
-	line "きに　なるんでな！"
-	done
+	text_far _OaksLabOak1ComeSeeMeSometimesText
+	text_end
 
 .HowIsYourPokedexComingText:
-	text "オーキド『よく　きた！"
-	line "#ずかんの"
-	cont "ちょうしは　どうかな？"
-	cont "どれ<⋯>　ちょっと"
-	cont "みて　あげようか！"
-	prompt
+	text_far _OaksLabOak1HowIsYourPokedexComingText
+	text_end
 
 OaksLabPokedexText:
 	text_asm
@@ -1167,8 +1140,8 @@ OaksLabPokedexText:
 	done
 
 OaksLabOak2Text:
-	text "？"
-	done
+	text_far _OaksLabOak2Text
+	text_end
 
 OaksLabGirlText:
 	text_asm
@@ -1303,15 +1276,12 @@ OaksLabRivalIllTakeYouOnText:
 	done
 
 OaksLabRivalIPickedTheWrongPokemonText:
-	text "えー　そんな　バカな！"
-	line "おまえの　#に"
-	cont "すりゃあ　よかった！"
-	prompt
+	text_far _OaksLabRivalIPickedTheWrongPokemonText
+	text_end
 
 OaksLabRivalAmIGreatOrWhatText:
-	text "<RIVAL>『やりー！"
-	line "おれって　てんさい？"
-	prompt
+	text_far _OaksLabRivalAmIGreatOrWhatText
+	text_end
 
 OaksLabRivalSmellYouLaterText:
 	text_asm
@@ -1329,30 +1299,20 @@ OaksLabRivalSmellYouLaterText:
 	done
 
 OaksLabRivalGrampsText:
-	text "<RIVAL>『じいさん！"
-	done
+	text_far _OaksLabRivalGrampsText
+	text_end
 
 OaksLabRivalWhatDidYouCallMeForText:
-	text "<RIVAL>『すっかり　わすれてた！"
-	line "おれに　なんか　よーじ　だって？"
-	done
+	text_far _OaksLabRivalWhatDidYouCallMeForText
+	text_end
 
 OaksLabOakIHaveARequestText:
-	text "オーキド『おお　そうじゃ！"
-	line "おまえたちに　たのみが　あるんじゃ"
-	done
+	text_far _OaksLabOakIHaveARequestText
+	text_end
 
 OaksLabOakMyInventionPokedexText:
-	text "つくえの　うえに　あるのは"
-	line "わしが　つくった　#ずかん！"
-
-	para "みつけた　#の　データが"
-	line "じどうてきに　かきこまれて"
-	cont "ページが　ふえて　いく　という"
-
-	para "たいへん　ハイテクな"
-	line "ずかん　なのじゃ！"
-	done
+	text_far _OaksLabOakMyInventionPokedexText
+	text_end
 
 OaksLabOakGotPokedexText:
 	text "オーキド『<PLAYER>　<RIVAL>"
@@ -1364,41 +1324,12 @@ OaksLabOakGotPokedexText:
 	text_end
 
 OaksLabOakThatWasMyDreamText:
-	text "この　せかいの　すべての"
-	line "#を　きろくした"
-	cont "かんぺきな　ずかんを　つくること！"
-
-	para "それが　わしの　ゆめ　だった！"
-
-	para "しかし　わしも　もう　ジジイ！"
-	line "そこまで　ムリは　できん！"
-
-	para "そこで　おまえ　たちには"
-	line "わしの　かわりに"
-	cont "ゆめを　はたして　ほしいのじゃ！"
-
-	para "さあ　ふたりとも"
-	line "さっそく　しゅっぱつ　してくれい！"
-
-	para "これは　#の　れきしに　のこる"
-	line "いだいな　しごとじゃー！"
-	done
+	text_far _OaksLabOakThatWasMyDreamText
+	text_end
 
 OaksLabRivalLeaveItAllToMeText:
-	text "<RIVAL>『よーし！　じいさん！"
-	line "ぜんぶ　おれに　まかせなー！"
-
-	para "<PLAYER>！"
-	line "ざんねんだが　おまえの　でばんは"
-	cont "まったく　ねーぜ！"
-
-	para "そうだ！　うちの　ねえちゃん　から"
-	line "タウンマップを　かりて　いこう！"
-
-	para "<PLAYER>　には　かさない　ように"
-	line "ねえちゃんに　いって　おくから"
-	cont "おれんちへ　きても　むだ　だからな！"
-	done
+	text_far _OaksLabRivalLeaveItAllToMeText
+	text_end
 
 OaksLabScientistText:
 	text_asm

@@ -65,9 +65,8 @@ CardKeySuccessText::
 	done
 
 CardKeyFailText::
-	text "<⋯>だめだ！"
-	line "カードキーが　ないと　あかない！"
-	done
+	text_far _CardKeyFailText
+	text_end
 
 ; d = Y
 ; e = X

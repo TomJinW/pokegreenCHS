@@ -1,0 +1,22 @@
+; CHS: code and data of the Chinese localization that live outside the original banks
+
+SECTION "DFS Home", ROM0
+INCLUDE "home/dfs.asm"
+
+INCLUDE "engine/dfs/dfs.asm"
+INCLUDE "gfx/chs_font.asm"
+
+INCLUDE "data/pokemon/names_chs.asm"
+
+; CHS: moved out of the full ROM0 to make room (read by GetMapHeaderPointer)
+SECTION "Map Header Pointers", ROMX
+INCLUDE "data/maps/map_header_pointers.asm"
+
+; CHS: moved out of the full bank 1 (read through BANK(ItemNames))
+SECTION "Item Names", ROMX
+INCLUDE "data/items/names.asm"
+INCLUDE "data/text/unused_names.asm"
+
+; The last byte of bank $7F: the ROM is 2 MB (128 banks), the most an MBC3 maps.
+SECTION "ROM Size", ROMX[$7FFF], BANK[$7F]
+	db $ff

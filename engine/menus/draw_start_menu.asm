@@ -60,25 +60,25 @@ DrawStartMenu::
 	ret
 
 StartMenuPokedexText:
-	db "ずかん@"
+	db "图鉴@" ; CHS
 
 StartMenuPokemonText:
-	db "#@"
+	db "#@" ; CHS: PlacePOKeText
 
 StartMenuItemText:
-	db "どうぐ@"
+	db "道具@" ; CHS
 
 StartMenuSaveText:
-	db "レポート@"
+	db "记录@" ; CHS
 
 StartMenuResetText:
-	db "リセット@"
+	db "重置@" ; CHS
 
 StartMenuExitText:
-	db "とじる@"
+	db "关闭@" ; CHS
 
 StartMenuOptionText:
-	db "せってい@"
+	db "设置@" ; CHS
 
 PrintStartMenuItem:
 	push hl

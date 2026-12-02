@@ -10,7 +10,7 @@ AskName:
 	call z, ClearScreenArea ; only if in wild battle
 	ld a, [wCurPartySpecies]
 	ld [wNamedObjectIndex], a
-	call GetMonName
+	call GetMonNameForNickname ; CHS: also the nickname if none is given
 	ld hl, DoYouWantToNicknameText
 	call PrintText
 	hlcoord 14, 7
@@ -50,10 +50,8 @@ AskName:
 	jp CopyData
 
 DoYouWantToNicknameText:
-	text_ram wNameBuffer
-	text "に"
-	line "ニックネームを　つけますか？"
-	done
+	text_far _DoYouWantToNicknameText
+	text_end
 
 DisplayNameRaterScreen::
 	ld hl, wBuffer

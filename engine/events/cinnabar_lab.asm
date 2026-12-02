@@ -73,43 +73,20 @@ GiveFossilToCinnabarLab::
 	ret
 
 .ScientistSeesFossilText:
-	text "おお！"
-	line "それは　@"
-	text_ram wNameBuffer
-	text "！"
-
-	para "おお　むかしの　#"
-	line "@"
-	text_ram wStringBuffer
-	text "　いう　カセキね！"
-
-	para "わたしの　つくった"
-	line "カセキ　さいせい　マシンで"
-
-	para "これ！"
-	line "いきかえらせて　みせるね！"
-	done
+	text_far _CinnabarLabFossilRoomScientist1SeesFossilText
+	text_end
 
 .ScientistTakesFossilText:
-	text "はいー！　じゃ　それ"
-	line "はやく　こっちに　よこす　よろし！"
-
-	para "<PLAYER>は　へんな　はかせに"
-	line "@"
-	text_ram wNameBuffer
-	text "を　あずけた！"
-	prompt
+	text_far _CinnabarLabFossilRoomScientist1TakesFossilText
+	text_end
 
 .GoForAWalkText:
-	text "ちょっと　じかん　かかるよ！"
-
-	para "そこらへんを　すこし　"
-	line "ブラブラ　してくると　よろしー！"
-	done
+	text_far _CinnabarLabFossilRoomScientist1GoForAWalkText2
+	text_end
 
 .ComeAgainText:
-	text "じゃー！　また　くる　よろし！"
-	done
+	text_far _CinnabarLabFossilRoomScientist1ComeAgainText
+	text_end
 
 PrintFossilsInBag:
 ; Prints each fossil in the player's bag on a separate line in the menu.

@@ -15,9 +15,8 @@ Route16Gate2FLittleBoyText:
 	jp TextScriptEnd
 
 .Text:
-	text "しんぴん　じてんしゃで"
-	line "かのじょと　サイクリングさ！"
-	done
+	text_far _Route16Gate2FRightBinocularsText
+	text_end
 
 Route16Gate2FLittleGirlText:
 	text_asm

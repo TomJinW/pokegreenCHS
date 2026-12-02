@@ -20,12 +20,8 @@ CeladonMansion1FMeowthText:
 	jp CeladonMansion1_PlayCryScript
 
 CeladonMansion1FGrannyText:
-	text "#に　かこまれてると"
-	line "ひとり　ぐらしも　さびしく　ないわ"
-
-	para "うちの　ニャース　なんか"
-	line "たまに　おかね　ひろって　くるの"
-	done
+	text_far _CeladonMansion1FGrannyText
+	text_end
 
 CeladonMansion1FClefairyText:
 	text "ピッピ『ぴ　ぴっぴ！@"
@@ -40,6 +36,5 @@ CeladonMansion1FNidoranFText:
 	jp CeladonMansion1_PlayCryScript
 
 CeladonMansion1FManagersSuiteSignText:
-	text "タマムシ　マンション"
-	line "<⋯>　かんりにん　しつ"
-	done
+	text_far _CeladonMansion1FManagersSuiteSignText
+	text_end

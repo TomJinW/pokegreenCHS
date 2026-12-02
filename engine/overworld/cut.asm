@@ -69,10 +69,8 @@ UsedCut:
 	jp RedrawMapView
 
 UsedCutText:
-	text_ram wNameBuffer
-	text "は"
-	line "いあいぎりで　きりまくった！"
-	prompt
+	text_far _UsedCutText
+	text_end
 
 InitCutAnimOAM:
 	xor a

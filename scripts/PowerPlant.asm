@@ -94,8 +94,8 @@ PowerPlantZapdosText:
 	jr PowerPlantInitBattleScript
 
 PowerPlantVoltorbBattleText:
-	text "ビリリ！"
-	done
+	text_far _PowerPlantVoltorbBattleText
+	text_end
 
 PowerPlantZapdosBattleText:
 	text "ギヤーオ！@"

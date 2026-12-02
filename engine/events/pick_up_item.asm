@@ -53,5 +53,5 @@ FoundItemText:
 	text_end
 
 NoMoreRoomForItemText:
-	text "もちものが　いっぱい！"
-	done
+	text_far _NoMoreRoomForItemText
+	text_end

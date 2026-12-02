@@ -142,8 +142,8 @@ SafariZoneGate_TextPointers:
 	dw_const SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText,  TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_GOOD_HAUL_COME_AGAIN
 
 SafariZoneGateSafariZoneWorker1Text:
-	text "サファリ　ゾーンに　ようこそ！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1Text
+	text_end
 
 SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	text "この　ひろい　サファリで"
@@ -282,10 +282,8 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	done
 
 SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText:
-	text "ごくろうさま！"
-	line "#　たくさん　とれたかな？"
-	cont "また　あそびに　きてね！"
-	done
+	text_far _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText
+	text_end
 
 SafariZoneGateSafariZoneWorker2Text:
 	text_asm

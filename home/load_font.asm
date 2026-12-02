@@ -7,12 +7,14 @@ LoadFontTilePatterns::
 	ld de, vFont
 	ld bc, FontGraphicsEnd - FontGraphics
 	ld a, BANK(FontGraphics)
-	jp FarCopyDataDouble ; if LCD is off, transfer all at once
+	call FarCopyDataDouble ; if LCD is off, transfer all at once
+	jp DFSResetKanaCache ; CHS
 .on
 	ld de, FontGraphics
 	ld hl, vFont
 	lb bc, BANK(FontGraphics), (FontGraphicsEnd - FontGraphics) / TILE_1BPP_SIZE
-	jp CopyVideoDataDouble ; if LCD is on, transfer during V-blank
+	call CopyVideoDataDouble ; if LCD is on, transfer during V-blank
+	jp DFSResetKanaCache ; CHS
 
 LoadTextBoxTilePatterns::
 	ldh a, [rLCDC]

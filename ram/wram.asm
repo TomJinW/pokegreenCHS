@@ -879,7 +879,12 @@ wRightGBMonSpecies:: db
 
 wMiscFlags:: db
 
-	ds 9
+; CHS: the dynamic font (DFS), in 9 bytes the Japanese layout leaves unused
+wDFSFontSytle:: db
+wDFSStack:: db ; nesting depth of PlaceString / PrintText
+wDFSCode:: ds 4 ; the character being placed and the 3 bytes after it
+wDFSCombineCode:: ds 2 ; the hanzi whose right strip the next one may share
+wLinkOtherGameIsOverseas:: db ; CHS: reserved for linking with English games
 
 ; This has overlapping related uses.
 ; When the player tries to use an item or use certain field moves, 0 is stored
@@ -2110,7 +2115,10 @@ wWhichDungeonWarp:: db
 
 wUnusedCardKeyGateID:: db
 
-	ds 8
+; CHS: settings of the Chinese localization, saved with the game in bytes the
+; Japanese games never write (0 in their saves)
+wCHSOptions:: db
+	ds 7
 
 wStatusFlags1:: db
 	ds 1

@@ -292,3 +292,10 @@
 	charmap "７", $fd
 	charmap "８", $fe
 	charmap "９", $ff
+
+; CHS: the two-byte codes of the dynamic-font (DFS) Chinese characters, and
+; charmap CHS8 (the 8x8 glyphs of CHSFont8), as in pokegoldjpn
+INCLUDE "constants/charmap_chs.asm"
+INCLUDE "constants/charmap_chs8.asm"
+SETCHARMAP main
+INCLUDE "constants/charmap_ascii_chs.asm"

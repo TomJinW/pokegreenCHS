@@ -8,18 +8,8 @@ LavenderMart_TextPointers:
 	dw_const LavenderMartCooltrainerMText, TEXT_LAVENDERMART_COOLTRAINER_M
 
 LavenderMartBaldingGuyText:
-	text "おじさんが　さがしてる　のは<⋯>"
-
-	para "#が　たたかってる　とき"
-	line "のうりょくを　いちじ　てきに"
-	cont "あげる　どうぐ　なんだが<⋯>"
-
-	para "プラスパワー　ディフェンダー"
-	line "スピーダー　スペシャルアップ<⋯>"
-
-	para "<⋯>という"
-	line "なまえ　なんだが　しらんかな？"
-	done
+	text_far _LavenderMartBaldingGuyText
+	text_end
 
 LavenderMartCooltrainerMText:
 	text_asm

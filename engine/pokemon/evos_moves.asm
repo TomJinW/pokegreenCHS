@@ -266,26 +266,21 @@ RenameEvolvedMon:
 	ld a, [wCurSpecies]
 	push af
 	ld a, [wMonHIndex]
-	ld [wNameListIndex], a
-	call GetName
-	pop af
-	ld [wCurSpecies], a
-	ld hl, wNameBuffer
+	ld [wNamedObjectIndex], a
 	ld de, wStringBuffer
-.compareNamesLoop
-	ld a, [de]
-	inc de
-	cp [hl]
-	inc hl
+	callfar IsDefaultMonNickname ; CHS: a name token or the Japanese name
+	pop bc
+	ld a, b
+	ld [wCurSpecies], a
 	ret nz
-	cp '@'
-	jr nz, .compareNamesLoop
 	ld a, [wWhichPokemon]
 	ld bc, NAME_LENGTH
 	ld hl, wPartyMonNicks
 	call AddNTimes
 	push hl
-	call GetName
+	ld a, [wCurSpecies]
+	ld [wNamedObjectIndex], a
+	call GetMonNameForNickname ; CHS
 	ld hl, wNameBuffer
 	pop de
 	jp CopyData
@@ -299,31 +294,20 @@ CancelledEvolution:
 	jp Evolution_PartyMonLoop
 
 EvolvedText:
-	text "おめでとう！　@"
-	text_ram wStringBuffer
-	text "は"
-	done
+	text_far _EvolvedText
+	text_end
 
 IntoText:
-	text_start
-	line "@"
-	text_ram wNameBuffer
-	text "に　しんかした"
-	done
+	text_far _IntoText
+	text_end
 
 StoppedEvolvingText:
-	text "あれ<⋯>？"
-	line "@"
-	text_ram wStringBuffer
-	text "の　へんかが　とまった！"
-	prompt
+	text_far _StoppedEvolvingText
+	text_end
 
 IsEvolvingText:
-	text "<⋯>　おや！？"
-	line "@"
-	text_ram wStringBuffer
-	text "の　ようすが<⋯>！"
-	done
+	text_far _IsEvolvingText
+	text_end
 
 Evolution_ReloadTilesetTilePatterns:
 	ld a, [wLinkState]

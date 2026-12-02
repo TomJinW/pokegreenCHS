@@ -116,8 +116,5 @@ HallOfFameNoText:
 	db "だい　　　かい　でんどういり@"
 
 AccessedHoFPCText:
-	text "#リーグ　ホストと　つないだ！"
-
-	para "でんどう　いり　リスト"
-	line "かんり　システムを　よびだした！"
-	prompt
+	text_far _AccessedHoFPCText
+	text_end

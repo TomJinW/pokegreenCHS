@@ -68,21 +68,9 @@ GotMonText:
 	text_end
 
 SentToBoxText:
-	text "#を　もちきれないので"
-	line "<PC>の　ボックス@"
-	text_ram wStringBuffer
-	text "　に"
-	cont "@"
-	text_ram wBoxMonNicks
-	text "を　てんそうした！"
-	done
+	text_far _SentToBoxText
+	text_end
 
 BoxIsFullText:
-	text "#を　もちきれません！"
-
-	para "ボックスも　いっぱいで"
-	line "てんそうできません！"
-
-	para "#センターなどで"
-	line "ボックスを　かえてきて　ください"
-	done
+	text_far _BoxIsFullText
+	text_end

@@ -45,9 +45,8 @@ BillsHousePC:
 	ret
 
 BillsHouseMonitorText::
-	text "<PC>の　がめんに"
-	line "てんそうマシンと　でてます！"
-	done
+	text_far _BillsHouseMonitorText
+	text_end
 
 BillsHouseInitiatedText::
 	text "<PLAYER>は　てんそうマシンの"
@@ -121,9 +120,8 @@ BillsHousePokemonList::
 	jp TextScriptEnd
 
 BillsHousePokemonListText1:
-	text "マサキくんの"
-	line "おきにいり　#　リスト！"
-	prompt
+	text_far _BillsHousePokemonListText1
+	text_end
 
 BillsMonListText:
 	db   "イーブイ"
@@ -133,5 +131,5 @@ BillsMonListText:
 	next "みるのを　やめる@"
 
 BillsHousePokemonListText2:
-	text "どれを　みせて　もらい　ますか？"
-	done
+	text_far _BillsHousePokemonListText2
+	text_end

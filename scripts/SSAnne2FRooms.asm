@@ -46,19 +46,16 @@ SSAnne2FRoomsGentleman1Text:
 	jp TextScriptEnd
 
 SSAnne2FRoomsGentleman1BattleText:
-	text "わかもの　との　しょうぶ　こそ"
-	line "じんせいの　たのしみ！"
-	done
+	text_far _SSAnne2FRoomsGentleman1BattleText
+	text_end
 
 SSAnne2FRoomsGentleman1EndBattleText:
-	text "いい　しょうぶ！"
-	line "わかがえる　ようだ"
-	prompt
+	text_far _SSAnne2FRoomsGentleman1EndBattleText
+	text_end
 
 SSAnne2FRoomsGentleman1AfterBattleText:
-	text "１５ねん　まえ　なら"
-	line "わたしが　かって　いた　だろう！"
-	done
+	text_far _SSAnne2FRoomsGentleman1AfterBattleText
+	text_end
 
 SSAnne2FRoomsFisherText:
 	text_asm
@@ -67,20 +64,16 @@ SSAnne2FRoomsFisherText:
 	jp TextScriptEnd
 
 SSAnne2FRoomsFisherBattleText:
-	text "おれが　つった"
-	line "じまんの　さかなを　みろ！"
-	done
+	text_far _SSAnne2FRoomsFisherBattleText
+	text_end
 
 SSAnne2FRoomsFisherEndBattleText:
-	text "もう　からっぽ！"
-	prompt
+	text_far _SSAnne2FRoomsFisherEndBattleText
+	text_end
 
 SSAnne2FRoomsFisherAfterBattleText:
-	text "<⋯>　パーティ？"
-
-	para "せんじょう　パーティは"
-	line "もう　おわった　ころ　じゃないかな"
-	done
+	text_far _SSAnne2FRoomsFisherAfterBattleText
+	text_end
 
 SSAnne2FRoomsGentleman2Text:
 	text_asm
@@ -89,19 +82,16 @@ SSAnne2FRoomsGentleman2Text:
 	jp TextScriptEnd
 
 SSAnne2FRoomsGentleman2BattleText:
-	text "きみは<⋯>　つよい　#と"
-	line "めずらしい　#"
-	cont "どっちに　かちを　かんじるかね？"
-	done
+	text_far _SSAnne2FRoomsGentleman2BattleText
+	text_end
 
 SSAnne2FRoomsGentleman2EndBattleText:
-	text "やる　ものだね！"
-	prompt
+	text_far _SSAnne2FRoomsGentleman2EndBattleText
+	text_end
 
 SSAnne2FRoomsGentleman2AfterBattleText:
-	text "わたしは<⋯>　めずらしくて"
-	line "つよい　#が　ほしいねえ"
-	done
+	text_far _SSAnne2FRoomsGentleman2AfterBattleText
+	text_end
 
 SSAnne2FRoomsCooltrainerFText:
 	text_asm
@@ -110,18 +100,16 @@ SSAnne2FRoomsCooltrainerFText:
 	jp TextScriptEnd
 
 SSAnne2FRoomsCooltrainerFBattleText:
-	text "あら　せんじょう　パーティでは"
-	line "みかけ　なかった　けど<⋯>？"
-	done
+	text_far _SSAnne2FRoomsCooltrainerFBattleText
+	text_end
 
 SSAnne2FRoomsCooltrainerFEndBattleText:
-	text "てかげん　してよ"
-	prompt
+	text_far _SSAnne2FRoomsCooltrainerFEndBattleText
+	text_end
 
 SSAnne2FRoomsCooltrainerFAfterBattleText:
-	text "いいな　つよい　#！"
-	line "いいな<⋯>　いいな<⋯>！"
-	done
+	text_far _SSAnne2FRoomsCooltrainerFAfterBattleText
+	text_end
 
 SSAnne2FRoomsGentleman3Text:
 	text_asm
@@ -134,13 +122,8 @@ SSAnne2FRoomsGentleman3Text:
 	jp TextScriptEnd
 
 .Text:
-	text "せかい　じゅうを　たび　してきたが"
-	line "ねむって　ばかりの　あいつを"
-	cont "みつけたときは　ほんとに　あきれた"
-
-	para "たしか<⋯>！"
-	line "こんな　#　だった"
-	prompt
+	text_far _SSAnne2FRoomsBeautyText
+	text_end
 
 SSAnne2FRoomsGentleman4Text:
 	text_asm

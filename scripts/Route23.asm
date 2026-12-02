@@ -265,6 +265,5 @@ Route23OhThatIsTheBadgeText:
 	done
 
 Route23VictoryRoadGateSignText:
-	text "ここは　チャンピオン　ロード"
-	line "ゲート　<⋯>　#リーグ"
-	done
+	text_far _Route23VictoryRoadGateSignText
+	text_end

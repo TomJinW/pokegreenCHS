@@ -1,4 +1,4 @@
-PokedexOrder:
+PokedexOrder:: ; CHS: exported (GetMonName, DexToSpecies)
 	table_width 1
 	db DEX_RHYDON
 	db DEX_KANGASKHAN

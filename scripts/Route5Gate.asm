@@ -96,12 +96,8 @@ SaffronGateGuardText:
 	jp TextScriptEnd
 
 SaffronGateGuardGeeImThirstyText:
-	text "わたし　まじめな　けいびいん"
-	line "はー<⋯>"
-	cont "のどが　かわいた！"
-	cont "おっと　そっちは"
-	cont "いま　つうこう　きんしだよ"
-	done
+	text_far _SaffronGateGuardGeeImThirstyText
+	text_end
 
 SaffronGateGuardGiveDrinkText:
 	text "あ　それは"
@@ -128,6 +124,5 @@ SaffronGateGuardGiveDrinkText:
 	done
 
 SaffronGateGuardThanksForTheDrinkText:
-	text "あ<⋯>"
-	line "この　あいだは　どーも！"
-	done
+	text_far _SaffronGateGuardThanksForTheDrinkText
+	text_end

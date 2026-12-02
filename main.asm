@@ -3,8 +3,7 @@ SECTION "bank1", ROMX
 INCLUDE "data/sprites/facings.asm"
 INCLUDE "data/pokemon/mew.asm"
 INCLUDE "data/items/prices.asm"
-INCLUDE "data/items/names.asm"
-INCLUDE "data/text/unused_names.asm"
+; CHS: data/items/names.asm and data/text/unused_names.asm moved to chs.asm
 INCLUDE "engine/gfx/sprite_oam.asm"
 INCLUDE "engine/gfx/oam_dma.asm"
 INCLUDE "engine/movie/title.asm"

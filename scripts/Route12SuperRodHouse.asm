@@ -36,14 +36,8 @@ Route12SuperRodHouseFishingGuruText:
 	jp TextScriptEnd
 
 .DoYouLikeToFishText:
-	text "わしは"
-	line "つりおやじの　おとうと　じゃ！"
-
-	para "もう　たまらん　ほど"
-	line "つりが　すき　なんだが"
-
-	para "きみは　つり　すき　かな？"
-	done
+	text_far _Route12SuperRodHouseFishingGuruDoYouLikeToFishText
+	text_end
 
 .ReceivedSuperRodText:
 	text "そうか！"
@@ -69,23 +63,13 @@ Route12SuperRodHouseFishingGuruText:
 	done
 
 .ThatsDisappointingText:
-	text "なんじゃ<⋯>　がっかりだ"
-	done
+	text_far _Route12SuperRodHouseFishingGuruThatsDisappointingText
+	text_end
 
 .TryFishingText:
-	text "やー　<PLAYER>くん！"
-
-	para "すごいつりざおは"
-	line "ばしょを　かえると"
-	cont "つれる　#も　かわる！"
-
-	para "あっちこっちで"
-	line "つり　まくって　くれい！"
-	done
+	text_far _Route12SuperRodHouseFishingGuruTryFishingText
+	text_end
 
 .NoRoomText:
-	text "ありゃー！"
-
-	para "いいもの　あげようと　したのに"
-	line "にもつが　いっぱいじゃ！"
-	done
+	text_far _Route12SuperRodHouseFishingGuruNoRoomText
+	text_end

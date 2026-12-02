@@ -60,15 +60,12 @@ LinkCableHelp::
 	jp TextScriptEnd
 
 LinkCableHelpText1:
-	text "<⋯>　#　こうざ！"
-
-	para "つうしん　ケーブルを　つかった"
-	line "あそびかた　に　ついて"
-	prompt
+	text_far _LinkCableHelpText1
+	text_end
 
 LinkCableHelpText2:
-	text "どの　こうもくを　よみますか？"
-	done
+	text_far _LinkCableHelpText2
+	text_end
 
 HowToLinkText:
 	db   "ケーブルで　あそぶには"
@@ -82,24 +79,16 @@ LinkCableInfoTexts:
 	dw LinkCableInfoText3
 
 LinkCableInfoText1:
-	text "ともだちの　ゲームボーイと"
-	line "ケーブルで　つないだら"
-	cont "#　センター　みぎがわの"
-	cont "カウンターの　おねえさんが"
-	cont "あんない　してくれます"
-	prompt
+	text_far _LinkCableInfoText1
+	text_end
 
 LinkCableInfoText2:
-	text "コロシアムは"
-	line "ともだちと　たいせん　するとき"
-	cont "はいる　へや　です"
-	prompt
+	text_far _LinkCableInfoText2
+	text_end
 
 LinkCableInfoText3:
-	text "トレードセンターは　ともだちと"
-	line "#を　こうかん　する　とき"
-	cont "はいる　へや　です"
-	prompt
+	text_far _LinkCableInfoText3
+	text_end
 
 ViridianSchoolBlackboard::
 	text_asm
@@ -188,15 +177,12 @@ ViridianSchoolBlackboard::
 	jp TextScriptEnd
 
 ViridianSchoolBlackboardText1:
-	text "こくばんに"
-	line "#が　たたかってる　とき"
-	cont "おこる　たいちょうの"
-	cont "へんかに　ついて　かかれてる"
-	prompt
+	text_far _ViridianSchoolBlackboardText1
+	text_end
 
 ViridianSchoolBlackboardText2:
-	text "どの　こうもくを　みますか？"
-	done
+	text_far _ViridianSchoolBlackboardText2
+	text_end
 
 StatusAilmentText1:
 	db   "　ねむり"
@@ -218,46 +204,21 @@ ViridianBlackboardStatusPointers:
 	dw ViridianBlackboardFrozenText
 
 ViridianBlackboardSleepText:
-	text "ねてしまうと　その　あいだは"
-	line "こうげき　できません！"
-
-	para "たたかい　おわっても　ねたまま"
-	line "ねむけざましで　めが　さめます"
-	prompt
+	text_far _ViridianBlackboardSleepText
+	text_end
 
 ViridianBlackboardPoisonText:
-	text "どくを　くらうと"
-	line "たいりょくが　へって　いきます"
-
-	para "たたかい　おわっても"
-	line "どくは　のこりますが"
-	cont "どくけしで　きえます！"
-	prompt
+	text_far _ViridianBlackboardPoisonText
+	text_end
 
 ViridianBlackboardPrlzText:
-	text "マヒすると　わざが"
-	line "ときどき　でなく　なります！"
-
-	para "たたかい　おわっても"
-	line "マヒは　のこります"
-	cont "また　マヒなおしで　なおります"
-	prompt
+	text_far _ViridianBlackboardPrlzText
+	text_end
 
 ViridianBlackboardBurnText:
-	text "やけどは　たいりょくが　へって"
-	line "こうげきりょくと　すばやさも"
-	cont "さがって　しまいます！"
-
-	para "たたかい　おわっても"
-	line "やけどは　のこります"
-	cont "また　やけどなおしで　なおります"
-	prompt
+	text_far _ViridianBlackboardBurnText
+	text_end
 
 ViridianBlackboardFrozenText:
-	text "こおって　しまうと"
-	line "まったく　うごけなく　なります！"
-
-	para "たたかい　おわっても　こおってます"
-	line "こおりなおしで　とかさないと"
-	cont "#が　かわいそう"
-	prompt
+	text_far _ViridianBlackboardFrozenText
+	text_end

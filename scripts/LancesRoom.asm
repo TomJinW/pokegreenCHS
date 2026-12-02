@@ -164,11 +164,8 @@ LancesRoomLanceBattleText:
 	done
 
 LancesRoomLanceEndBattleText:
-	text "うう<⋯>！"
-
-	para "くやしいが　きみの"
-	line "#の　うでは　ほんものだ！"
-	prompt
+	text_far _LancesRoomLanceEndBattleText
+	text_end
 
 LancesRoomLanceAfterBattleText:
 	text "ドラゴン　ぐんだんが"

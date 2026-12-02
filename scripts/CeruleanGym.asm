@@ -122,47 +122,16 @@ CeruleanGymMistyText:
 	jp TextScriptEnd
 
 .PreBattleText:
-	text "あのね　きみ！"
-
-	para "#　そだてる　にも"
-	line "ポリシーが　ある　やつ　だけが"
-	cont "プロに　なれるの！"
-
-	para "あなたは　#　つかまえて"
-	line "そだてる　とき"
-	cont "なにを　かんがえてる？"
-
-	para "わたしの　ポリシーはね<⋯>"
-
-	para "みず　タイプ　#で　せめて"
-	line "せめて　<⋯>せめまくる　ことよ！"
-	done
+	text_far _CeruleanGymMistyPreBattleText
+	text_end
 
 .TM11ExplanationText:
-	text "<TM>１１は　バブルこうせんを"
-	line "#に　おしえるの"
-
-	para "みずに　すむ　#に"
-	line "つかって　あげて！"
-	done
+	text_far _CeruleanGymMistyTM11ExplanationText
+	text_end
 
 CeruleanGymMistyCascadeBadgeInfoText:
-	text "ブルー　バッジが　あれば"
-	line "レベル３０までの　#は"
-	cont "おとなしく　いうこと　きくわ！"
-
-	para "それが　たとえ"
-	line "ひとから　もらった　#でもね"
-
-	para "それと　たたかって　なくても"
-	line "いあいぎりが　つかえるわ"
-
-	para "ほそい　きを　きりたおして"
-	line "とおれる　ように　なるの"
-
-	para "<⋯>　あと　これは　わたしの"
-	line "じまんの　<TM>よ！"
-	done
+	text_far _CeruleanGymMistyCascadeBadgeInfoText
+	text_end
 
 CeruleanGymMistyReceivedTM11Text:
 	text "<PLAYER>は　カスミから"
@@ -171,8 +140,8 @@ CeruleanGymMistyReceivedTM11Text:
 	text_end
 
 CeruleanGymMistyTM11NoRoomText:
-	text "にもつ　いっぱいね"
-	done
+	text_far _CeruleanGymMistyTM11NoRoomText
+	text_end
 
 CeruleanGymMistyReceivedCascadeBadgeText:
 	text "うーん<⋯>！"
@@ -248,26 +217,9 @@ CeruleanGymGymGuideText:
 	jp TextScriptEnd
 
 .ChampInMakingText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "アドバイス　しよう！"
-
-	para "ここの　リーダー　カスミは"
-	line "みずに　すむ　#を　つかう"
-	cont "プロフェッショナルだ！"
-
-	para "こんな　ときは　しょくぶつ　タイプで"
-	line "みずを　すいとる　さくせんだ"
-
-	para "<⋯>　それか　でんき　タイプで"
-	line "しびれ　させるのも　いいぜ"
-	done
+	text_far _CeruleanGymGymGuideChampInMakingText
+	text_end
 
 .BeatMistyText:
-	text "カスミに　かったな！"
-	line "おれの　いった　とおり　だったろ？"
-
-	para "おまえも　すごいが"
-	line "おれも　すごいだろ？"
-	done
+	text_far _CeruleanGymGymGuideBeatMistyText
+	text_end

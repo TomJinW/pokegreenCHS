@@ -91,24 +91,24 @@ MoveNameText:
 	dw EndUsedMove5Text
 
 EndUsedMove1Text:
-	text "を　つかった！"
-	done
+	text_far _EndUsedMove1Text
+	text_end
 
 EndUsedMove2Text:
-	text "を　した！"
-	done
+	text_far _EndUsedMove2Text
+	text_end
 
 EndUsedMove3Text:
-	text "した！"
-	done
+	text_far _EndUsedMove3Text
+	text_end
 
 EndUsedMove4Text:
-	text "　こうげき！"
-	done
+	text_far _EndUsedMove4Text
+	text_end
 
 EndUsedMove5Text:
-	text "！"
-	done
+	text_far _EndUsedMove5Text
+	text_end
 
 ; Input: [wMoveGrammar] = move ID
 ; Output: [wMoveGrammar] = index 0-4 into .endusedmovetexts

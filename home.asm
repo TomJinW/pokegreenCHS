@@ -39,7 +39,7 @@ INCLUDE "home/list_menu.asm"
 INCLUDE "home/names.asm"
 INCLUDE "home/reload_tiles.asm"
 
-INCLUDE "data/maps/map_header_pointers.asm"
+; CHS: data/maps/map_header_pointers.asm moved to chs.asm (ROMX)
 
 INCLUDE "home/overworld.asm"
 INCLUDE "home/pokemon.asm"

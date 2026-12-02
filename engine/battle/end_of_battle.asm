@@ -84,8 +84,5 @@ DrawText:
 	db "　　ひきわけ@"
 
 PickUpPayDayMoneyText:
-	text "<PLAYER>は　@"
-	text_bcd wTotalPayDayMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "円"
-	line "ひろった！"
-	prompt
+	text_far _PickUpPayDayMoneyText
+	text_end

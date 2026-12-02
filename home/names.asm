@@ -1,4 +1,54 @@
+GetMonNameForNickname::
+; CHS: the name to store as a nickname: with CHS_OPT_MON_NAMES_JP the Japanese
+; name, else a token that always shows the Chinese name ($8h).
+	ld a, [wCHSOptions]
+	bit CHS_OPT_MON_NAMES_JP, a
+	jr nz, GetMonNameJP
+	push bc
+	ld c, $80
+	jr GetMonName.token
+
 GetMonName::
+; CHS: the name in wNameBuffer is a token (data/pokemon/names_chs.asm):
+; MON_NAME_TOKEN, the national Pokédex number as two bytes (high nibble first,
+; $Ch: follows CHS_OPT_MON_NAMES_JP when printed) and two reserved $80, as in
+; pokegoldjpn. Returns de = wNameBuffer.
+	push bc
+	ld c, $c0
+.token
+	push hl
+	ld a, [wNamedObjectIndex] ; internal index
+	dec a
+	ld e, a
+	ld d, 0
+	ld hl, PokedexOrder
+	add hl, de
+	ld a, BANK(PokedexOrder)
+	call DFSGetFarByte
+	ld b, a ; national Pokédex number
+	ld hl, wNameBuffer
+	ld a, MON_NAME_TOKEN
+	ld [hli], a
+	ld a, b
+	swap a
+	and $0f
+	or c
+	ld [hli], a
+	ld a, b
+	and $0f
+	or $80
+	ld [hli], a
+	ld a, $80
+	ld [hli], a
+	ld [hli], a
+	ld [hl], '@'
+	ld de, wNameBuffer
+	pop hl
+	pop bc
+	ret
+
+GetMonNameJP::
+; CHS: the Japanese name (the original GetMonName)
 	push hl
 	ldh a, [hLoadedROMBank]
 	push af

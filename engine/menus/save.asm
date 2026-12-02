@@ -26,9 +26,8 @@ TryLoadSaveFile:
 	ret
 
 FileDataDestroyedText:
-	text "フアイルの　データが"
-	line "こわれています！"
-	prompt
+	text_far _FileDataDestroyedText
+	text_end
 
 LoadMainData:
 	ld a, RAMG_SRAM_ENABLE
@@ -186,20 +185,16 @@ SaveTheGame_YesOrNo:
 	ret
 
 WouldYouLikeToSaveText:
-	text "ここまでの　かつやくを"
-	line "#レポートに　かきこみますか？"
-	done
+	text_far _WouldYouLikeToSaveText
+	text_end
 
 GameSavedText:
-	text "<PLAYER>は"
-	line "レポートに　しっかり　かきのこした！"
-	done
+	text_far _GameSavedText
+	text_end
 
 OlderFileWillBeErasedText:
-	text "まえに　かかれた　レポートが"
-	line "きえて　しまいますが"
-	cont "うえから　かいても　いいですか？"
-	done
+	text_far _OlderFileWillBeErasedText
+	text_end
 
 SaveMainData:
 	ld a, RAMG_SRAM_ENABLE
@@ -373,11 +368,8 @@ ChangeBox::
 	ret
 
 WhenYouChangeBoxText:
-	text "#　ボックスを　かえると"
-	line "どうじに　レポートが　かかれます"
-
-	para "<⋯>　それでも　いいですか？"
-	done
+	text_far _WhenYouChangeBoxText
+	text_end
 
 CopyBoxToOrFromSRAM:
 ; copy an entire box from hl to de with b as the SRAM bank
@@ -468,8 +460,7 @@ DisplayChangeBoxMenu:
 	ret
 
 ChooseABoxText:
-	text "#　ボックスを　"
-	line "えらんでください@"
+	text_far _ChooseABoxText
 	text_end
 
 BoxNames:

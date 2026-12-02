@@ -300,18 +300,16 @@ LinkMenu:
 	ret
 
 WhereWouldYouLikeText:
-	text "どちらの　へやに"
-	line "いきますか？"
-	done
+	text_far _WhereWouldYouLikeText
+	text_end
 
 PleaseWaitText:
-	text "それでは　これより"
-	line "ごあんない　いたします"
-	done
+	text_far _PleaseWaitText
+	text_end
 
 LinkCanceledText:
-	text "つうしんは　キャンセル　されました"
-	done
+	text_far _LinkCanceledText
+	text_end
 
 StartNewGame:
 	ld hl, wStatusFlags6
@@ -343,13 +341,13 @@ SpecialEnterMap::
 	jp EnterMap
 
 ContinueText:
-	db   "つづきからはじめる"
+	db   "继续游戏" ; CHS
 	next ""
 	; fallthrough
 
 NewGameText:
-	db   "さいしょからはじめる"
-	next "せっていを　かえる@"
+	db   "从头开始" ; CHS
+	next "更改设置@"
 
 CableClubOptionsText:
 	db   "トレードセンター"
@@ -437,10 +435,10 @@ PrintPlayTime:
 	jp PrintNumber
 
 SaveScreenInfoText:
-	db   "しゅじんこう"
-	next "もっているバッジ　　　　こ"
-	next "#ずかん　　　　ひき"
-	next "プレイじかん@"
+	db   "主角" ; CHS
+	next "持有徽章　　　　　　枚"
+	next "宝可梦图鉴　　　只"
+	next "游戏时间@"
 
 DisplayOptionMenu:
 	hlcoord 0, 0

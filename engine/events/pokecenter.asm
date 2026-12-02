@@ -46,12 +46,8 @@ DisplayPokemonCenterDialogue_::
 	jp UpdateSprites
 
 PokemonCenterWelcomeText:
-	text "ようこそ！"
-	line "#センターへ"
-
-	para "ここでは　#の"
-	line "たいりょく　かいふくを　いたします"
-	prompt
+	text_far _PokemonCenterWelcomeText
+	text_end
 
 ShallWeHealYourPokemonText:
 	text_pause
@@ -60,15 +56,12 @@ ShallWeHealYourPokemonText:
 	done
 
 NeedYourPokemonText:
-	text "それでは"
-	line "あずからせて　いただきます！"
-	done
+	text_far _NeedYourPokemonText
+	text_end
 
 PokemonFightingFitText:
-	text "おまちどうさまでした！"
-	line "おあずかりした　#は"
-	cont "みんな　げんきに　なりましたよ！"
-	prompt
+	text_far _PokemonFightingFitText
+	text_end
 
 PokemonCenterFarewellText:
 	text_pause

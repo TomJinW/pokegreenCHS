@@ -3,9 +3,8 @@ PrintTrashText:
 	tx_pre_jump VermilionGymTrashText
 
 VermilionGymTrashText::
-	text "ガサゴソ<⋯>！"
-	line "なかは　ゴミ　ばっかり！"
-	done
+	text_far _VermilionGymTrashText
+	text_end
 
 GymTrashScript:
 	call EnableAutoTextBoxDrawing
@@ -147,11 +146,8 @@ VermilionGymTrashSuccessText1::
 
 ; unused
 VermilionGymTrashSuccessText2::
-	text "ガサゴソ<⋯>！"
-	line "おっと！　ゴミばこの　そこに"
-	cont "また　スイッチが　あった！"
-	cont "おして　みよう！　<⋯>　ポチッとな"
-	prompt
+	text_far _VermilionGymTrashSuccessText2
+	text_end
 
 ; unused
 VermilionGymTrashSuccessPlaySfx:

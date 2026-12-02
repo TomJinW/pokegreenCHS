@@ -364,11 +364,8 @@ BoostedText:
 	text "　おおめに@"
 
 ExpPointsText:
-	text_start
-	line "@"
-	text_decimal wExpAmountGained, 2, 4
-	text "　けいけんちを　もらった！"
-	prompt
+	text_far _ExpPointsText
+	text_end
 
 GrewLevelText:
 	text_ram wNameBuffer

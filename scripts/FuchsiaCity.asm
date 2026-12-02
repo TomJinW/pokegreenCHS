@@ -29,61 +29,44 @@ FuchsiaCity_TextPointers:
 	dw_const FuchsiaCityFossilSignText,      TEXT_FUCHSIACITY_FOSSIL_SIGN
 
 FuchsiaCityYoungster1Text:
-	text "サファリ　ゲーム　もう　やった？"
-	line "あそこでしか　とれない"
-	cont "めずらしい　#も　いるよ！"
-	done
+	text_far _FuchsiaCityYoungster1Text
+	text_end
 
 FuchsiaCityGamblerText:
-	text "サファリ　ゾーンは"
-	line "いりぐち　ふきんは　どうぶつえんで"
-
-	para "おくに　いくと　#が"
-	line "とりほうだいの　サファリ　ゲームじゃ"
-	done
+	text_far _FuchsiaCityGamblerText
+	text_end
 
 FuchsiaCityErikText:
-	text "コージ『おかしいな？　アツコと"
-	line "#とりで　まちあわせって<⋯>"
-	cont "とり#が　みつからない！"
-	done
+	text_far _FuchsiaCityErikText
+	text_end
 
 FuchsiaCityYoungster2Text:
-	text "あの　アイテム　ボール"
-	line "ほしいって　おもった？"
-	cont "<⋯>　<⋯>　<⋯>　ぼくもさ！"
-	cont "<⋯>　え　あれ　いきものなの？"
-	done
+	text_far _FuchsiaCityYoungster2Text
+	text_end
 
 FuchsiaCityPokemonText:
-	text "！"
-	done
+	text_far _FuchsiaCityPokemonText
+	text_end
 
 FuchsiaCitySignText:
-	text "ここは　セキチク　シティ"
-	line "セキチクは　ピンク　はなやかな　いろ"
-	done
+	text_far _FuchsiaCitySignText
+	text_end
 
 FuchsiaCitySafariGameSignText:
-	text "めいぶつ！　サファリ　ゲーム！"
-	line "<⋯>　<⋯>　#　とりほうだい！"
-	done
+	text_far _FuchsiaCitySafariGameSignText
+	text_end
 
 FuchsiaCityWardensHomeSignText:
-	text "サファリ　ゾーン"
-	line "えんちょうの　いえ"
-	done
+	text_far _FuchsiaCityWardensHomeSignText
+	text_end
 
 FuchsiaCitySafariZoneSignText:
-	text "いろんな　#　いっぱい！"
-	line "サファリ　ゾーンに　ようこそ！"
-	done
+	text_far _FuchsiaCitySafariZoneSignText
+	text_end
 
 FuchsiaCityGymSignText:
-	text "セキチク　シティ　#　ジム"
-	line "リーダー　キョウ"
-	cont "どくの　ことなら　なんでも　ござれ"
-	done
+	text_far _FuchsiaCityGymSignText
+	text_end
 
 FuchsiaCityChanseySignText:
 	text_asm
@@ -94,9 +77,8 @@ FuchsiaCityChanseySignText:
 	jp TextScriptEnd
 
 .Text:
-	text "なまえ　ラッキー"
-	line "つかまえたら　スーパー　ラッキー！"
-	prompt
+	text_far _FuchsiaCityLaprasSignText
+	text_end
 
 FuchsiaCityVoltorbSignText:
 	text_asm
@@ -179,17 +161,13 @@ FuchsiaCityFossilSignText:
 	jp TextScriptEnd
 
 .OmanyteText:
-	text "なまえ　オムナイト"
-	line "カセキ　から　いき　かえった"
-	cont "めずらしい　#！"
-	prompt
+	text_far _FuchsiaCityFossilSignOmanyteText
+	text_end
 
 .KabutoText:
-	text "なまえ　カブト"
-	line "カセキ　から　いき　かえった"
-	cont "めずらしい　#！"
-	prompt
+	text_far _FuchsiaCityFossilSignKabutoText
+	text_end
 
 .UndeterminedText:
-	text "<⋯>"
-	done
+	text_far _FuchsiaCityFossilSignUndeterminedText
+	text_end

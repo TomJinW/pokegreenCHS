@@ -78,9 +78,8 @@ VendingMachineMenu::
 	jp PrintText
 
 VendingMachineText1:
-	text "じどう　はんばいき　だ！"
-	line "ほしい　のみものは<⋯>　<⋯>"
-	prompt
+	text_far _VendingMachineText1
+	text_end
 
 DrinkText:
 	db   "おいしいみず　２００円"
@@ -89,21 +88,20 @@ DrinkText:
 	next "いらない@"
 
 VendingMachineText4:
-	text "おかねが　たりないぞ！"
-	done
+	text_far _VendingMachineText4
+	text_end
 
 VendingMachineText5:
-	text_ram wStringBuffer
-	text "が　でてきた！"
-	done
+	text_far _VendingMachineText5
+	text_end
 
 VendingMachineText6:
-	text "これ　いじょう　もてない！"
-	done
+	text_far _VendingMachineText6
+	text_end
 
 VendingMachineText7:
-	text "やっぱり　やめた！"
-	done
+	text_far _VendingMachineText7
+	text_end
 
 LoadVendingMachineItem:
 	ld hl, VendingPrices

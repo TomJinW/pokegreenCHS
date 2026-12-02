@@ -267,16 +267,12 @@ HoFMoneyText:
 	db "のこった　おこづかい@"
 
 DexSeenOwnedText:
-	text "#ずかん:みつけたかず@"
-	text_decimal wDexRatingNumMonsSeen, 1, 3
-	text_start
-	line "　　　　　　　つかまえたかず@"
-	text_decimal wDexRatingNumMonsOwned, 1, 3
+	text_far _DexSeenOwnedText
 	text_end
 
 DexRatingText:
-	text "#ずかん　ひょうか:"
-	done
+	text_far _DexRatingText
+	text_end
 
 HoFRecordMonInfo:
 	ld hl, wHallOfFame

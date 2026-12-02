@@ -31,14 +31,8 @@ Route12Gate2FBrunetteGirlText:
 	jp TextScriptEnd
 
 .YouCanHaveThisText:
-	text "わたしが　かわいがってた　#"
-	line "いまは　#　タワーで"
-	cont "ねむってるの<⋯>"
-
-	para "<⋯>　そうだ　わたしの　<TM>"
-	line "おにいちゃんに　あげるわ"
-	cont "わたし<⋯>　もう　いらない　から"
-	prompt
+	text_far _Route12Gate2FBrunetteGirlYouCanHaveThisText
+	text_end
 
 .ReceivedTM39Text:
 	text "<PLAYER>は　おんなのこから"
@@ -47,18 +41,12 @@ Route12Gate2FBrunetteGirlText:
 	text_end
 
 .TM39ExplanationText:
-	text "<TM>３９は"
-	line "スピードスター　という　わざよ"
-
-	para "この　わざは　めいちゅうりつが"
-	line "すごく　たかいの"
-	cont "まけられない　しょうぶの　とき"
-	cont "やくに　たつ　はずよ"
-	done
+	text_far _Route12Gate2FBrunetteGirlTM39ExplanationText
+	text_end
 
 .TM39NoRoomText:
-	text "にもつ　いっぱいで　もてないよ"
-	done
+	text_far _Route12Gate2FBrunetteGirlTM39NoRoomText
+	text_end
 
 Route12Gate2FLeftBinocularsText:
 	text_asm
@@ -66,10 +54,8 @@ Route12Gate2FLeftBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text "ぼうえんきょうを　のぞいた！"
-
-	para "つりを　してる　おじさんだ！"
-	done
+	text_far _Route12Gate2FRightBinocularsText
+	text_end
 
 Route12Gate2FRightBinocularsText:
 	text_asm

@@ -184,42 +184,20 @@ LearnedMove1Text:
 	text_end
 
 WhichMoveToForgetText:
-	text "どの　わざを"
-	next "わすれさせたい？"
-	done
+	text_far _WhichMoveToForgetText
+	text_end
 
 AbandonLearningText:
-	text "それでは<⋯>　@"
-	text_ram wStringBuffer
-	text "を"
-	line "おぼえるのを　あきらめますか？"
-	done
+	text_far _AbandonLearningText
+	text_end
 
 DidNotLearnText:
-	text_ram wLearnMoveMonName
-	text "は　@"
-	text_ram wStringBuffer
-	text "を"
-	line "おぼえずに　おわった！"
-	prompt
+	text_far _DidNotLearnText
+	text_end
 
 TryingToLearnText:
-	text_ram wLearnMoveMonName
-	text "は　あたらしく"
-	line "@"
-	text_ram wStringBuffer
-	text "を　おぼえたい<⋯>！"
-
-	para "しかし　@"
-	text_ram wLearnMoveMonName
-	text "は　わざを　４つ"
-	line "おぼえるので　せいいっぱいだ！"
-
-	para "@"
-	text_ram wStringBuffer
-	text "の　かわりに"
-	line "ほかの　わざを　わすれさせますか？"
-	done
+	text_far _TryingToLearnText
+	text_end
 
 OneTwoAndText:
 	text "１　２の　<⋯>@"
@@ -246,6 +224,5 @@ PoofForgotAndText:
 	prompt
 
 HMCantDeleteText:
-	text "それは　たいせつなわざです"
-	line "わすれさせることは　できません！"
-	prompt
+	text_far _HMCantDeleteText
+	text_end

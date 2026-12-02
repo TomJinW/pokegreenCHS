@@ -450,13 +450,12 @@ StartMenu_Item::
 	jp ItemMenuLoop
 
 CannotUseItemsHereText:
-	text "ここでは　どうぐを"
-	line "つかうことは　できません"
-	prompt
+	text_far _CannotUseItemsHereText
+	text_end
 
 CannotGetOffHereText:
-	text "おりることが　できない！"
-	prompt
+	text_far _CannotGetOffHereText
+	text_end
 
 INCLUDE "data/items/use_party.asm"
 

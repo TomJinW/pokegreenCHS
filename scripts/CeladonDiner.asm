@@ -11,30 +11,20 @@ CeladonDiner_TextPointers:
 	dw_const CeladonDinerGymGuideText,        TEXT_CELADONDINER_GYM_GUIDE
 
 CeladonDinerCookText:
-	text "らっしゃい！"
-
-	para "じょうれん　ばかりで　わるいね！"
-	done
+	text_far _CeladonDinerCookText
+	text_end
 
 CeladonDinerMiddleAgedWomanText:
-	text "うちで　かってる　#<⋯>"
-	line "たいりょく　ないから　いつも"
-	cont "デパートで　おくすり　かって　くるの"
-	done
+	text_far _CeladonDinerMiddleAgedWomanText
+	text_end
 
 CeladonDinerMiddleAgedManText:
-	text "ひそひそ<⋯>　むしゃ　むしゃ<⋯>"
-	line "<⋯>　ゲーム　コーナーの　したに"
-	cont "ちかしつが　ある　らしいね<⋯>"
-	done
+	text_far _CeladonDinerMiddleAgedManText
+	text_end
 
 CeladonDinerFisherText:
-	text "もぐもぐ<⋯>！"
-
-	para "あそこの　テーブルの　おっさん"
-	line "スロットで　おかね　ぜんぶ"
-	cont "つかっちゃった　らしいよ！"
-	done
+	text_far _CeladonDinerFisherText
+	text_end
 
 CeladonDinerGymGuideText:
 	text_asm
@@ -60,17 +50,8 @@ CeladonDinerGymGuideText:
 	jp TextScriptEnd
 
 .ImFlatOutBustedText:
-	text "うおう<⋯>　わらってくれ！"
-
-	para "ゲーム　コーナーで　すって"
-	line "いちもん　なしに　なっちまった！"
-
-	para "もう　スロットは　やらん！"
-	line "じみちに　はたらくぞ！"
-
-	para "<⋯>　というわけで"
-	line "これは　おまえに　やる！"
-	prompt
+	text_far _CeladonDinerGymGuideImFlatOutBustedText
+	text_end
 
 .ReceivedCoinCaseText:
 	text "<PLAYER>は　おっさん　から"
@@ -81,11 +62,9 @@ CeladonDinerGymGuideText:
 	text_end
 
 .CoinCaseNoRoomText:
-	text "にもつが　いっぱい　だぜ"
-	done
+	text_far _CeladonDinerGymGuideCoinCaseNoRoomText
+	text_end
 
 .WinItBackText:
-	text "あーあ！"
-	line "いつか　かならず　かてる！"
-	cont "と　おもったのに　この　ざまだ<⋯>！"
-	done
+	text_far _CeladonDinerGymGuideWinItBackText
+	text_end

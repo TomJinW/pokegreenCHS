@@ -48,13 +48,12 @@ RequireCoinCaseText:
 	text_end
 
 ExchangeCoinsForPrizesText:
-	text "コインを"
-	line "けいひんと　こうかんするよ"
-	prompt
+	text_far _ExchangeCoinsForPrizesText
+	text_end
 
 WhichPrizeText:
-	text "なにと　こうかんする？"
-	done
+	text_far _WhichPrizeText
+	text_end
 
 GetPrizeMenuId:
 ; determine which one among the three prize texts has been selected using the text ID (stored in [hTextID])
@@ -263,10 +262,8 @@ HereYouGoText: ; unreferenced
 	text_end
 
 SoYouWantPrizeText:
-	text_ram wNameBuffer
-	text "で"
-	line "いいんだね？"
-	done
+	text_far _SoYouWantPrizeText
+	text_end
 
 SorryNeedMoreCoinsText:
 	text "おきゃくさん　コイン　たりないよ@"

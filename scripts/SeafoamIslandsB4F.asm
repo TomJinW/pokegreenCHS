@@ -164,11 +164,9 @@ SeafoamIslandsB4FArticunoBattleText:
 	jp TextScriptEnd
 
 SeafoamIslandsB4FBouldersSignText:
-	text "ヒント　いわで　ながれを"
-	line "せきとめられるかも<⋯>"
-	done
+	text_far _SeafoamIslandsB4FBouldersSignText
+	text_end
 
 SeafoamIslandsB4FDangerSignText:
-	text "キケン！"
-	line "ながれが　はやい！"
-	done
+	text_far _SeafoamIslandsB4FDangerSignText
+	text_end

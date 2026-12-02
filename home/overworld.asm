@@ -2007,20 +2007,8 @@ LoadMapHeader::
 	ldh [hPreviousTileset], a
 	bit BIT_NO_PREVIOUS_MAP, b
 	ret nz
-	ld hl, MapHeaderPointers
-	ld a, [wCurMap]
-	sla a
-	jr nc, .noCarry1
-	inc h
-.noCarry1
-	add l
-	ld l, a
-	jr nc, .noCarry2
-	inc h
-.noCarry2
-	ld a, [hli]
-	ld h, [hl]
-	ld l, a ; hl = base of map header
+	call GetMapHeaderPointer ; CHS: MapHeaderPointers is in ROMX now
+	; hl = base of map header
 	ld de, wCurMapHeader
 	ld c, wCurMapHeaderEnd - wCurMapHeader
 .copyFixedHeaderLoop

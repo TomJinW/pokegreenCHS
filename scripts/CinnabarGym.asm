@@ -232,18 +232,8 @@ CinnabarGymBlaineText:
 	jp CinnabarGymStartBattleScript
 
 .PreBattleText:
-	text "うおおーす！"
-
-	para "わしは　もえる　おとこ！"
-	line "グレンじま　#ジムの　カツラ"
-
-	para "わしの　#は　すべてを"
-	line "ほのおで　やいて　こがしまくる"
-	cont "つわもの　ばかり　なのだー！"
-
-	para "うおおーす！"
-	line "やけどなおしの　よういは　いいか！"
-	done
+	text_far _CinnabarGymBlainePreBattleText
+	text_end
 
 .ReceivedVolcanoBadgeText:
 	text "わしは　もえつきた！"
@@ -255,27 +245,12 @@ CinnabarGymBlaineText:
 	text_end
 
 .PostBattleAdviceText:
-	text "この　わざを　みんなは"
-	line "だいもんじやき　と　よんでるが"
-	cont "そりゃ　まちがいだ！"
-
-	para "ほんば　きょうと　では"
-	line "だいもんじ　とか　おくりび　と"
-	cont "よんで　いるのだ！"
-	done
+	text_far _CinnabarGymBlainePostBattleAdviceText
+	text_end
 
 CinnabarGymBlaineVolcanoBadgeInfoText:
-	text "うおーす！"
-
-	para "この　クリムゾン　バッジは"
-	line "もってる　だけで"
-
-	para "#の　とくしゅ　のうりょくを"
-	line "たかめる　こうかが　ある！"
-
-	para "それから！"
-	line "この　<TM>を　うけとれい！"
-	done
+	text_far _CinnabarGymBlaineVolcanoBadgeInfoText
+	text_end
 
 CinnabarGymBlaineReceivedTM38Text:
 	text "<PLAYER>は　カツラから"
@@ -296,8 +271,8 @@ CinnabarGymBlaineReceivedTM38Text:
 	done
 
 CinnabarGymBlaineTM38NoRoomText:
-	text "にもつが　いっぱいだ"
-	done
+	text_far _CinnabarGymBlaineTM38NoRoomText
+	text_end
 
 CinnabarGymSuperNerd1:
 	text_asm
@@ -316,20 +291,16 @@ CinnabarGymSuperNerd1:
 	jp TextScriptEnd
 
 .BattleText:
-	text "#が　はく　ほのおの　おんど"
-	line "どの　くらいか　しってる？"
-	done
+	text_far _CinnabarGymSuperNerd7BattleText
+	text_end
 
 .EndBattleText:
-	text "<⋯>　あち！　やられた"
-	prompt
+	text_far _CinnabarGymSuperNerd7EndBattleText
+	text_end
 
 .AfterBattleText:
-	text "もえる　っていう　のは"
-	line "くうき　ちゅうの　さんそが<⋯>"
-
-	para "むにゃむにゃ<⋯>　ブツブツ"
-	done
+	text_far _CinnabarGymSuperNerd7AfterBattleText
+	text_end
 
 CinnabarGymSuperNerd2:
 	text_asm
@@ -534,20 +505,9 @@ CinnabarGymGymGuideText:
 	jp TextScriptEnd
 
 .ChampInMakingText:
-	text "おーす！"
-	line "みらいの　チャンピオン！"
-
-	para "ねっけつ　カツラは"
-	line "ほのおの　プロフェッショナルだ！"
-
-	para "それなら　こっちは"
-	line "クールに　みずで　きめろ！"
-
-	para "あと　やけどなおしを"
-	line "もって　いった　ほうが　いいぜ！"
-	done
+	text_far _CinnabarGymGymGuideChampInMakingText
+	text_end
 
 .BeatBlaineText:
-	text "<PLAYER>！　かったか！"
-	line "あつ　くるしい　おやじ　だったな！"
-	done
+	text_far _CinnabarGymGymGuideBeatBlaineText
+	text_end

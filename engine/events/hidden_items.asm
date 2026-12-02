@@ -49,9 +49,8 @@ FoundHiddenItemText::
 	jp TextScriptEnd
 
 HiddenItemBagFullText::
-	text "しかし　<PLAYER>は"
-	line "どうぐを　もう　もてない！"
-	done
+	text_far _HiddenItemBagFullText
+	text_end
 
 HiddenCoins:
 	ld b, COIN_CASE

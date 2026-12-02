@@ -142,56 +142,40 @@ Museum1FScientist1Text:
 	jp TextScriptEnd
 
 .ComeAgainText:
-	text "また　きてね"
-	done
+	text_far _Museum1FScientist1ComeAgainText
+	text_end
 
 .WouldYouLikeToComeInText:
-	text "はいはい　こどもは　"
-	line "けんがくりょう　５０えん　です"
-
-	para "けんがく　しますか？"
-	done
+	text_far _Museum1FScientist1WouldYouLikeToComeInText
+	text_end
 
 .ThankYouText:
-	text "はい　たしかに"
-	line "５０えん　いただき　ました！"
-	done
+	text_far _Museum1FScientist1ThankYouText
+	text_end
 
 .DontHaveEnoughMoneyText:
-	text "<⋯>あら"
-	line "おかねが　ないよ"
-	prompt
+	text_far _Museum1FScientist1DontHaveEnoughMoneyText
+	text_end
 
 .DoYouKnowWhatAmberIsText:
-	text "うらぐちから　タダで　はいろうなんて"
-	line "ちゃっかりもの　だね"
-
-	para "それより　きみ"
-	line "コハクって　しってる？"
-	done
+	text_far _Museum1FScientist1DoYouKnowWhatAmberIsText
+	text_end
 
 .TheresALabSomewhereText:
-	text "コハクに　まじった"
-	line "むかしのいきものを　よみがえらせる"
-
-	para "そうだいな　じっけんを　どこかの"
-	line "けんきゅうじょが　してるんだって"
-	done
+	text_far _Museum1FScientist1TheresALabSomewhereText
+	text_end
 
 .AmberIsFossilizedTreeSapText:
-	text "おおむかし　きから　でた　しるが"
-	line "カセキの　ように　かたまった　ものを"
-
-	para "コハクと　いうんだよ"
-	done
+	text_far _Museum1FScientist1AmberIsFossilizedTreeSapText
+	text_end
 
 .GoToOtherSideText:
-	text "あちらへ　おまわりください"
-	done
+	text_far _Museum1FScientist1GoToOtherSideText
+	text_end
 
 .TakePlentyOfTimeText:
-	text "ごゆっくり　どうぞ！"
-	done
+	text_far _Museum1FScientist1TakePlentyOfTimeText
+	text_end
 
 Museum1FGamblerText:
 	text_asm
@@ -200,11 +184,8 @@ Museum1FGamblerText:
 	jp TextScriptEnd
 
 .Text:
-	text "ありがたや！　ありがたや！"
-
-	para "りゅうじん　さまの"
-	line "ほねを　おがめる　とは！"
-	done
+	text_far _Museum1FOldAmberText
+	text_end
 
 Museum1FScientist2Text:
 	text_asm
@@ -231,26 +212,8 @@ Museum1FScientist2Text:
 	jp TextScriptEnd
 
 .TakeThisToAPokemonLabText:
-	text "しー！"
-	line "ないしょ　だけど　このコハク"
-
-	para "ポケモンの　いでんしが　のこってると"
-	line "おれは　にらんでるんだ！"
-
-	para "もし　いきかえらせたら"
-	line "#の　いちだい　はっけんだ！"
-
-	para "でも　ここの　なかまは"
-	line "おれの　いうこと　しんじないんだ"
-
-	para "⋯⋯それで"
-	line "きみに　たのみが　ある！"
-
-	para "これを　どこかの"
-	line "けんきゅうじょに　もって　いって"
-
-	para "しらべて　ほしいんだ！"
-	prompt
+	text_far _Museum1FScientist2TakeThisToAPokemonLabText
+	text_end
 
 .ReceivedOldAmberText:
 	text "<PLAYER>は　おじさんから"
@@ -259,13 +222,12 @@ Museum1FScientist2Text:
 	text_end
 
 .GetTheOldAmberCheckText:
-	text "<⋯>しー！"
-	line "コハク　よろしく　たのむよ！"
-	done
+	text_far _Museum1FScientist2GetTheOldAmberCheckText
+	text_end
 
 .YouDontHaveSpaceText:
-	text "もちものが　いっぱいだ"
-	done
+	text_far _Museum1FScientist2YouDontHaveSpaceText
+	text_end
 
 Museum1FScientist3Text:
 	text_asm

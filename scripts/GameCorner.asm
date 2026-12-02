@@ -134,12 +134,8 @@ GameCorner_TextPointers:
 	dw_const GameCornerRocketAfterBattleText, TEXT_GAMECORNER_ROCKET_AFTER_BATTLE
 
 GameCornerBeauty1Text:
-	text "いらっしゃいませ！"
-
-	para "ゲームで　ためた　コインは"
-	line "そとの　こうかんじょで"
-	cont "すきな　けいひんと　かえてね！"
-	done
+	text_far _GameCornerBeauty1Text
+	text_end
 
 GameCornerClerk1Text:
 	text_asm
@@ -207,51 +203,36 @@ GameCornerClerk1Text:
 	jp TextScriptEnd
 
 .DoYouNeedSomeGameCoins:
-	text "いらっしゃいませ！"
-	line "ロケット　ゲーム　コーナーです"
-
-	para "ゲームよう　コイン　ですか？"
-
-	para "５０まい　１０００円に　なります！"
-	line "コインを　かいますか？"
-	done
+	text_far _GameCornerClerk1DoYouNeedSomeGameCoinsText
+	text_end
 
 .ThanksHereAre50Coins:
-	text "はい！　まいど　あり！"
-	line "コイン　５０まい　どうぞ！"
-	done
+	text_far _GameCornerClerk1ThanksHereAre50CoinsText
+	text_end
 
 .PleaseComePlaySometime:
-	text "<⋯>　いりませんか！"
-	line "それでは　また　どうぞ！"
-	done
+	text_far _GameCornerClerk1PleaseComePlaySometimeText
+	text_end
 
 .CantAffordTheCoins:
-	text "おかね　たりないよ！"
-	done
+	text_far _GameCornerClerk1CantAffordTheCoinsText
+	text_end
 
 .CoinCaseIsFull:
-	text "おっと<⋯>！"
-	line "コインケースが　まんたんだ！"
-	done
+	text_far _GameCornerClerk1CoinCaseIsFullText
+	text_end
 
 .DontHaveCoinCase:
-	text "あれ？　コインを　いれる"
-	line "コインケースが　ないよ！"
-	done
+	text_far _GameCornerClerk1DontHaveCoinCaseText
+	text_end
 
 GameCornerMiddleAgedMan1Text:
-	text "<⋯>　ここだけの　はなし<⋯>"
-
-	para "この　ゲーム　じょうは"
-	line "<ROCKET>の　おみせ　らしい<⋯>"
-	cont "みんな　うわさ　しちょる<⋯>"
-	done
+	text_far _GameCornerMiddleAgedMan1Text
+	text_end
 
 GameCornerBeauty2Text:
-	text "ばしょに　よって　よく　でる"
-	line "スロットが　あるようね"
-	done
+	text_far _GameCornerBeauty2Text
+	text_end
 
 GameCornerFishingGuruText:
 	text_asm
@@ -291,9 +272,8 @@ GameCornerFishingGuruText:
 	jp TextScriptEnd
 
 .WantToPlayText:
-	text "<⋯>　ぼうず"
-	line "ゲーム　やりたいのか？"
-	prompt
+	text_far _GameCornerFishingGuruWantToPlayText
+	text_end
 
 .Received10CoinsText:
 	text "<PLAYER>は　おじさんから"
@@ -302,18 +282,16 @@ GameCornerFishingGuruText:
 	text_end
 
 .DontNeedMyCoinsText:
-	text "やっぱり　やるの　やめた！"
-	done
+	text_far _GameCornerFishingGuruDontNeedMyCoinsText
+	text_end
 
 .WinsComeAndGoText:
-	text "かつ　ときは　かつんだけど"
-	line "まける　ときは　まけちゃうんだな"
-	done
+	text_far _GameCornerFishingGuruWinsComeAndGoText
+	text_end
 
 GameCornerMiddleAgedWomanText:
-	text "スロット　ゲームは　たのしい！"
-	line "じかんが　たつのを　わすれるわ！"
-	done
+	text_far _GameCornerMiddleAgedWomanText
+	text_end
 
 GameCornerGymGuideText:
 	text_asm
@@ -326,34 +304,16 @@ GameCornerGymGuideText:
 	jp TextScriptEnd
 
 GameCornerGymGuideChampInMakingText:
-	text "おお<⋯>！"
-
-	para "こんな　ところで"
-	line "あぶら　うってて　いいのか！"
-	cont "みらいの　チャンピオン！"
-
-	para "タマムシの　リーダー　エリカは"
-	line "しぜんと　こころを　かよわす"
-	cont "しょくぶつ　#の　つかいて！"
-
-	para "おはな　なんか　いけてる　から"
-	line "おとなしそうに　みえるが"
-	cont "てごわい　あいてに　なるぞ！"
-	done
+	text_far _GameCornerGymGuideChampInMakingText
+	text_end
 
 GameCornerGymGuideTheyOfferRarePokemonText:
-	text "いい　#が　けいひんに"
-	line "あったからよー"
-
-	para "がんばってるんだが"
-	line "ぜんぜん　だめだ！"
-	done
+	text_far _GameCornerGymGuideTheyOfferRarePokemonText
+	text_end
 
 GameCornerGamblerText:
-	text "ひょー<⋯>　ゲームは　こわい！"
-	line "ちょっと　いきぬきの　つもりが"
-	cont "むちゅうに　なっちまう！"
-	done
+	text_far _GameCornerGamblerText
+	text_end
 
 GameCornerClerk2Text:
 	text_asm
@@ -391,9 +351,8 @@ GameCornerClerk2Text:
 	jp TextScriptEnd
 
 .WantSomeCoinsText:
-	text "<⋯>　なんだよ？"
-	line "コイン　わけて　やろうか？"
-	prompt
+	text_far _GameCornerClerk2WantSomeCoinsText
+	text_end
 
 .Received20CoinsText:
 	text "<PLAYER>は　おにいさんから"
@@ -402,13 +361,12 @@ GameCornerClerk2Text:
 	text_end
 
 .YouHaveLotsOfCoinsText:
-	text "いっぱい　もってる　じゃん"
-	done
+	text_far _GameCornerClerk2YouHaveLotsOfCoinsText
+	text_end
 
 .INeedMoreCoinsText:
-	text "くそ　でないな！"
-	line "ほしい　けいひんが　あるのに"
-	done
+	text_far _GameCornerClerk2INeedMoreCoinsText
+	text_end
 
 GameCornerGentlemanText:
 	text_asm
@@ -446,11 +404,8 @@ GameCornerGentlemanText:
 	jp TextScriptEnd
 
 .ThrowingMeOffText:
-	text "わ　ちょっと！"
-	line "<⋯>　てもとが　くるう"
-	cont "コイン　あげるから"
-	cont "あっち　いってくれ"
-	prompt
+	text_far _GameCornerGentlemanThrowingMeOffText
+	text_end
 
 .Received20CoinsText:
 	text "<PLAYER>は　おじさんから"
@@ -459,13 +414,12 @@ GameCornerGentlemanText:
 	text_end
 
 .YouGotYourOwnCoinsText:
-	text "コイン　いっぱい　あるじゃん"
-	done
+	text_far _GameCornerGentlemanYouGotYourOwnCoinsText
+	text_end
 
 .CloselyWatchTheReelsText:
-	text "スロットの　えがらを　よおく　みて"
-	line "ボタンを　おすのが　コツだよ"
-	done
+	text_far _GameCornerGentlemanCloselyWatchTheReelsText
+	text_end
 
 GameCornerRocketText:
 	text_asm
@@ -490,21 +444,16 @@ GameCornerRocketText:
 	jp TextScriptEnd
 
 .ImGuardingThisPosterText:
-	text "おれは"
-	line "この　ポスターを　みはってるのだ"
-	cont "じゃまを　すると"
-	cont "いたいめに　あわせるぞ！"
-	done
+	text_far _GameCornerRocketImGuardingThisPosterText
+	text_end
 
 .BattleEndText:
-	text "ち　ちくしょう！"
-	prompt
+	text_far _GameCornerRocketBattleEndText
+	text_end
 
 GameCornerRocketAfterBattleText:
-	text "このままでは　<ROCKET>"
-	line "アジトの　そんざいが　ばれちまう"
-	cont "ボスに　れんらく　しなくては！"
-	done
+	text_far _GameCornerRocketAfterBattleText
+	text_end
 
 GameCornerPosterText:
 	text_asm
@@ -536,9 +485,8 @@ GameCornerPosterText:
 	jp TextScriptEnd
 
 GameCornerOopsForgotCoinCaseText:
-	text "しまった！"
-	line "コインケースを　もっていない！"
-	done
+	text_far _GameCornerOopsForgotCoinCaseText
+	text_end
 
 GameCornerDrawCoinBox:
 	ld hl, wStatusFlags5

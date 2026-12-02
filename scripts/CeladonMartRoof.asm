@@ -135,8 +135,8 @@ RemoveItemByIDBank12:
 	farjp RemoveItemByID
 
 CeladonMartRoofLittleGirlGiveHerWhichDrinkText:
-	text "どれを　あげますか？"
-	done
+	text_far _CeladonMartRoofLittleGirlGiveHerWhichDrinkText
+	text_end
 
 CeladonMartRoofLittleGirlYayFreshWaterText:
 	text "わーい！"
@@ -267,12 +267,8 @@ CeladonMartRoof_TextPointers:
 	dw_const CeladonMartRoofCurrentFloorSignText, TEXT_CELADONMARTROOF_CURRENT_FLOOR_SIGN
 
 CeladonMartRoofSuperNerdText:
-	text "ウチの　いもうと　あれでも"
-	line "#　<TRAINER>の　はしくれ！"
-
-	para "だけど<⋯>"
-	line "わがままで　イヤんなっちゃうよ"
-	done
+	text_far _CeladonMartRoofSuperNerdText
+	text_end
 
 CeladonMartRoofLittleGirlText:
 	text_asm
@@ -297,23 +293,16 @@ CeladonMartRoofLittleGirlText:
 	jp TextScriptEnd
 
 .ImThirstyText:
-	text "えーん<⋯>！"
-	line "おにいちゃん！"
-	cont "ジュース　のみたいよー！"
-	done
+	text_far _CeladonMartRoofLittleGirlImThirstyText
+	text_end
 
 .GiveHerADrinkText:
-	text "えーん<⋯>！"
-	line "おにいちゃん！"
-	cont "ジュース　のみたいよー！"
-
-	para "のみものを　あげますか？"
-	done
+	text_far _CeladonMartRoofLittleGirlGiveHerADrinkText
+	text_end
 
 CeladonMartRoofVendingMachineText:
 	script_vending_machine
 
 CeladonMartRoofCurrentFloorSignText:
-	text "おくじょう　<⋯>　いこいの　ひろば"
-	line "　　　　　　<⋯>　じどう　はんばいき"
-	done
+	text_far _CeladonMartRoofCurrentFloorSignText
+	text_end

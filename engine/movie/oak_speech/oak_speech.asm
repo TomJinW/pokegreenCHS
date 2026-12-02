@@ -166,14 +166,8 @@ OakSpeech:
 	jp ClearScreen
 
 OakSpeechText1:
-	text "はじめまして！"
-	line "ポケット　モンスターの　せかいへ"
-	cont "ようこそ！"
-
-	para "わたしの　なまえは　オーキド"
-	line "みんなからは　#　はかせと"
-	cont "したわれて　おるよ"
-	prompt
+	text_far _OakSpeechText1
+	text_end
 
 OakSpeechText2:
 	text "この　せかいには"
@@ -196,29 +190,16 @@ OakSpeechText2:
 	prompt
 
 IntroducePlayerText:
-	text "では　はじめに　きみの　なまえを"
-	line "おしえて　もらおう！"
-	prompt
+	text_far _IntroducePlayerText
+	text_end
 
 IntroduceRivalText:
-	text "こいつは　わたしの　まご"
-	line "きみの　おさななじみであり"
-	cont "ライバル　である"
-
-	para "···えーと？"
-	line "なまえは　なんて　いったかな？"
-	prompt
+	text_far _IntroduceRivalText
+	text_end
 
 OakSpeechText3:
-	text "<PLAYER>！"
-
-	para "いよいよ　これから　"
-	line "きみの　ものがたりの　はじまりだ！"
-
-	para "ゆめと　ぼうけんと！"
-	line "ポケット　モンスターの　せかいへ！"
-	cont "レッツ　ゴー！"
-	done
+	text_far _OakSpeechText3
+	text_end
 
 FadeInIntroPic:
 	ld hl, IntroFadePalettes

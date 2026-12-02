@@ -905,12 +905,8 @@ TradeCenter_Trade:
 	jp CallCurrentTradeCenterFunction
 
 WillBeTradedText:
-	text_ram wNameOfPlayerMonToBeTraded
-	text "　と　@"
-	text_ram wNameBuffer
-	text "　を"
-	line "こうかんします"
-	done
+	text_far _WillBeTradedText
+	text_end
 
 TradeCompleted:
 	db "こうかんしゅうりょう！@"

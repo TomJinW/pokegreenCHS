@@ -36,13 +36,8 @@ FuchsiaGoodRodHouseFishingGuruText:
 	jp TextScriptEnd
 
 .Text:
-	text "わしは　つりおやじの　あに　じゃ！"
-
-	para "もう　しぬほど"
-	line "つりが　すき　なんだが"
-
-	para "きみは　つり　すき　かな？"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruText
+	text_end
 
 .ReceivedGoodRodText:
 	text "そうか！"
@@ -69,18 +64,13 @@ FuchsiaGoodRodHouseFishingGuruText:
 	done
 
 .ThatsSoDisappointingText:
-	text "なんじゃ<⋯>　がっかりだ"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruThatsSoDisappointingText
+	text_end
 
 .HowAreTheFishText:
-	text "やー　<PLAYER>くん！"
-
-	para "つり　まくっとる　かね！"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruHowAreTheFishText
+	text_end
 
 .NoRoomText:
-	text "ありゃー！"
-
-	para "いいもの　あげようと　したのに"
-	line "にもつが　いっぱいじゃ！"
-	done
+	text_far _FuchsiaGoodRodHouseFishingGuruNoRoomText
+	text_end

@@ -26,14 +26,8 @@ Route16FlyHouseBrunetteGirlText:
 	jp TextScriptEnd
 
 .Text:
-	text "あらま<⋯>！"
-	line "みつかっちゃったわね！"
-
-	para "わたしの　こと"
-	line "だれにも　いわないで"
-	cont "これ　あげる　から"
-	cont "<⋯>　おねがいよ"
-	prompt
+	text_far _Route16FlyHouseFearowText
+	text_end
 
 .ReceivedHM02Text:
 	text "<PLAYER>は　おんなのこから"
@@ -42,16 +36,12 @@ Route16FlyHouseBrunetteGirlText:
 	text_end
 
 .HM02ExplanationText:
-	text "ひでんマシン０２は　そらをとぶ！"
-	line "とても　べんりな"
-	cont "すばらしい　わざ　なの！"
-
-	para "だいじに　つかってね！"
-	done
+	text_far _Route16FlyHouseBrunetteGirlHM02ExplanationText
+	text_end
 
 .HM02NoRoomText:
-	text "あなた　にもつ　いっぱいよ"
-	done
+	text_far _Route16FlyHouseBrunetteGirlHM02NoRoomText
+	text_end
 
 Route16FlyHouseFearowText:
 	text_asm

@@ -167,6 +167,5 @@ AgathasRoomAgathaAfterBattleText:
 	done
 
 AgathasRoomAgathaDontRunAwayText:
-	text "だれかの　こえが　きこえる<⋯>"
-	line "「にげては　ならん！」"
-	done
+	text_far _AgathasRoomAgathaDontRunAwayText
+	text_end

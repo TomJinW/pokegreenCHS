@@ -91,11 +91,8 @@ Route22GateGuardNoBoulderbadgeText:
 	ret
 
 Route22GateGuardICantLetYouPassText:
-	text_start
-
-	para "きまり　ですから"
-	line "とおす　わけには　いきません！"
-	done
+	text_far _Route22GateGuardICantLetYouPassText
+	text_end
 
 Route22GateGuardGoRightAheadText:
 	text "おおーッ！"

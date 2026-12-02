@@ -184,7 +184,7 @@ hDivideBCDQuotient::
 hDivideBCDBuffer::
 	ds 3 ; BCD number
 
-	ds 1
+hDFSTemp:: db ; CHS: DFS scratch byte (one the Japanese layout leaves unused)
 
 hSerialReceivedNewData:: db
 ; $01 = using external clock

@@ -151,20 +151,13 @@ LoreleisRoomLoreleiBattleText:
 	done
 
 LoreleisRoomLoreleiEndBattleText:
-	text "<⋯>　なんて　やつなの！"
-	prompt
+	text_far _LoreleisRoomLoreleiEndBattleText
+	text_end
 
 LoreleisRoomLoreleiAfterBattleText:
-	text "すこしは　できる　みたいね！"
-	line "わかった<⋯>！"
-	cont "つぎの　へやに　すすむと　いいわ！"
-
-	para "#　リーグ　しんの　パワーは"
-	line "まだまだ<⋯>！"
-	cont "こんな　ものじゃ　ないわよ！"
-	done
+	text_far _LoreleisRoomLoreleiAfterBattleText
+	text_end
 
 LoreleisRoomLoreleiDontRunAwayText:
-	text "だれかの　こえが　きこえる<⋯>"
-	line "「にげては　ならん！」"
-	done
+	text_far _LoreleisRoomLoreleiDontRunAwayText
+	text_end

@@ -143,9 +143,8 @@ FightingDojoKarateMasterText:
 	done
 
 .DefeatedText:
-	text "ウオリャ！"
-	line "だー！　やられたあー！"
-	prompt
+	text_far _FightingDojoKarateMasterDefeatedText
+	text_end
 
 FightingDojoKarateMasterGivePokemonText:
 	text "わしは　たしかに　まけた！"
@@ -175,21 +174,16 @@ FightingDojoBlackbelt1Text:
 	jp TextScriptEnd
 
 FightingDojoBlackbelt1BattleText:
-	text "ウオースッ！"
-	line "きさま！　どうじょう　やぶり　か！"
-	done
+	text_far _FightingDojoBlackbelt1BattleText
+	text_end
 
 FightingDojoBlackbelt1EndBattleText:
-	text "ま　まいった！"
-	prompt
+	text_far _FightingDojoBlackbelt1EndBattleText
+	text_end
 
 FightingDojoBlackbelt1AfterBattleText:
-	text "あんしん　するのは"
-	line "しはんに　かって　からに　しろ！"
-
-	para "おれに　かっても"
-	line "たいした　こと　ないぜ！　オスッ！"
-	done
+	text_far _FightingDojoBlackbelt1AfterBattleText
+	text_end
 
 FightingDojoBlackbelt2Text:
 	text_asm
@@ -198,18 +192,16 @@ FightingDojoBlackbelt2Text:
 	jp TextScriptEnd
 
 FightingDojoBlackbelt2BattleText:
-	text "オスッ！　うでが　たつ　らしいな！"
-	line "えんりょ　なく　いくぜ！"
-	done
+	text_far _FightingDojoBlackbelt2BattleText
+	text_end
 
 FightingDojoBlackbelt2EndBattleText:
-	text "ウオッス！　わざあり！"
-	prompt
+	text_far _FightingDojoBlackbelt2EndBattleText
+	text_end
 
 FightingDojoBlackbelt2AfterBattleText:
-	text "しはんは　かくとうかの　かみさまだ！"
-	line "いどむと　いうなら　かくご　していけ"
-	done
+	text_far _FightingDojoBlackbelt2AfterBattleText
+	text_end
 
 FightingDojoBlackbelt3Text:
 	text_asm
@@ -218,21 +210,16 @@ FightingDojoBlackbelt3Text:
 	jp TextScriptEnd
 
 FightingDojoBlackbelt3BattleText:
-	text "チェストー！"
-	line "かたい　もの　など　こわく　ない！"
-
-	para "まいにち　こぶしで"
-	line "いわを　わる　れんしゅう　してる！"
-	done
+	text_far _FightingDojoBlackbelt3BattleText
+	text_end
 
 FightingDojoBlackbelt3EndBattleText:
-	text "あたっ！　オスッ！"
-	prompt
+	text_far _FightingDojoBlackbelt3EndBattleText
+	text_end
 
 FightingDojoBlackbelt3AfterBattleText:
-	text "かくとうかが　こわい　もの　など"
-	line "ちょうのうりょく　ぐらいだ！オスッ！"
-	done
+	text_far _FightingDojoBlackbelt3AfterBattleText
+	text_end
 
 FightingDojoBlackbelt4Text:
 	text_asm
@@ -241,20 +228,16 @@ FightingDojoBlackbelt4Text:
 	jp TextScriptEnd
 
 FightingDojoBlackbelt4BattleText:
-	text "オスッ！"
-
-	para "ここを　かくとう　どうじょうと"
-	line "しっての　ぶれい　か！"
-	done
+	text_far _FightingDojoBlackbelt4BattleText
+	text_end
 
 FightingDojoBlackbelt4EndBattleText:
-	text "ぐッ！　まいった！"
-	prompt
+	text_far _FightingDojoBlackbelt4EndBattleText
+	text_end
 
 FightingDojoBlackbelt4AfterBattleText:
-	text "ここは　ぜんこくの　かくとうか　が"
-	line "あつまる　どうじょう　だ！　オスッ！"
-	done
+	text_far _FightingDojoBlackbelt4AfterBattleText
+	text_end
 
 FightingDojoHitmonleePokeBallText:
 	text_asm
@@ -287,9 +270,8 @@ FightingDojoHitmonleePokeBallText:
 	jp TextScriptEnd
 
 .Text:
-	text "ウスッ！　キック　わざのおに！"
-	line "サワムラーを　とるか？"
-	done
+	text_far _FightingDojoHitmonchanPokeBallText
+	text_end
 
 FightingDojoHitmonchanPokeBallText:
 	text_asm
@@ -327,5 +309,5 @@ FightingDojoHitmonchanPokeBallText:
 	done
 
 FightingDojoBetterNotGetGreedyText:
-	text "よくばるのは　よそう<⋯>"
-	done
+	text_far _FightingDojoBetterNotGetGreedyText
+	text_end

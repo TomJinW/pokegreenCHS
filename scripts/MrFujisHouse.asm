@@ -25,15 +25,12 @@ MrFujisHouseSuperNerdText:
 	jp TextScriptEnd
 
 .MrFujiIsntHereText:
-	text "おっかしいなー！"
-	line "フジ　ろうじんが　いないぞ！"
-	cont "どこに　いったのかな？"
-	done
+	text_far _MrFujisHouseSuperNerdMrFujiIsntHereText
+	text_end
 
 .MrFujiHadBeenPrayingText:
-	text "フジ　ろうじん　カラカラの　れいを"
-	line "なぐさめに　いってたんだね"
-	done
+	text_far _MrFujisHouseSuperNerdMrFujiHadBeenPrayingText
+	text_end
 
 MrFujisHouseLittleGirlText:
 	text_asm
@@ -49,21 +46,12 @@ MrFujisHouseLittleGirlText:
 	jp TextScriptEnd
 
 .ThisIsMrFujisHouseText:
-	text "ここは　もともと"
-	line "フジ　じいちゃんの　おうち　なの"
-
-	para "じいちゃん　やさしいのよ！"
-
-	para "すてられたり　かえなくなった"
-	line "#を　あずかって"
-	cont "せわ　してるの"
-	done
+	text_far _MrFujisHouseLittleGirlThisIsMrFujisHouseText
+	text_end
 
 .PokemonAreNiceToHugText:
-	text "はあ　あったかい<⋯>！"
-	line "#って　だっこ　すると"
-	cont "あったかいんだよねー！"
-	done
+	text_far _MrFujisHouseLittleGirlPokemonAreNiceToHugText
+	text_end
 
 MrFujisHousePsyduckText:
 	text "コダック『ぐわっぱ！@"
@@ -103,16 +91,8 @@ MrFujisHouseMrFujiText:
 	jp TextScriptEnd
 
 .IThinkThisMayHelpYourQuestText:
-	text "フジ『さて　<PLAYER>くん<⋯>"
-
-	para "#ずかん　づくりは"
-	line "#に　たいして"
-	cont "ふかい　あいじょうが　ないと"
-	cont "かんせいは　たいへん　むずかしい"
-
-	para "その　たすけに　なるか　わからんが"
-	line "これを　あなたに　さしあげよう！"
-	prompt
+	text_far _MrFujisHouseMrFujiIThinkThisMayHelpYourQuestText
+	text_end
 
 .ReceivedPokeFluteText:
 	text "<PLAYER>は　フジ　ろうじんから"
@@ -131,20 +111,13 @@ MrFujisHouseMrFujiText:
 	done
 
 .PokeFluteNoRoomText:
-	text "にもつが　いっぱいだな"
-	done
+	text_far _MrFujisHouseMrFujiPokeFluteNoRoomText
+	text_end
 
 .HasMyFluteHelpedYouText:
-	text "フジ『このあいだ　さしあげた"
-	line "ふえは　やくに　たってるかな？"
-	done
+	text_far _MrFujisHouseMrFujiHasMyFluteHelpedYouText
+	text_end
 
 MrFujisHouseMrFujiPokedexText:
-	text "ごうか　しょうひんが　あたる！"
-	line "げっかん　#の　とも"
-	cont "ビッグ·プレゼント！"
-
-	para "<⋯>おうぼ　ほうほうは"
-
-	para "<⋯>あら　きりとって　ある！"
-	done
+	text_far _MrFujisHouseMrFujiPokedexText
+	text_end

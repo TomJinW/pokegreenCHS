@@ -47,6 +47,7 @@ TextBoxBorder::
 	ret
 
 PlaceString::
+	call IncreaseDFSStack ; CHS
 	push hl
 
 PlaceNextChar::
@@ -55,6 +56,7 @@ PlaceNextChar::
 	jr nz, .NotTerminator
 	ld b, h
 	ld c, l
+	call DecreaseDFSStack ; CHS
 	pop hl
 	ret
 
@@ -95,6 +97,8 @@ PlaceNextChar::
 	dict '<PROMPT>',  PromptText
 	dict '<TARGET>',  PlaceMoveTargetsName
 	dict '<USER>',    PlaceMoveUsersName
+	dict MON_NAME_TOKEN, PlaceNameToken ; CHS
+	dict JP_NAME_TOKEN,  PlaceNameToken ; CHS
 
 ; Japanese diacritic symbols. The code up to .KanaCharacter does not appear
 ; to be used, since the naming screen characters are loaded as tile indexes,
@@ -105,14 +109,13 @@ PlaceNextChar::
 	jr nz, .KanaCharacter
 
 .PlaceDiacriticSymbol
-	push hl
-	ld bc, -SCREEN_WIDTH ; one line above
-	add hl, bc
-	ld [hl], a
-	pop hl
+	call DFSPlaceDiacritic ; CHS: one line above, through the DFS
 	jr NextChar
 
 .KanaCharacter
+; CHS: two-byte Chinese characters (and the 8x8 font's codes)
+	call IsDFSLeadByte
+	jr c, .RegularKana
 	cp FIRST_REGULAR_TEXT_CHAR
 	jr nc, .RegularKana
 ; dakuten or handakuten
@@ -132,11 +135,7 @@ PlaceNextChar::
 .PlaceDakuten
 	push af
 	ld a, '゛' ; dakuten
-	push hl
-	ld bc, -SCREEN_WIDTH ; one line above
-	add hl, bc
-	ld [hl], a
-	pop hl
+	call DFSPlaceDiacritic ; CHS: one line above, through the DFS
 	pop af
 	jr .RegularKana
 
@@ -154,20 +153,36 @@ PlaceNextChar::
 .PlaceHandakuten
 	push af
 	ld a, '゜' ; handakuten
-	push hl
-	ld bc, -SCREEN_WIDTH ; one line above
-	add hl, bc
-	ld [hl], a
-	pop hl
+	call DFSPlaceDiacritic ; CHS: one line above, through the DFS
 	pop af
 
 .RegularKana
-	ld [hli], a
-	call PrintLetterDelay
+; CHS: every character goes through the dynamic font (as in pokegoldjpn)
+	call PlaceDFSCodeAtDE
 
 NextChar::
 	inc de
 	jp PlaceNextChar
+
+PlaceNameToken:
+; CHS: a name token (data/pokemon/names_chs.asm): MON_NAME_TOKEN (GetMonName)
+; or JP_NAME_TOKEN (JPNameTokens) places the Chinese name. Not a token: the
+; byte is placed as an ordinary character.
+	ldh a, [hLoadedROMBank]
+	ld b, a ; the string's bank
+	homecall _PlaceNameToken
+	ld a, b
+	and a
+	jr z, .not_token
+	add e
+	ld e, a
+	jr nc, NextChar
+	inc d
+	jr NextChar
+
+.not_token
+	ld a, [de]
+	jp PlaceNextChar.RegularKana
 
 NullChar::
 	ld b, h
@@ -238,7 +253,7 @@ TMCharText::      db "わざマシン@"
 TrainerCharText:: db "トレーナー@"
 PCCharText::      db "パソコン@"
 RocketCharText::  db "ロケットだん@"
-PlacePOKeText::   db "ポケモン@"
+PlacePOKeText::   db "宝可梦@" ; CHS
 SixDotsCharText:: db "⋯⋯@"
 EnemyText::       db "てきの　@"
 
@@ -255,7 +270,7 @@ ContText::
 	jp PlaceNextChar
 
 ContCharText::
-	text "<_CONT>@"
+	text_far _ContCharText
 	text_end
 
 PromptText::
@@ -271,6 +286,7 @@ PromptText::
 	ldcoord_a 18, 16
 
 DoneText::
+	call DecreaseDFSStack ; CHS: this leaves PlaceString without its "@"
 	pop hl
 	ld de, .stop
 	dec de
@@ -346,6 +362,7 @@ ProtectedDelay3::
 	ret
 
 TextCommandProcessor::
+	call IncreaseDFSStack ; CHS: the text's strings join as one
 	ld a, [wLetterPrintingDelayFlags]
 	push af
 	set BIT_TEXT_DELAY, a
@@ -361,7 +378,7 @@ NextTextCommand::
 	jr nz, .TextCommand
 	pop af
 	ld [wLetterPrintingDelayFlags], a
-	ret
+	jp DecreaseDFSStack ; CHS
 
 .TextCommand:
 	push hl
@@ -617,6 +634,32 @@ TextCommand_WAIT_BUTTON::
 	pop hl
 	jp NextTextCommand
 
+TextCommand_FAR::
+; CHS: write text from a different bank (little endian), as in pokered
+	pop hl
+	ldh a, [hLoadedROMBank]
+	push af
+
+	ld a, [hli]
+	ld e, a
+	ld a, [hli]
+	ld d, a
+	ld a, [hli]
+
+	ldh [hLoadedROMBank], a
+	ld [rROMB], a
+
+	push hl
+	ld l, e
+	ld h, d
+	call TextCommandProcessor
+	pop hl
+
+	pop af
+	ldh [hLoadedROMBank], a
+	ld [rROMB], a
+	jp NextTextCommand
+
 TextCommandJumpTable::
 ; entries correspond to TX_* constants (see macros/scripts/text.asm)
 	dw TextCommand_START         ; TX_START
@@ -642,3 +685,5 @@ TextCommandJumpTable::
 	dw TextCommand_SOUND         ; TX_SOUND_CRY_NIDORINA
 	dw TextCommand_SOUND         ; TX_SOUND_CRY_PIDGEOT
 	dw TextCommand_SOUND         ; TX_SOUND_CRY_DEWGONG
+	dw TextCommand_FAR           ; TX_FAR (CHS)
+	assert @ - TextCommandJumpTable == (TX_FAR + 1) * 2

@@ -126,24 +126,16 @@ ENDC
 	jpfar LinkMenu
 
 CableClubNPCAreaReservedFor2FriendsLinkedByCableText:
-	text "こちらは　ともだちと"
-	line "つうしんケーブルを　つないだ"
-
-	para "かたがたを　とくべつに！"
-	line "ごあんない　いたして　おります"
-	done
+	text_far _CableClubNPCAreaReservedFor2FriendsLinkedByCableText
+	text_end
 
 CableClubNPCWelcomeText:
-	text "つうしん　ケーブル　クラブに"
-	line "ようこそ！"
-	done
+	text_far _CableClubNPCWelcomeText
+	text_end
 
 CableClubNPCPleaseApplyHereHaveToSaveText:
-	text "うけつけは　こちらです"
-
-	para "つうしんを　はじめるまえに"
-	line "レポートを　かきます"
-	done
+	text_far _CableClubNPCPleaseApplyHereHaveToSaveText
+	text_end
 
 CableClubNPCPleaseWaitText:
 	text "しょうしょう　おまち　ください@"
@@ -167,13 +159,12 @@ ENDC
 	done
 
 CableClubNPCPleaseComeAgainText:
-	text "それでは　また　おこしください"
-	done
+	text_far _CableClubNPCPleaseComeAgainText
+	text_end
 
 CableClubNPCMakingPreparationsText:
-	text "こちらは　ただいま"
-	line "じゅんびちゅうです"
-	done
+	text_far _CableClubNPCMakingPreparationsText
+	text_end
 
 CloseLinkConnection:
 	call Delay3

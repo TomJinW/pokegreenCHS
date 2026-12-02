@@ -75,22 +75,8 @@ SSAnneCaptainsRoomRubCaptainsBackText:
 	jp TextScriptEnd
 
 SSAnneCaptainsRoomCaptainIFeelMuchBetterText:
-	text "せんちょう『ふう<⋯>　ありがとう"
-	line "だいぶ　ラクに　なった　みたいだ"
-
-	para "<⋯>なになに　なんだ"
-	line "ひでんの　わざを　みに　きたのか"
-
-	para "げんきな　ときなら　じまんの"
-	line "いあいぎりを　みせるんだがなあ<⋯>"
-
-	para "そうだ！"
-	line "かわりに　これを　あげよう！"
-
-	para "これを　きみの　"
-	line "#に　おしえれば"
-	cont "いつでも　いあいぎりが　みれる！"
-	prompt
+	text_far _SSAnneCaptainsRoomCaptainIFeelMuchBetterText
+	text_end
 
 SSAnneCaptainsRoomCaptainReceivedHM01Text:
 	text "<PLAYER>は　せんちょう　から"
@@ -101,31 +87,17 @@ SSAnneCaptainsRoomCaptainReceivedHM01Text:
 	text_end
 
 SSAnneCaptainsRoomCaptainNotSickAnymoreText:
-	text "せんちょう『<⋯>ふう！"
-
-	para "らくに　なったし<⋯>"
-	line "そろそろ　じかんだ！"
-
-	para "もうすぐ　サント·アンヌは"
-	line "しゅっぱつ　するよ！"
-
-	para "また　クチバに　くる　ときまで"
-	line "ごきげんよう！"
-	done
+	text_far _SSAnneCaptainsRoomCaptainNotSickAnymoreText
+	text_end
 
 SSAnneCaptainsRoomCaptainHM01NoRoomText:
-	text "なんとー！"
-	line "にもつが　いっぱいだ！"
-	done
+	text_far _SSAnneCaptainsRoomCaptainHM01NoRoomText
+	text_end
 
 SSAnneCaptainsRoomTrashText:
-	text "あんまり　みないほうが"
-	line "いい　みたいだ<⋯>"
-	done
+	text_far _SSAnneCaptainsRoomTrashText
+	text_end
 
 SSAnneCaptainsRoomSeasickBookText:
-	text "ふなよい　しない"
-	line "ふなのり　にゅうもん<⋯>"
-	cont "<⋯>これは"
-	cont "せんちょうが　よんでいる　ほんだ！"
-	done
+	text_far _SSAnneCaptainsRoomSeasickBookText
+	text_end

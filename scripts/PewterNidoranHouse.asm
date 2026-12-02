@@ -21,19 +21,9 @@ ENDC
 	jp TextScriptEnd
 
 PewterNidoranHouseLittleBoyText:
-	text "ニドラン　おすわり！"
-	done
+	text_far _PewterNidoranHouseLittleBoyText
+	text_end
 
 PewterNidoranHouseMiddleAgedManText:
-	text "うちの　#　よそもの"
-	line "だから　き　むずかしいよ"
-
-	para "よそもの　ってのは　ひとと"
-	line "こうかん　した　#だよ"
-
-	para "そだつのは　はやいが"
-	line "ちからのない　<TRAINER>の"
-	cont "いうことは　きかん！"
-
-	para "バッジさえ　あれば<⋯>"
-	done
+	text_far _PewterNidoranHouseMiddleAgedManText
+	text_end

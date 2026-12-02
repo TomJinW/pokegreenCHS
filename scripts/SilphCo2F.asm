@@ -147,18 +147,12 @@ SilphCo2FSilphWorkerFText:
 	text_end
 
 .TM36ExplanationText:
-	text "<TM>３６は　じばく！"
-
-	para "この　わざは　きょうりょく　だけど"
-	line "#は　わざの　あと"
-
-	para "ひんしじょうたいに　なるわ"
-	line "きを　つけて　つかって"
-	done
+	text_far _SilphCo2FSilphWorkerFTM36ExplanationText
+	text_end
 
 .TM36NoRoomText:
-	text "いっぱいで　もてないわ"
-	done
+	text_far _SilphCo2FSilphWorkerFTM36NoRoomText
+	text_end
 
 SilphCo2FScientist1Text:
 	text_asm
@@ -167,19 +161,16 @@ SilphCo2FScientist1Text:
 	jp TextScriptEnd
 
 SilphCo2FScientist1BattleText:
-	text "た　たすけて！"
-	line "わたしは　シルフ　しゃいん　です"
-	done
+	text_far _SilphCo2FScientist1BattleText
+	text_end
 
 SilphCo2FScientist1EndBattleText:
-	text "く！　ばれたか"
-	prompt
+	text_far _SilphCo2FScientist1EndBattleText
+	text_end
 
 SilphCo2FScientist1AfterBattleText:
-	text "わたしは　シルフの　しゃいん"
-	line "であると　どうじに"
-	cont "<ROCKET>いん　でも　あるのさ"
-	done
+	text_far _SilphCo2FScientist1AfterBattleText
+	text_end
 
 SilphCo2FScientist2Text:
 	text_asm
@@ -188,18 +179,16 @@ SilphCo2FScientist2Text:
 	jp TextScriptEnd
 
 SilphCo2FScientist2BattleText:
-	text "ここは　たちいり　きんしだ"
-	line "かえりなさい！"
-	done
+	text_far _SilphCo2FScientist2BattleText
+	text_end
 
 SilphCo2FScientist2EndBattleText:
-	text "なかなか<⋯>"
-	prompt
+	text_far _SilphCo2FScientist2EndBattleText
+	text_end
 
 SilphCo2FScientist2AfterBattleText:
-	text "ビルの　なかは　ふくざつだぞ"
-	line "きみに　こうりゃく　できるかな？"
-	done
+	text_far _SilphCo2FScientist2AfterBattleText
+	text_end
 
 SilphCo2FRocket1Text:
 	text_asm
@@ -208,21 +197,16 @@ SilphCo2FRocket1Text:
 	jp TextScriptEnd
 
 SilphCo2FRocket1BattleText:
-	text "ここは　こどもの"
-	line "くる　ところ　じゃない！"
-	done
+	text_far _SilphCo2FRocket1BattleText
+	text_end
 
 SilphCo2FRocket1EndBattleText:
-	text "つよい！"
-	prompt
+	text_far _SilphCo2FRocket1EndBattleText
+	text_end
 
 SilphCo2FRocket1AfterBattleText:
-	text "ひしがた　デザインの　ゆかは"
-	line "テレポート　ブロックだ！"
-
-	para "ハイテクな　ビルの　なかでの"
-	line "いどう　しゅだんだぜ"
-	done
+	text_far _SilphCo2FRocket1AfterBattleText
+	text_end
 
 SilphCo2FRocket2Text:
 	text_asm
@@ -231,16 +215,13 @@ SilphCo2FRocket2Text:
 	jp TextScriptEnd
 
 SilphCo2FRocket2BattleText:
-	text "そこの　こども！"
-	line "うろうろ　するんじゃない！"
-	done
+	text_far _SilphCo2FRocket2BattleText
+	text_end
 
 SilphCo2FRocket2EndBattleText:
-	text "ぐ！　しくじった"
-	prompt
+	text_far _SilphCo2FRocket2EndBattleText
+	text_end
 
 SilphCo2FRocket2AfterBattleText:
-	text "<ROCKET>は"
-	line "シルフ　カンパニーと"
-	cont "ていけい　するのだ！"
-	done
+	text_far _SilphCo2FRocket2AfterBattleText
+	text_end
