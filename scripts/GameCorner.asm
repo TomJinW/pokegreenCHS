@@ -489,34 +489,36 @@ GameCornerOopsForgotCoinCaseText:
 	text_end
 
 GameCornerDrawCoinBox:
+; CHS: pokeredCHS's layout: 零花钱 (8x8 hanzi) on the top border, the money
+; below it, 代币 and the coins below that (hanzi are two rows high)
 	ld hl, wStatusFlags5
 	set BIT_NO_TEXT_DELAY, [hl]
 	hlcoord 11, 0
-	ld b, 6 ; CHS: one more row, as hanzi are two rows high (was 5)
+	ld b, 4
 	ld c, 7
 	call TextBoxBorder
 	call UpdateSprites
 	hlcoord 12, 1
-	ld b, 6 ; CHS (was 4)
+	ld b, 4
 	ld c, 7
 	call ClearScreenArea
-	hlcoord 12, 2
+	hlcoord 14, 0
 	ld de, GameCornerMoneyText
 	call PlaceString
-	hlcoord 12, 3
-	ld de, GameCornerYenText
+	hlcoord 12, 1
+	ld de, GameCornerBlankText
 	call PlaceString
-	hlcoord 12, 3
+	hlcoord 12, 1
 	ld de, wPlayerMoney
-	ld c, 3 | LEADING_ZEROES | MONEY_SIGN ; CHS: ¥ before the amount
+	ld c, 3 | LEADING_ZEROES | MONEY_SIGN
 	call PrintBCDNumber
-	hlcoord 12, 5 ; CHS (was 12, 4)
+	hlcoord 12, 3
 	ld de, GameCornerCoinText
 	call PlaceString
-	hlcoord 12, 6 ; CHS (was 12, 5)
-	ld de, GameCornerCoinCounterText
+	hlcoord 12, 4
+	ld de, GameCornerBlankText
 	call PlaceString
-	hlcoord 13, 6 ; CHS (was 13, 5)
+	hlcoord 14, 4
 	ld de, wPlayerCoins
 	ld c, 2 | LEADING_ZEROES
 	call PrintBCDNumber
@@ -524,17 +526,16 @@ GameCornerDrawCoinBox:
 	res BIT_NO_TEXT_DELAY, [hl]
 	ret
 
-GameCornerMoneyText:
+GameCornerMoneyText: ; on the box border (row 0): 8x8 hanzi only
+PUSHC CHS8
 	db "零花钱@"
+POPC
 
 GameCornerCoinText:
 	db "代币@"
 
-GameCornerYenText: ; CHS: the ¥ goes before the amount (PrintBCDNumber)
+GameCornerBlankText:
 	db "　　　　　　　@"
-
-GameCornerCoinCounterText:
-	db "　　　　　枚@"
 
 Has9990Coins:
 	ld a, $99
