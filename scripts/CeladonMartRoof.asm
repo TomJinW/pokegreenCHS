@@ -213,8 +213,8 @@ CeladonMartRoofLittleGirlReceivedTM49Text:
 	text_end
 
 CeladonMartRoofLittleGirlNoRoomText:
-	text "你已经拿不下了！"
-	done
+	text "你已经"
+	line "拿不下了呢！@" ; CHS (pokeredCHS)
 	text_waitbutton
 	text_end
 
