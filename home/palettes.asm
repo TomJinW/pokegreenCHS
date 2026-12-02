@@ -1,4 +1,7 @@
 RestoreScreenTilesAndReloadTilePatterns::
+	ldh a, [hDFSPartyStaticTiles] ; CHS: the party menu used the map tiles
+	and a
+	call nz, ReloadPartyStaticTiles
 	call ClearSprites
 	ld a, $1
 	ld [wUpdateSpritesEnabled], a
@@ -55,3 +58,14 @@ GetHealthBarColor::
 .gotColor
 	ld [hl], d
 	ret
+
+ReloadPartyStaticTiles:
+; CHS: outside battles, reload the map tileset after the party menu put its
+; names in tiles $00-$5f (DFSStaticizePartyName); in battle LoadHudTilePatterns
+; reloads the pics instead
+	ld a, [wIsInBattle]
+	and a
+	ret nz
+	xor a
+	ldh [hDFSPartyStaticTiles], a
+	jp ReloadTilesetTilePatterns

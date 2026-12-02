@@ -389,7 +389,10 @@ ENDU
 ; CHS: frames left before VBlank drops the presses ReadJoypad has not taken
 ; (hJoyVBlankPressed), in a byte the Japanese layout leaves unused
 hJoyVBlankAge:: db
-	ds 3
+; CHS: nonzero while the party menu's names are in tiles $00-$5f
+; (DFSStaticizePartyName): the map tileset or the battle pics need reloading
+hDFSPartyStaticTiles:: db
+	ds 2
 
 hWhoseTurn:: db ; 0 on player's turn, 1 on enemy's turn
 

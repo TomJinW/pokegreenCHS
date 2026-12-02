@@ -45,6 +45,7 @@ RedrawPartyMenu_::
 	call PlaceString ; print the pokemon's name
 	call DecreaseDFSStack
 	pop hl
+	push hl
 	dec hl
 	dec hl
 	ld a, '　' ; the space's own cell (column 1): plain blank tiles, so that
@@ -52,6 +53,8 @@ RedrawPartyMenu_::
 	ld bc, -SCREEN_WIDTH
 	add hl, bc
 	ld [hl], a
+	pop de
+	callfar DFSStaticizePartyName ; CHS: the name leaves the DFS cache (pokeredCHS)
 	farcall WriteMonPartySpriteOAMByPartyIndex ; place the appropriate pokemon icon
 	ldh a, [hPartyMonIndex]
 	ld [wWhichPokemon], a

@@ -6,7 +6,10 @@
 ; - the save prompt: the text box tiles $60-$78 (the Ａ-Ｍ letters, small kana,
 ;   quotes and dots of font_extra; $6d, the colon of the play time, is kept)
 ; - the Pokédex: the map tiles $31-$5f ($00-$30 hold the front picture of the
-;   data page); leaving the Pokédex reloads the map (ReloadMapData) The save prompt needs no
+;   data page); leaving the Pokédex reloads the map (ReloadMapData)
+; - the party menu: tiles $00-$5f (the map tileset, or in battle the two
+;   pics); hDFSPartyStaticTiles makes RestoreScreenTilesAndReloadTilePatterns
+;   or LoadHudTilePatterns reload them The save prompt needs no
 ; restoring of its own (as in pokeredCHS): closing the start menu calls
 ; LoadTextBoxTilePatterns, and the screens it opens meanwhile do not show
 ; these tiles.
@@ -153,3 +156,22 @@ DFSStaticizeDexData::
 	hlcoord 9, 1 ; the name
 	lb bc, 2, 10
 	jp DFSStaticize
+
+DFSStaticizePartyName::
+; The party menu (RedrawPartyMenu_), after each name (as pokeredCHS): de = the
+; name's coordinates (column 3); its two lines from column 2 take 16 tiles
+; from $00 + 16 * the mon's index, so the six names and the message fit.
+	ld hl, -SCREEN_WIDTH - 1
+	add hl, de
+	ldh a, [hPartyMonIndex]
+	swap a ; * 16
+	ld e, a
+	add 15
+	ld d, a
+	ld a, e
+	ld e, d
+	lb bc, 2, 8
+	call DFSStaticize
+	ld a, 1
+	ldh [hDFSPartyStaticTiles], a
+	ret

@@ -6548,6 +6548,9 @@ LoadHudAndHpBarAndStatusTilePatterns:
 	call LoadHpBarAndStatusTilePatterns
 
 LoadHudTilePatterns:
+	ldh a, [hDFSPartyStaticTiles] ; CHS: the party menu used the pics' tiles
+	and a
+	call nz, ReloadBattleMonPics
 	ldh a, [rLCDC]
 IF DEF(_REV0)
 	bit B_LCDC_ENABLE, a
@@ -6954,3 +6957,81 @@ LoadMonBackPic:
 	ldh a, [hLoadedROMBank]
 	ld b, a
 	jp CopyVideoData
+
+ReloadBattleMonPics:
+; CHS: reload both pics after the party menu put its names in tiles $00-$5f
+; (DFSStaticizePartyName), as the status screen reloads the enemy's
+	xor a
+	ldh [hDFSPartyStaticTiles], a
+	ldh a, [hWhoseTurn]
+	push af
+	ld a, [wCurPartySpecies]
+	push af
+	ld a, [wCurSpecies]
+	push af
+; the player's mon
+	xor a
+	ldh [hWhoseTurn], a
+	ld a, [wPlayerBattleStatus2]
+	bit HAS_SUBSTITUTE_UP, a
+	ld hl, AnimationSubstitute
+	jr nz, .playerAnimation
+	ld a, [wPlayerMonMinimized]
+	and a
+	ld hl, AnimationMinimizeMon
+	jr nz, .playerAnimation
+	ld a, [wBattleMonSpecies2]
+	ld [wCurPartySpecies], a
+	ld [wCurSpecies], a
+	call GetMonHeader
+	call LoadMonBackPic
+	jr .enemy
+.playerAnimation
+	ld b, BANK(AnimationSubstitute) ; BANK(AnimationMinimizeMon)
+	call Bankswitch
+; the enemy's mon
+.enemy
+	ld a, 1
+	ldh [hWhoseTurn], a
+	ld a, [wEnemyBattleStatus2]
+	bit HAS_SUBSTITUTE_UP, a
+	ld hl, AnimationSubstitute
+	jr nz, .enemyAnimation
+	ld a, [wEnemyMonMinimized]
+	and a
+	ld hl, AnimationMinimizeMon
+	jr nz, .enemyAnimation
+	ld a, [wEnemyMonSpecies]
+	ld [wCurPartySpecies], a
+	ld [wCurSpecies], a
+	call GetMonHeader
+	ld a, [wCurOpponent]
+	cp RESTLESS_SOUL
+	jr z, .ghost
+	call IsGhostBattle
+	jr nz, .loadFrontPic
+.ghost
+	ld hl, wMonHSpriteDim
+	ld a, $66
+	ld [hli], a
+	ld bc, GhostPic
+	ld a, c
+	ld [hli], a
+	ld [hl], b
+	ld a, MON_GHOST
+	ld [wCurPartySpecies], a
+.loadFrontPic
+	ld de, vFrontPic
+	call LoadMonFrontSprite
+	jr .done
+.enemyAnimation
+	ld b, BANK(AnimationSubstitute) ; BANK(AnimationMinimizeMon)
+	call Bankswitch
+.done
+	pop af
+	ld [wCurSpecies], a
+	pop af
+	ld [wCurPartySpecies], a
+	pop af
+	ldh [hWhoseTurn], a
+	ret
