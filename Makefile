@@ -9,6 +9,15 @@ patches := \
 	pokered11.patch \
 	pokegreen11.patch
 
+# CHS: the ROM and patch for Luma3DS LayeredFS (as pokegoldjpn): copy
+# lumavcpatch/luma to the SD card root. The Japanese VC titles (Red
+# 0004000000170C00 [RCLA], Green 0004000000170D00 [RCMA]) run Rev A; their romfs
+# keeps the ROM as rom/<name> and the patch as <name>.patch.
+LUMA_RED   := lumavcpatch/luma/titles/0004000000170C00/romfs
+LUMA_GREEN := lumavcpatch/luma/titles/0004000000170D00/romfs
+LUMA_RED_ROM   := DMGAPAJ1.B90
+LUMA_GREEN_ROM := DMGAPBJ1.B91
+
 rom_obj := \
 	audio.o \
 	chs.o \
@@ -78,8 +87,17 @@ red11:      pokered11.gb
 green11:    pokegreen11.gb
 red_debug:   pokered_debug.gb
 green_debug: pokegreen_debug.gb
-red11_vc:   pokered11.patch
-green11_vc: pokegreen11.patch
+red11_vc:   pokered11.patch $(LUMA_RED)/rom/$(LUMA_RED_ROM) $(LUMA_RED)/$(LUMA_RED_ROM).patch
+green11_vc: pokegreen11.patch $(LUMA_GREEN)/rom/$(LUMA_GREEN_ROM) $(LUMA_GREEN)/$(LUMA_GREEN_ROM).patch
+
+$(LUMA_RED)/rom/$(LUMA_RED_ROM): pokered11.gb
+	mkdir -p $(@D) && cp $< $@
+$(LUMA_RED)/$(LUMA_RED_ROM).patch: pokered11.patch
+	mkdir -p $(@D) && cp $< $@
+$(LUMA_GREEN)/rom/$(LUMA_GREEN_ROM): pokegreen11.gb
+	mkdir -p $(@D) && cp $< $@
+$(LUMA_GREEN)/$(LUMA_GREEN_ROM).patch: pokegreen11.patch
+	mkdir -p $(@D) && cp $< $@
 
 clean: tidy
 	find gfx \
@@ -106,6 +124,7 @@ tidy:
 	      $(pokered11_vc_obj) \
 	      $(pokegreen11_vc_obj) \
 	      rgbdscheck.o
+	$(RM) -r lumavcpatch/luma
 	$(MAKE) clean -C tools/
 
 tools:

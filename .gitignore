@@ -25,3 +25,6 @@
 *.sn*
 *.sa*
 *.sg1
+
+# CHS: Luma3DS LayeredFS output (make red11_vc / green11_vc)
+/lumavcpatch/luma/
