@@ -78,7 +78,7 @@ _PokemartAnythingElseText::
 
 _WhichMoveToForgetText::
 	text "要忘记"
-	next "哪个招式呢？"
+	next "哪个招式？"
 	done
 
 _AbandonLearningText::
