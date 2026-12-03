@@ -177,11 +177,17 @@ WriteMonPartySpriteOAMByPartyIndex:
 	ld a, [hl]
 	call GetPartyMonSpriteID
 	ld [wOAMBaseTile], a
-	call WriteMonPartySpriteOAM
+	call .partyMenuX ; CHS (was call WriteMonPartySpriteOAM)
 	pop bc
 	pop de
 	pop hl
 	ret
+
+.partyMenuX
+; CHS: four pixels left, clear of the name, which starts half a tile in (pokeredCHS: two)
+	push af
+	ld c, $0c
+	jp WriteMonPartySpriteOAM.x
 
 WriteMonPartySpriteOAMBySpecies:
 ; Write OAM blocks for the party sprite of the species in
@@ -236,6 +242,7 @@ WriteMonPartySpriteOAM:
 ; make a copy at wMonPartySpritesSavedOAM.
 	push af
 	ld c, $10
+.x ; CHS: c = the OAM x coordinate
 	ld h, HIGH(wShadowOAM)
 	ldh a, [hPartyMonIndex]
 	swap a
