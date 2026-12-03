@@ -68,4 +68,4 @@ ReloadPartyStaticTiles:
 	ret nz
 	xor a
 	ldh [hDFSPartyStaticTiles], a
-	jp ReloadTilesetTilePatterns
+	jp ReloadTilesetTilePatternsLCDOff ; ReloadMapSpriteTilePatterns turns it on

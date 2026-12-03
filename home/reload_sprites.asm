@@ -8,7 +8,9 @@ ReloadMapSpriteTilePatterns::
 	push hl
 	xor a
 	ld [wSpriteSetID], a
-	call DisableLCD
+	ldh a, [rLCDC] ; CHS: it may be off already (ReloadPartyStaticTiles), and
+	bit B_LCDC_ENABLE, a ; DisableLCD would wait for a VBlank forever
+	call nz, DisableLCD
 	farcall InitMapSprites
 	call EnableLCD
 	pop hl

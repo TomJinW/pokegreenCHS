@@ -16,13 +16,18 @@ ReloadMapData::
 
 ; reloads tileset tile patterns
 ReloadTilesetTilePatterns::
+	call ReloadTilesetTilePatternsLCDOff ; CHS: split (was one routine)
+	jp EnableLCD
+
+ReloadTilesetTilePatternsLCDOff::
+; CHS: leaves the LCD off, for RestoreScreenTilesAndReloadTilePatterns to
+; reload the sprites in the same LCD-off interval
 	ldh a, [hLoadedROMBank]
 	push af
 	ld a, [wCurMap]
 	call SwitchToMapRomBank
 	call DisableLCD
 	call LoadTilesetTilePatternData
-	call EnableLCD
 	pop af
 	ldh [hLoadedROMBank], a
 	ld [rROMB], a
