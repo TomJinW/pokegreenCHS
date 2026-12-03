@@ -25,24 +25,24 @@
 	charmap "阿", $01, $0f
 	charmap "挨", $01, $10
 	charmap "哎", $01, $11
-	charmap "唉", $01, $12
-	charmap "哀", $01, $13
+	charmap "乃", $01, $12 ; CHS: Gen 1 (pokegoldjpn: 唉, which no Gen 1 project uses)
+	charmap "亘", $01, $13 ; CHS: Gen 1 (pokegoldjpn: 哀, which no Gen 1 project uses)
 	charmap "碍", $01, $17
 	charmap "爱", $01, $18
 	charmap "安", $01, $19
 	charmap "按", $01, $1a
 	charmap "暗", $01, $1b
-	charmap "岸", $01, $1c
+	charmap "伦", $01, $1c ; CHS: Gen 1 (pokegoldjpn: 岸, which no Gen 1 project uses)
 	charmap "案", $01, $1d
 	charmap "翱", $01, $1e
 	charmap "傲", $01, $1f
 	charmap "奥", $01, $20
-	charmap "懊", $01, $21
-	charmap "芭", $01, $22
+	charmap "佑", $01, $21 ; CHS: Gen 1 (pokegoldjpn: 懊, which no Gen 1 project uses)
+	charmap "促", $01, $22 ; CHS: Gen 1 (pokegoldjpn: 芭, which no Gen 1 project uses)
 	charmap "叭", $01, $23
 	charmap "吧", $01, $24
 	charmap "巴", $01, $25
-	charmap "跋", $01, $26
+	charmap "俄", $01, $26 ; CHS: Gen 1 (pokegoldjpn: 跋, which no Gen 1 project uses)
 	charmap "把", $01, $27
 	charmap "霸", $01, $28
 	charmap "罢", $01, $29
@@ -53,7 +53,7 @@
 	charmap "摆", $01, $2e
 	charmap "败", $01, $2f
 	charmap "拜", $01, $30
-	charmap "斑", $01, $31
+	charmap "俺", $01, $31 ; CHS: Gen 1 (pokegoldjpn: 斑, which no Gen 1 project uses)
 	charmap "班", $01, $32
 	charmap "搬", $01, $33
 	charmap "般", $01, $34
@@ -74,7 +74,7 @@
 	charmap "剥", $01, $43
 	charmap "薄", $01, $44
 	charmap "保", $01, $45
-	charmap "堡", $01, $46
+	charmap "傻", $01, $46 ; CHS: Gen 1 (pokegoldjpn: 堡, which no Gen 1 project uses)
 	charmap "饱", $01, $47
 	charmap "宝", $01, $48
 	charmap "抱", $01, $49
@@ -88,13 +88,13 @@
 	charmap "贝", $01, $66
 	charmap "倍", $01, $67
 	charmap "备", $01, $68
-	charmap "惫", $01, $69
+	charmap "僵", $01, $69 ; CHS: Gen 1 (pokegoldjpn: 惫, which no Gen 1 project uses)
 	charmap "被", $01, $6a
 	charmap "奔", $01, $6b
 	charmap "本", $01, $6c
 	charmap "崩", $01, $6d
-	charmap "甭", $01, $6e
-	charmap "蹦", $01, $6f
+	charmap "八", $01, $6e ; CHS: Gen 1 (pokegoldjpn: 甭, which no Gen 1 project uses)
+	charmap "厨", $01, $6f ; CHS: Gen 1 (pokegoldjpn: 蹦, which no Gen 1 project uses)
 	charmap "鼻", $01, $70
 	charmap "比", $01, $71
 	charmap "笔", $01, $72
@@ -103,7 +103,7 @@
 	charmap "币", $01, $75
 	charmap "痹", $01, $76
 	charmap "闭", $01, $77
-	charmap "弊", $01, $78
+	charmap "叛", $01, $78 ; CHS: Gen 1 (pokegoldjpn: 弊, which no Gen 1 project uses)
 	charmap "必", $01, $79
 	charmap "壁", $01, $7a
 	charmap "避", $01, $7b
@@ -119,14 +119,14 @@
 	charmap "表", $01, $85
 	charmap "别", $01, $86
 	charmap "濒", $01, $87
-	charmap "滨", $01, $88
+	charmap "叮", $01, $88 ; CHS: Gen 1 (pokegoldjpn: 滨, which no Gen 1 project uses)
 	charmap "兵", $01, $89
 	charmap "冰", $01, $8a
-	charmap "病", $01, $8b
+	charmap "吝", $01, $8b ; CHS: Gen 1 (pokegoldjpn: 病, which no Gen 1 project uses)
 	charmap "并", $01, $8c
-	charmap "玻", $01, $8d
+	charmap "吩", $01, $8d ; CHS: Gen 1 (pokegoldjpn: 玻, which no Gen 1 project uses)
 	charmap "播", $01, $8e
-	charmap "钵", $01, $8f
+	charmap "咐", $01, $8f ; CHS: Gen 1 (pokegoldjpn: 钵, which no Gen 1 project uses)
 	charmap "波", $01, $90
 	charmap "博", $01, $91
 	charmap "伯", $01, $92
@@ -139,7 +139,7 @@
 	charmap "步", $01, $99
 	charmap "部", $01, $9a
 	charmap "怖", $01, $9b
-	charmap "擦", $01, $9c
+	charmap "咔", $01, $9c ; CHS: Gen 1 (pokegoldjpn: 擦, which no Gen 1 project uses)
 	charmap "猜", $01, $9d
 	charmap "材", $01, $9e
 	charmap "才", $01, $9f
@@ -148,24 +148,24 @@
 	charmap "采", $01, $a2
 	charmap "彩", $01, $a3
 	charmap "菜", $01, $a4
-	charmap "餐", $01, $a5
+	charmap "咯", $01, $a5 ; CHS: Gen 1 (pokegoldjpn: 餐, which no Gen 1 project uses)
 	charmap "参", $01, $a6
 	charmap "残", $01, $a7
-	charmap "惭", $01, $a8
+	charmap "唧", $01, $a8 ; CHS: Gen 1 (pokegoldjpn: 惭, which no Gen 1 project uses)
 	charmap "惨", $01, $a9
-	charmap "苍", $01, $aa
-	charmap "仓", $01, $ab
+	charmap "啁", $01, $aa ; CHS: Gen 1 (pokegoldjpn: 苍, which no Gen 1 project uses)
+	charmap "嘁", $01, $ab ; CHS: Gen 1 (pokegoldjpn: 仓, which no Gen 1 project uses)
 	charmap "藏", $01, $ac
 	charmap "操", $01, $ad
-	charmap "槽", $01, $ae
+	charmap "噎", $01, $ae ; CHS: Gen 1 (pokegoldjpn: 槽, which no Gen 1 project uses)
 	charmap "草", $01, $af
 	charmap "侧", $01, $b0
 	charmap "册", $01, $b1
 	charmap "测", $01, $b2
 	charmap "层", $01, $b3
 	charmap "插", $01, $b4
-	charmap "叉", $01, $b5
-	charmap "茶", $01, $b6
+	charmap "嚏", $01, $b5 ; CHS: Gen 1 (pokegoldjpn: 叉, which no Gen 1 project uses)
+	charmap "嚷", $01, $b6 ; CHS: Gen 1 (pokegoldjpn: 茶, which no Gen 1 project uses)
 	charmap "查", $01, $b7
 	charmap "察", $01, $b8
 	charmap "差", $01, $b9
@@ -175,21 +175,21 @@
 	charmap "尝", $01, $bd
 	charmap "常", $01, $be
 	charmap "长", $01, $bf
-	charmap "偿", $01, $c0
+	charmap "塘", $01, $c0 ; CHS: Gen 1 (pokegoldjpn: 偿, which no Gen 1 project uses)
 	charmap "厂", $01, $c1
 	charmap "畅", $01, $c2
 	charmap "唱", $01, $c3
 	charmap "超", $01, $c4
-	charmap "抄", $01, $c5
+	charmap "央", $01, $c5 ; CHS: Gen 1 (pokegoldjpn: 抄, which no Gen 1 project uses)
 	charmap "朝", $01, $c6
 	charmap "潮", $01, $c7
 	charmap "吵", $01, $c8
 	charmap "车", $01, $c9
-	charmap "扯", $01, $ca
+	charmap "契", $01, $ca ; CHS: Gen 1 (pokegoldjpn: 扯, which no Gen 1 project uses)
 	charmap "彻", $01, $cb
-	charmap "臣", $01, $cc
+	charmap "婚", $01, $cc ; CHS: Gen 1 (pokegoldjpn: 臣, which no Gen 1 project uses)
 	charmap "尘", $01, $cd
-	charmap "晨", $01, $ce
+	charmap "宇", $01, $ce ; CHS: Gen 1 (pokegoldjpn: 晨, which no Gen 1 project uses)
 	charmap "沉", $01, $cf
 	charmap "陈", $01, $d0
 	charmap "趁", $01, $d1
@@ -200,7 +200,7 @@
 	charmap "成", $01, $d6
 	charmap "乘", $01, $d7
 	charmap "程", $01, $d8
-	charmap "惩", $01, $d9
+	charmap "尸", $01, $d9 ; CHS: Gen 1 (pokegoldjpn: 惩, which no Gen 1 project uses)
 	charmap "诚", $01, $da
 	charmap "承", $01, $db
 	charmap "逞", $01, $dc
@@ -218,7 +218,7 @@
 	charmap "充", $01, $e8
 	charmap "冲", $01, $e9
 	charmap "虫", $01, $ea
-	charmap "崇", $01, $eb
+	charmap "幢", $01, $eb ; CHS: Gen 1 (pokegoldjpn: 崇, which no Gen 1 project uses)
 	charmap "抽", $01, $ec
 	charmap "筹", $01, $ed
 	charmap "仇", $01, $ee
@@ -236,23 +236,23 @@
 	charmap "传", $01, $fa
 	charmap "船", $01, $fb
 	charmap "喘", $01, $fc
-	charmap "窗", $02, $01
+	charmap "徊", $02, $01 ; CHS: Gen 1 (pokegoldjpn: 窗, which no Gen 1 project uses)
 	charmap "床", $02, $02
 	charmap "闯", $02, $03
 	charmap "创", $02, $04
 	charmap "吹", $02, $05
 	charmap "锤", $02, $06
 	charmap "垂", $02, $07
-	charmap "春", $02, $08
-	charmap "椿", $02, $09
+	charmap "徒", $02, $08 ; CHS: Gen 1 (pokegoldjpn: 春, which no Gen 1 project uses)
+	charmap "徘", $02, $09 ; CHS: Gen 1 (pokegoldjpn: 椿, which no Gen 1 project uses)
 	charmap "唇", $02, $0a
 	charmap "纯", $02, $0b
-	charmap "蠢", $02, $0c
-	charmap "戳", $02, $0d
+	charmap "惘", $02, $0c ; CHS: Gen 1 (pokegoldjpn: 蠢, which no Gen 1 project uses)
+	charmap "拐", $02, $0d ; CHS: Gen 1 (pokegoldjpn: 戳, which no Gen 1 project uses)
 	charmap "磁", $02, $0e
 	charmap "雌", $02, $0f
 	charmap "辞", $02, $10
-	charmap "词", $02, $11
+	charmap "拒", $02, $11 ; CHS: Gen 1 (pokegoldjpn: 词, which no Gen 1 project uses)
 	charmap "此", $02, $12
 	charmap "刺", $02, $13
 	charmap "赐", $02, $17
@@ -268,7 +268,7 @@
 	charmap "翠", $02, $21
 	charmap "存", $02, $22
 	charmap "寸", $02, $23
-	charmap "措", $02, $24
+	charmap "拔", $02, $24 ; CHS: Gen 1 (pokegoldjpn: 措, which no Gen 1 project uses)
 	charmap "错", $02, $25
 	charmap "搭", $02, $26
 	charmap "达", $02, $27
@@ -299,7 +299,7 @@
 	charmap "档", $02, $40
 	charmap "刀", $02, $41
 	charmap "捣", $02, $42
-	charmap "蹈", $02, $43
+	charmap "拽", $02, $43 ; CHS: Gen 1 (pokegoldjpn: 蹈, which no Gen 1 project uses)
 	charmap "倒", $02, $44
 	charmap "岛", $02, $45
 	charmap "祷", $02, $46
@@ -307,10 +307,10 @@
 	charmap "到", $02, $48
 	charmap "道", $02, $49
 	charmap "盗", $02, $4a
-	charmap "德", $02, $60
+	charmap "捆", $02, $60 ; CHS: Gen 1 (pokegoldjpn: 德, which no Gen 1 project uses)
 	charmap "得", $02, $61
 	charmap "的", $02, $62
-	charmap "蹬", $02, $63
+	charmap "掺", $02, $63 ; CHS: Gen 1 (pokegoldjpn: 蹬, which no Gen 1 project uses)
 	charmap "灯", $02, $64
 	charmap "登", $02, $65
 	charmap "等", $02, $66
@@ -324,21 +324,21 @@
 	charmap "地", $02, $6e
 	charmap "蒂", $02, $6f
 	charmap "第", $02, $70
-	charmap "帝", $02, $71
+	charmap "桌", $02, $71 ; CHS: Gen 1 (pokegoldjpn: 帝, which no Gen 1 project uses)
 	charmap "弟", $02, $72
-	charmap "递", $02, $73
+	charmap "泛", $02, $73 ; CHS: Gen 1 (pokegoldjpn: 递, which no Gen 1 project uses)
 	charmap "点", $02, $74
-	charmap "典", $02, $75
+	charmap "洲", $02, $75 ; CHS: Gen 1 (pokegoldjpn: 典, which no Gen 1 project uses)
 	charmap "电", $02, $76
 	charmap "店", $02, $77
-	charmap "雕", $02, $78
+	charmap "济", $02, $78 ; CHS: Gen 1 (pokegoldjpn: 雕, which no Gen 1 project uses)
 	charmap "掉", $02, $79
 	charmap "吊", $02, $7a
 	charmap "钓", $02, $7b
 	charmap "调", $02, $7c
-	charmap "爹", $02, $7d
+	charmap "淤", $02, $7d ; CHS: Gen 1 (pokegoldjpn: 爹, which no Gen 1 project uses)
 	charmap "蝶", $02, $7e
-	charmap "叠", $02, $7f
+	charmap "淬", $02, $7f ; CHS: Gen 1 (pokegoldjpn: 叠, which no Gen 1 project uses)
 	charmap "丁", $02, $80
 	charmap "盯", $02, $81
 	charmap "顶", $02, $82
@@ -363,7 +363,7 @@
 	charmap "肚", $02, $95
 	charmap "度", $02, $96
 	charmap "渡", $02, $97
-	charmap "妒", $02, $98
+	charmap "牲", $02, $98 ; CHS: Gen 1 (pokegoldjpn: 妒, which no Gen 1 project uses)
 	charmap "端", $02, $99
 	charmap "短", $02, $9a
 	charmap "锻", $02, $9b
@@ -374,9 +374,9 @@
 	charmap "队", $02, $a0
 	charmap "对", $02, $a1
 	charmap "吨", $02, $a2
-	charmap "蹲", $02, $a3
+	charmap "牺", $02, $a3 ; CHS: Gen 1 (pokegoldjpn: 蹲, which no Gen 1 project uses)
 	charmap "敦", $02, $a4
-	charmap "顿", $02, $a5
+	charmap "狈", $02, $a5 ; CHS: Gen 1 (pokegoldjpn: 顿, which no Gen 1 project uses)
 	charmap "哆", $02, $a6
 	charmap "多", $02, $a7
 	charmap "夺", $02, $a8
@@ -395,10 +395,10 @@
 	charmap "饵", $02, $b5
 	charmap "二", $02, $b6
 	charmap "发", $02, $b7
-	charmap "罚", $02, $b8
-	charmap "乏", $02, $b9
+	charmap "狭", $02, $b8 ; CHS: Gen 1 (pokegoldjpn: 罚, which no Gen 1 project uses)
+	charmap "狼", $02, $b9 ; CHS: Gen 1 (pokegoldjpn: 乏, which no Gen 1 project uses)
 	charmap "法", $02, $ba
-	charmap "帆", $02, $bb
+	charmap "珀", $02, $bb ; CHS: Gen 1 (pokegoldjpn: 帆, which no Gen 1 project uses)
 	charmap "番", $02, $bc
 	charmap "翻", $02, $bd
 	charmap "繁", $02, $be
@@ -423,7 +423,7 @@
 	charmap "费", $02, $d1
 	charmap "分", $02, $d2
 	charmap "坟", $02, $d3
-	charmap "焚", $02, $d4
+	charmap "琥", $02, $d4 ; CHS: Gen 1 (pokegoldjpn: 焚, which no Gen 1 project uses)
 	charmap "粉", $02, $d5
 	charmap "奋", $02, $d6
 	charmap "份", $02, $d7
@@ -431,25 +431,25 @@
 	charmap "丰", $02, $d9
 	charmap "封", $02, $da
 	charmap "蜂", $02, $db
-	charmap "峰", $02, $dc
+	charmap "瓜", $02, $dc ; CHS: Gen 1 (pokegoldjpn: 峰, which no Gen 1 project uses)
 	charmap "锋", $02, $dd
 	charmap "风", $02, $de
-	charmap "逢", $02, $df
+	charmap "疯", $02, $df ; CHS: Gen 1 (pokegoldjpn: 逢, which no Gen 1 project uses)
 	charmap "奉", $02, $e0
-	charmap "凤", $02, $e1
+	charmap "省", $02, $e1 ; CHS: Gen 1 (pokegoldjpn: 凤, which no Gen 1 project uses)
 	charmap "佛", $02, $e2
 	charmap "否", $02, $e3
 	charmap "夫", $02, $e4
 	charmap "肤", $02, $e5
-	charmap "孵", $02, $e6
+	charmap "眺", $02, $e6 ; CHS: Gen 1 (pokegoldjpn: 孵, which no Gen 1 project uses)
 	charmap "幅", $02, $e7
 	charmap "符", $02, $e8
 	charmap "伏", $02, $e9
 	charmap "服", $02, $ea
 	charmap "浮", $02, $eb
 	charmap "福", $02, $ec
-	charmap "辅", $02, $ed
-	charmap "赴", $02, $ee
+	charmap "瞅", $02, $ed ; CHS: Gen 1 (pokegoldjpn: 辅, which no Gen 1 project uses)
+	charmap "瞰", $02, $ee ; CHS: Gen 1 (pokegoldjpn: 赴, which no Gen 1 project uses)
 	charmap "副", $02, $ef
 	charmap "覆", $02, $f0
 	charmap "复", $02, $f1
@@ -460,9 +460,9 @@
 	charmap "负", $02, $f6
 	charmap "富", $02, $f7
 	charmap "附", $02, $f8
-	charmap "妇", $02, $f9
-	charmap "缚", $02, $fa
-	charmap "噶", $02, $fb
+	charmap "祭", $02, $f9 ; CHS: Gen 1 (pokegoldjpn: 妇, which no Gen 1 project uses)
+	charmap "祸", $02, $fa ; CHS: Gen 1 (pokegoldjpn: 缚, which no Gen 1 project uses)
+	charmap "窜", $02, $fb ; CHS: Gen 1 (pokegoldjpn: 噶, which no Gen 1 project uses)
 	charmap "嘎", $02, $fc
 	charmap "该", $03, $01
 	charmap "改", $03, $02
@@ -478,7 +478,7 @@
 	charmap "钢", $03, $0c
 	charmap "港", $03, $0d
 	charmap "高", $03, $0e
-	charmap "羔", $03, $0f
+	charmap "策", $03, $0f ; CHS: Gen 1 (pokegoldjpn: 羔, which no Gen 1 project uses)
 	charmap "糕", $03, $10
 	charmap "搞", $03, $11
 	charmap "告", $03, $12
@@ -492,10 +492,10 @@
 	charmap "给", $03, $1d
 	charmap "根", $03, $1e
 	charmap "跟", $03, $1f
-	charmap "耕", $03, $20
+	charmap "绰", $03, $20 ; CHS: Gen 1 (pokegoldjpn: 耕, which no Gen 1 project uses)
 	charmap "更", $03, $21
 	charmap "耿", $03, $22
-	charmap "梗", $03, $23
+	charmap "绸", $03, $23 ; CHS: Gen 1 (pokegoldjpn: 梗, which no Gen 1 project uses)
 	charmap "工", $03, $24
 	charmap "攻", $03, $25
 	charmap "功", $03, $26
@@ -505,9 +505,9 @@
 	charmap "宫", $03, $2a
 	charmap "共", $03, $2b
 	charmap "钩", $03, $2c
-	charmap "苟", $03, $2d
+	charmap "缝", $03, $2d ; CHS: Gen 1 (pokegoldjpn: 苟, which no Gen 1 project uses)
 	charmap "狗", $03, $2e
-	charmap "垢", $03, $2f
+	charmap "缪", $03, $2f ; CHS: Gen 1 (pokegoldjpn: 垢, which no Gen 1 project uses)
 	charmap "构", $03, $30
 	charmap "购", $03, $31
 	charmap "够", $03, $32
@@ -515,11 +515,11 @@
 	charmap "咕", $03, $34
 	charmap "估", $03, $35
 	charmap "孤", $03, $36
-	charmap "姑", $03, $37
+	charmap "罪", $03, $37 ; CHS: Gen 1 (pokegoldjpn: 姑, which no Gen 1 project uses)
 	charmap "鼓", $03, $38
 	charmap "古", $03, $39
 	charmap "骨", $03, $3a
-	charmap "谷", $03, $3b
+	charmap "肥", $03, $3b ; CHS: Gen 1 (pokegoldjpn: 谷, which no Gen 1 project uses)
 	charmap "股", $03, $3c
 	charmap "故", $03, $3d
 	charmap "顾", $03, $3e
@@ -532,7 +532,7 @@
 	charmap "观", $03, $45
 	charmap "管", $03, $46
 	charmap "馆", $03, $47
-	charmap "罐", $03, $48
+	charmap "肩", $03, $48 ; CHS: Gen 1 (pokegoldjpn: 罐, which no Gen 1 project uses)
 	charmap "惯", $03, $49
 	charmap "贯", $03, $4a
 	charmap "光", $03, $60
@@ -544,8 +544,8 @@
 	charmap "龟", $03, $66
 	charmap "闺", $03, $67
 	charmap "鬼", $03, $68
-	charmap "诡", $03, $69
-	charmap "桂", $03, $6a
+	charmap "胁", $03, $69 ; CHS: Gen 1 (pokegoldjpn: 诡, which no Gen 1 project uses)
+	charmap "莹", $03, $6a ; CHS: Gen 1 (pokegoldjpn: 桂, which no Gen 1 project uses)
 	charmap "柜", $03, $6b
 	charmap "跪", $03, $6c
 	charmap "贵", $03, $6d
@@ -558,14 +558,14 @@
 	charmap "孩", $03, $74
 	charmap "海", $03, $75
 	charmap "害", $03, $76
-	charmap "骇", $03, $77
+	charmap "蔚", $03, $77 ; CHS: Gen 1 (pokegoldjpn: 骇, which no Gen 1 project uses)
 	charmap "含", $03, $78
 	charmap "寒", $03, $79
 	charmap "喊", $03, $7a
 	charmap "翰", $03, $7b
-	charmap "撼", $03, $7c
-	charmap "捍", $03, $7d
-	charmap "旱", $03, $7e
+	charmap "蛮", $03, $7c ; CHS: Gen 1 (pokegoldjpn: 撼, which no Gen 1 project uses)
+	charmap "街", $03, $7d ; CHS: Gen 1 (pokegoldjpn: 捍, which no Gen 1 project uses)
+	charmap "览", $03, $7e ; CHS: Gen 1 (pokegoldjpn: 旱, which no Gen 1 project uses)
 	charmap "憾", $03, $7f
 	charmap "汗", $03, $80
 	charmap "汉", $03, $81
@@ -574,14 +574,14 @@
 	charmap "豪", $03, $84
 	charmap "毫", $03, $85
 	charmap "好", $03, $86
-	charmap "耗", $03, $87
+	charmap "订", $03, $87 ; CHS: Gen 1 (pokegoldjpn: 耗, which no Gen 1 project uses)
 	charmap "号", $03, $88
 	charmap "浩", $03, $89
 	charmap "呵", $03, $8a
 	charmap "喝", $03, $8b
-	charmap "荷", $03, $8c
+	charmap "讯", $03, $8c ; CHS: Gen 1 (pokegoldjpn: 荷, which no Gen 1 project uses)
 	charmap "核", $03, $8d
-	charmap "禾", $03, $8e
+	charmap "诲", $03, $8e ; CHS: Gen 1 (pokegoldjpn: 禾, which no Gen 1 project uses)
 	charmap "和", $03, $8f
 	charmap "何", $03, $90
 	charmap "合", $03, $91
@@ -591,14 +591,14 @@
 	charmap "贺", $03, $95
 	charmap "嘿", $03, $96
 	charmap "黑", $03, $97
-	charmap "痕", $03, $98
+	charmap "豁", $03, $98 ; CHS: Gen 1 (pokegoldjpn: 痕, which no Gen 1 project uses)
 	charmap "很", $03, $99
 	charmap "狠", $03, $9a
 	charmap "恨", $03, $9b
 	charmap "哼", $03, $9c
 	charmap "衡", $03, $9d
 	charmap "恒", $03, $9e
-	charmap "轰", $03, $9f
+	charmap "豆", $03, $9f ; CHS: Gen 1 (pokegoldjpn: 轰, which no Gen 1 project uses)
 	charmap "虹", $03, $a0
 	charmap "宏", $03, $a1
 	charmap "弘", $03, $a2
@@ -612,17 +612,17 @@
 	charmap "乎", $03, $aa
 	charmap "忽", $03, $ab
 	charmap "瑚", $03, $ac
-	charmap "壶", $03, $ad
+	charmap "贪", $03, $ad ; CHS: Gen 1 (pokegoldjpn: 壶, which no Gen 1 project uses)
 	charmap "胡", $03, $ae
 	charmap "糊", $03, $af
 	charmap "湖", $03, $b0
 	charmap "虎", $03, $b1
-	charmap "唬", $03, $b2
+	charmap "跤", $03, $b2 ; CHS: Gen 1 (pokegoldjpn: 唬, which no Gen 1 project uses)
 	charmap "护", $03, $b3
 	charmap "互", $03, $b4
 	charmap "户", $03, $b5
 	charmap "花", $03, $b6
-	charmap "哗", $03, $b7
+	charmap "轨", $03, $b7 ; CHS: Gen 1 (pokegoldjpn: 哗, which no Gen 1 project uses)
 	charmap "华", $03, $b8
 	charmap "滑", $03, $b9
 	charmap "画", $03, $ba
@@ -636,13 +636,13 @@
 	charmap "还", $03, $c2
 	charmap "缓", $03, $c3
 	charmap "换", $03, $c4
-	charmap "患", $03, $c5
+	charmap "辈", $03, $c5 ; CHS: Gen 1 (pokegoldjpn: 患, which no Gen 1 project uses)
 	charmap "唤", $03, $c6
 	charmap "幻", $03, $c7
 	charmap "慌", $03, $c8
 	charmap "黄", $03, $c9
-	charmap "皇", $03, $ca
-	charmap "惶", $03, $cb
+	charmap "辟", $03, $ca ; CHS: Gen 1 (pokegoldjpn: 皇, which no Gen 1 project uses)
+	charmap "逝", $03, $cb ; CHS: Gen 1 (pokegoldjpn: 惶, which no Gen 1 project uses)
 	charmap "煌", $03, $cc
 	charmap "晃", $03, $cd
 	charmap "灰", $03, $ce
@@ -653,12 +653,12 @@
 	charmap "回", $03, $d3
 	charmap "毁", $03, $d4
 	charmap "悔", $03, $d5
-	charmap "慧", $03, $d6
+	charmap "逮", $03, $d6 ; CHS: Gen 1 (pokegoldjpn: 慧, which no Gen 1 project uses)
 	charmap "惠", $03, $d7
-	charmap "晦", $03, $d8
+	charmap "遣", $03, $d8 ; CHS: Gen 1 (pokegoldjpn: 晦, which no Gen 1 project uses)
 	charmap "会", $03, $d9
-	charmap "汇", $03, $da
-	charmap "绘", $03, $db
+	charmap "邀", $03, $da ; CHS: Gen 1 (pokegoldjpn: 汇, which no Gen 1 project uses)
+	charmap "邃", $03, $db ; CHS: Gen 1 (pokegoldjpn: 绘, which no Gen 1 project uses)
 	charmap "昏", $03, $dc
 	charmap "魂", $03, $dd
 	charmap "浑", $03, $de
@@ -685,13 +685,13 @@
 	charmap "急", $03, $f3
 	charmap "疾", $03, $f4
 	charmap "即", $03, $f5
-	charmap "嫉", $03, $f6
+	charmap "鄙", $03, $f6 ; CHS: Gen 1 (pokegoldjpn: 嫉, which no Gen 1 project uses)
 	charmap "级", $03, $f7
-	charmap "挤", $03, $f8
+	charmap "酥", $03, $f8 ; CHS: Gen 1 (pokegoldjpn: 挤, which no Gen 1 project uses)
 	charmap "几", $03, $f9
 	charmap "己", $03, $fa
 	charmap "技", $03, $fb
-	charmap "季", $03, $fc
+	charmap "酬", $03, $fc ; CHS: Gen 1 (pokegoldjpn: 季, which no Gen 1 project uses)
 	charmap "剂", $04, $01
 	charmap "寄", $04, $02
 	charmap "寂", $04, $03
@@ -711,12 +711,12 @@
 	charmap "假", $04, $11
 	charmap "价", $04, $12
 	charmap "架", $04, $13
-	charmap "监", $04, $17
+	charmap "钮", $04, $17 ; CHS: Gen 1 (pokegoldjpn: 监, which no Gen 1 project uses)
 	charmap "坚", $04, $18
 	charmap "尖", $04, $19
 	charmap "间", $04, $1a
 	charmap "兼", $04, $1b
-	charmap "艰", $04, $1c
+	charmap "院", $04, $1c ; CHS: Gen 1 (pokegoldjpn: 艰, which no Gen 1 project uses)
 	charmap "检", $04, $1d
 	charmap "捡", $04, $1e
 	charmap "简", $04, $1f
@@ -724,7 +724,7 @@
 	charmap "减", $04, $21
 	charmap "荐", $04, $22
 	charmap "鉴", $04, $23
-	charmap "践", $04, $24
+	charmap "饥", $04, $24 ; CHS: Gen 1 (pokegoldjpn: 践, which no Gen 1 project uses)
 	charmap "见", $04, $25
 	charmap "键", $04, $26
 	charmap "箭", $04, $27
@@ -736,38 +736,38 @@
 	charmap "建", $04, $2d
 	charmap "将", $04, $2e
 	charmap "浆", $04, $2f
-	charmap "江", $04, $30
+	charmap "驶", $04, $30 ; CHS: Gen 1 (pokegoldjpn: 江, which no Gen 1 project uses)
 	charmap "奖", $04, $31
 	charmap "讲", $04, $32
-	charmap "匠", $04, $33
+	charmap "驾", $04, $33 ; CHS: Gen 1 (pokegoldjpn: 匠, which no Gen 1 project uses)
 	charmap "降", $04, $34
-	charmap "椒", $04, $35
+	charmap "骚", $04, $35 ; CHS: Gen 1 (pokegoldjpn: 椒, which no Gen 1 project uses)
 	charmap "焦", $04, $36
-	charmap "胶", $04, $37
+	charmap "黝", $04, $37 ; CHS: Gen 1 (pokegoldjpn: 胶, which no Gen 1 project uses)
 	charmap "交", $04, $38
-	charmap "浇", $04, $39
-	charmap "娇", $04, $3a
+	charmap "呸", $04, $39 ; CHS: Gen 1 (pokegoldjpn: 浇, which no Gen 1 project uses)
+	charmap "嗖", $04, $3a ; CHS: Gen 1 (pokegoldjpn: 娇, which no Gen 1 project uses)
 	charmap "嚼", $04, $3b
-	charmap "搅", $04, $3c
-	charmap "侥", $04, $3d
+	charmap "宠", $04, $3c ; CHS: Gen 1 (pokegoldjpn: 搅, which no Gen 1 project uses)
+	charmap "惕", $04, $3d ; CHS: Gen 1 (pokegoldjpn: 侥, which no Gen 1 project uses)
 	charmap "脚", $04, $3e
 	charmap "角", $04, $3f
 	charmap "教", $04, $40
 	charmap "较", $04, $41
 	charmap "叫", $04, $42
-	charmap "揭", $04, $43
+	charmap "慈", $04, $43 ; CHS: Gen 1 (pokegoldjpn: 揭, which no Gen 1 project uses)
 	charmap "接", $04, $44
 	charmap "劫", $04, $45
 	charmap "节", $04, $46
 	charmap "桔", $04, $47
 	charmap "杰", $04, $48
 	charmap "捷", $04, $49
-	charmap "竭", $04, $4a
-	charmap "洁", $04, $60
+	charmap "撤", $04, $4a ; CHS: Gen 1 (pokegoldjpn: 竭, which no Gen 1 project uses)
+	charmap "权", $04, $60 ; CHS: Gen 1 (pokegoldjpn: 洁, which no Gen 1 project uses)
 	charmap "结", $04, $61
 	charmap "解", $04, $62
 	charmap "姐", $04, $63
-	charmap "戒", $04, $64
+	charmap "煎", $04, $64 ; CHS: Gen 1 (pokegoldjpn: 戒, which no Gen 1 project uses)
 	charmap "界", $04, $65
 	charmap "借", $04, $66
 	charmap "介", $04, $67
@@ -779,7 +779,7 @@
 	charmap "进", $04, $6d
 	charmap "禁", $04, $6e
 	charmap "近", $04, $6f
-	charmap "浸", $04, $70
+	charmap "盐", $04, $70 ; CHS: Gen 1 (pokegoldjpn: 浸, which no Gen 1 project uses)
 	charmap "尽", $04, $71
 	charmap "劲", $04, $72
 	charmap "睛", $04, $73
@@ -788,14 +788,14 @@
 	charmap "惊", $04, $76
 	charmap "精", $04, $77
 	charmap "经", $04, $78
-	charmap "井", $04, $79
+	charmap "窣", $04, $79 ; CHS: Gen 1 (pokegoldjpn: 井, which no Gen 1 project uses)
 	charmap "警", $04, $7a
 	charmap "景", $04, $7b
 	charmap "静", $04, $7c
 	charmap "敬", $04, $7d
 	charmap "镜", $04, $7e
 	charmap "径", $04, $7f
-	charmap "靖", $04, $80
+	charmap "窥", $04, $80 ; CHS: Gen 1 (pokegoldjpn: 靖, which no Gen 1 project uses)
 	charmap "竟", $04, $81
 	charmap "竞", $04, $82
 	charmap "净", $04, $83
@@ -808,7 +808,7 @@
 	charmap "居", $04, $8a
 	charmap "菊", $04, $8b
 	charmap "局", $04, $8c
-	charmap "矩", $04, $8d
+	charmap "窸", $04, $8d ; CHS: Gen 1 (pokegoldjpn: 矩, which no Gen 1 project uses)
 	charmap "举", $04, $8e
 	charmap "聚", $04, $8f
 	charmap "据", $04, $90
@@ -820,7 +820,7 @@
 	charmap "句", $04, $96
 	charmap "惧", $04, $97
 	charmap "剧", $04, $98
-	charmap "娟", $04, $99
+	charmap "菲", $04, $99 ; CHS: Gen 1 (pokegoldjpn: 娟, which no Gen 1 project uses)
 	charmap "卷", $04, $9a
 	charmap "掘", $04, $9b
 	charmap "觉", $04, $9c
@@ -830,8 +830,8 @@
 	charmap "均", $04, $a0
 	charmap "军", $04, $a1
 	charmap "君", $04, $a2
-	charmap "峻", $04, $a3
-	charmap "俊", $04, $a4
+	charmap "伞", $04, $a3 ; CHS: Gen 1 (pokegoldjpn: 峻, which no Gen 1 project uses)
+	charmap "凌", $04, $a4 ; CHS: Gen 1 (pokegoldjpn: 俊, which no Gen 1 project uses)
 	charmap "卡", $04, $a5
 	charmap "开", $04, $a6
 	charmap "凯", $04, $a7
@@ -843,8 +843,8 @@
 	charmap "抗", $04, $ad
 	charmap "考", $04, $ae
 	charmap "靠", $04, $af
-	charmap "苛", $04, $b0
-	charmap "棵", $04, $b1
+	charmap "厥", $04, $b0 ; CHS: Gen 1 (pokegoldjpn: 苛, which no Gen 1 project uses)
+	charmap "弭", $04, $b1 ; CHS: Gen 1 (pokegoldjpn: 棵, which no Gen 1 project uses)
 	charmap "颗", $04, $b2
 	charmap "科", $04, $b3
 	charmap "壳", $04, $b4
@@ -856,34 +856,34 @@
 	charmap "客", $04, $ba
 	charmap "课", $04, $bb
 	charmap "肯", $04, $bc
-	charmap "坑", $04, $bd
+	charmap "扇", $04, $bd ; CHS: Gen 1 (pokegoldjpn: 坑, which no Gen 1 project uses)
 	charmap "空", $04, $be
 	charmap "恐", $04, $bf
 	charmap "控", $04, $c0
 	charmap "口", $04, $c1
-	charmap "扣", $04, $c2
+	charmap "捅", $04, $c2 ; CHS: Gen 1 (pokegoldjpn: 扣, which no Gen 1 project uses)
 	charmap "枯", $04, $c3
 	charmap "哭", $04, $c4
 	charmap "窟", $04, $c5
 	charmap "苦", $04, $c6
 	charmap "酷", $04, $c7
-	charmap "库", $04, $c8
+	charmap "斤", $04, $c8 ; CHS: Gen 1 (pokegoldjpn: 库, which no Gen 1 project uses)
 	charmap "裤", $04, $c9
 	charmap "夸", $04, $ca
-	charmap "胯", $04, $cb
+	charmap "曳", $04, $cb ; CHS: Gen 1 (pokegoldjpn: 胯, which no Gen 1 project uses)
 	charmap "块", $04, $cc
 	charmap "快", $04, $cd
-	charmap "宽", $04, $ce
+	charmap "涯", $04, $ce ; CHS: Gen 1 (pokegoldjpn: 宽, which no Gen 1 project uses)
 	charmap "款", $04, $cf
 	charmap "狂", $04, $d0
-	charmap "框", $04, $d1
-	charmap "旷", $04, $d2
+	charmap "灿", $04, $d1 ; CHS: Gen 1 (pokegoldjpn: 框, which no Gen 1 project uses)
+	charmap "熄", $04, $d2 ; CHS: Gen 1 (pokegoldjpn: 旷, which no Gen 1 project uses)
 	charmap "况", $04, $d3
 	charmap "亏", $04, $d4
 	charmap "盔", $04, $d5
-	charmap "葵", $04, $d6
+	charmap "砸", $04, $d6 ; CHS: Gen 1 (pokegoldjpn: 葵, which no Gen 1 project uses)
 	charmap "愧", $04, $d7
-	charmap "溃", $04, $d8
+	charmap "私", $04, $d8 ; CHS: Gen 1 (pokegoldjpn: 溃, which no Gen 1 project uses)
 	charmap "昆", $04, $d9
 	charmap "困", $04, $da
 	charmap "括", $04, $db
@@ -892,7 +892,7 @@
 	charmap "垃", $04, $de
 	charmap "拉", $04, $df
 	charmap "喇", $04, $e0
-	charmap "辣", $04, $e1
+	charmap "秒", $04, $e1 ; CHS: Gen 1 (pokegoldjpn: 辣, which no Gen 1 project uses)
 	charmap "啦", $04, $e2
 	charmap "来", $04, $e3
 	charmap "赖", $04, $e4
@@ -902,24 +902,24 @@
 	charmap "兰", $04, $e8
 	charmap "懒", $04, $e9
 	charmap "烂", $04, $ea
-	charmap "琅", $04, $eb
+	charmap "窝", $04, $eb ; CHS: Gen 1 (pokegoldjpn: 琅, which no Gen 1 project uses)
 	charmap "郎", $04, $ec
 	charmap "朗", $04, $ed
 	charmap "浪", $04, $ee
 	charmap "劳", $04, $ef
 	charmap "老", $04, $f0
-	charmap "佬", $04, $f1
+	charmap "粹", $04, $f1 ; CHS: Gen 1 (pokegoldjpn: 佬, which no Gen 1 project uses)
 	charmap "乐", $04, $f2
 	charmap "雷", $04, $f3
-	charmap "蕾", $04, $f4
+	charmap "茄", $04, $f4 ; CHS: Gen 1 (pokegoldjpn: 蕾, which no Gen 1 project uses)
 	charmap "累", $04, $f5
-	charmap "垒", $04, $f6
-	charmap "擂", $04, $f7
+	charmap "蕊", $04, $f6 ; CHS: Gen 1 (pokegoldjpn: 垒, which no Gen 1 project uses)
+	charmap "藉", $04, $f7 ; CHS: Gen 1 (pokegoldjpn: 擂, which no Gen 1 project uses)
 	charmap "类", $04, $f8
 	charmap "棱", $04, $f9
 	charmap "冷", $04, $fa
 	charmap "厘", $04, $fb
-	charmap "梨", $04, $fc
+	charmap "蚀", $04, $fc ; CHS: Gen 1 (pokegoldjpn: 梨, which no Gen 1 project uses)
 	charmap "离", $14, $01
 	charmap "理", $14, $02
 	charmap "李", $14, $03
@@ -927,7 +927,7 @@
 	charmap "鲤", $14, $05
 	charmap "礼", $14, $06
 	charmap "莉", $14, $07
-	charmap "栗", $14, $08
+	charmap "蜇", $14, $08 ; CHS: Gen 1 (pokegoldjpn: 栗, which no Gen 1 project uses)
 	charmap "丽", $14, $09
 	charmap "厉", $14, $0a
 	charmap "励", $14, $0b
@@ -936,21 +936,21 @@
 	charmap "例", $14, $0e
 	charmap "立", $14, $0f
 	charmap "力", $14, $10
-	charmap "璃", $14, $11
+	charmap "谬", $14, $11 ; CHS: Gen 1 (pokegoldjpn: 璃, which no Gen 1 project uses)
 	charmap "哩", $14, $12
 	charmap "联", $14, $13
 	charmap "莲", $14, $17
 	charmap "连", $14, $18
 	charmap "镰", $14, $19
-	charmap "廉", $14, $1a
+	charmap "揉", $14, $1a ; CHS: Gen 1 (pokegoldjpn: 廉, which no Gen 1 project uses)
 	charmap "怜", $14, $1b
-	charmap "帘", $14, $1c
+	charmap "伶", $14, $1c ; CHS: Gen 1 (pokegoldjpn: 帘, which no Gen 1 project uses)
 	charmap "脸", $14, $1d
-	charmap "恋", $14, $1e
+	charmap "俐", $14, $1e ; CHS: Gen 1 (pokegoldjpn: 恋, which no Gen 1 project uses)
 	charmap "炼", $14, $1f
 	charmap "练", $14, $20
-	charmap "凉", $14, $21
-	charmap "良", $14, $22
+	charmap "俘", $14, $21 ; CHS: Gen 1 (pokegoldjpn: 凉, which no Gen 1 project uses)
+	charmap "吮", $14, $22 ; CHS: Gen 1 (pokegoldjpn: 良, which no Gen 1 project uses)
 	charmap "两", $14, $23
 	charmap "辆", $14, $24
 	charmap "量", $14, $25
@@ -958,32 +958,32 @@
 	charmap "谅", $14, $27
 	charmap "聊", $14, $28
 	charmap "疗", $14, $29
-	charmap "辽", $14, $2a
+	charmap "咙", $14, $2a ; CHS: Gen 1 (pokegoldjpn: 辽, which no Gen 1 project uses)
 	charmap "了", $14, $2b
 	charmap "料", $14, $2c
 	charmap "列", $14, $2d
 	charmap "裂", $14, $2e
 	charmap "烈", $14, $2f
 	charmap "猎", $14, $30
-	charmap "琳", $14, $31
+	charmap "喉", $14, $31 ; CHS: Gen 1 (pokegoldjpn: 琳, which no Gen 1 project uses)
 	charmap "林", $14, $32
 	charmap "临", $14, $33
-	charmap "邻", $14, $34
+	charmap "弥", $14, $34 ; CHS: Gen 1 (pokegoldjpn: 邻, which no Gen 1 project uses)
 	charmap "鳞", $14, $35
 	charmap "菱", $14, $36
 	charmap "零", $14, $37
 	charmap "龄", $14, $38
-	charmap "铃", $14, $39
+	charmap "惬", $14, $39 ; CHS: Gen 1 (pokegoldjpn: 铃, which no Gen 1 project uses)
 	charmap "灵", $14, $3a
-	charmap "陵", $14, $3b
-	charmap "岭", $14, $3c
+	charmap "掠", $14, $3b ; CHS: Gen 1 (pokegoldjpn: 陵, which no Gen 1 project uses)
+	charmap "淋", $14, $3c ; CHS: Gen 1 (pokegoldjpn: 岭, which no Gen 1 project uses)
 	charmap "领", $14, $3d
 	charmap "另", $14, $3e
 	charmap "令", $14, $3f
 	charmap "溜", $14, $40
 	charmap "留", $14, $41
 	charmap "流", $14, $42
-	charmap "柳", $14, $43
+	charmap "硕", $14, $43 ; CHS: Gen 1 (pokegoldjpn: 柳, which no Gen 1 project uses)
 	charmap "六", $14, $44
 	charmap "龙", $14, $45
 	charmap "笼", $14, $46
@@ -992,7 +992,7 @@
 	charmap "鲁", $14, $49
 	charmap "露", $14, $4a
 	charmap "路", $14, $60
-	charmap "鹿", $14, $61
+	charmap "磷", $14, $61 ; CHS: Gen 1 (pokegoldjpn: 鹿, which no Gen 1 project uses)
 	charmap "录", $14, $62
 	charmap "陆", $14, $63
 	charmap "旅", $14, $64
@@ -1003,12 +1003,12 @@
 	charmap "乱", $14, $69
 	charmap "略", $14, $6a
 	charmap "轮", $14, $6b
-	charmap "沦", $14, $6c
+	charmap "肢", $14, $6c ; CHS: Gen 1 (pokegoldjpn: 沦, which no Gen 1 project uses)
 	charmap "论", $14, $6d
 	charmap "罗", $14, $6e
-	charmap "逻", $14, $6f
+	charmap "藻", $14, $6f ; CHS: Gen 1 (pokegoldjpn: 逻, which no Gen 1 project uses)
 	charmap "落", $14, $70
-	charmap "洛", $14, $71
+	charmap "氧", $14, $71 ; CHS: Gen 1 (pokegoldjpn: 洛, which no Gen 1 project uses)
 	charmap "妈", $14, $72
 	charmap "麻", $14, $73
 	charmap "玛", $14, $74
@@ -1019,30 +1019,30 @@
 	charmap "吗", $14, $79
 	charmap "埋", $14, $7a
 	charmap "买", $14, $7b
-	charmap "麦", $14, $7c
+	charmap "瞻", $14, $7c ; CHS: Gen 1 (pokegoldjpn: 麦, which no Gen 1 project uses)
 	charmap "卖", $14, $7d
-	charmap "迈", $14, $7e
-	charmap "馒", $14, $7f
+	charmap "跌", $14, $7e ; CHS: Gen 1 (pokegoldjpn: 迈, which no Gen 1 project uses)
+	charmap "囤", $14, $7f ; CHS: Gen 1 (pokegoldjpn: 馒, which no Gen 1 project uses)
 	charmap "满", $14, $80
 	charmap "蔓", $14, $81
 	charmap "慢", $14, $82
 	charmap "漫", $14, $83
 	charmap "芒", $14, $84
-	charmap "茫", $14, $85
+	charmap "垠", $14, $85 ; CHS: Gen 1 (pokegoldjpn: 茫, which no Gen 1 project uses)
 	charmap "忙", $14, $86
-	charmap "莽", $14, $87
+	charmap "悍", $14, $87 ; CHS: Gen 1 (pokegoldjpn: 莽, which no Gen 1 project uses)
 	charmap "猫", $14, $88
 	charmap "毛", $14, $89
 	charmap "茂", $14, $8a
 	charmap "冒", $14, $8b
 	charmap "貌", $14, $8c
-	charmap "贸", $14, $8d
+	charmap "描", $14, $8d ; CHS: Gen 1 (pokegoldjpn: 贸, which no Gen 1 project uses)
 	charmap "么", $14, $8e
 	charmap "枚", $14, $8f
-	charmap "梅", $14, $90
+	charmap "洼", $14, $90 ; CHS: Gen 1 (pokegoldjpn: 梅, which no Gen 1 project uses)
 	charmap "霉", $14, $91
 	charmap "没", $14, $92
-	charmap "眉", $14, $93
+	charmap "炒", $14, $93 ; CHS: Gen 1 (pokegoldjpn: 眉, which no Gen 1 project uses)
 	charmap "每", $14, $94
 	charmap "美", $14, $95
 	charmap "寐", $14, $96
@@ -1050,24 +1050,24 @@
 	charmap "门", $14, $98
 	charmap "闷", $14, $99
 	charmap "们", $14, $9a
-	charmap "萌", $14, $9b
-	charmap "蒙", $14, $9c
+	charmap "窒", $14, $9b ; CHS: Gen 1 (pokegoldjpn: 萌, which no Gen 1 project uses)
+	charmap "蒜", $14, $9c ; CHS: Gen 1 (pokegoldjpn: 蒙, which no Gen 1 project uses)
 	charmap "盟", $14, $9d
 	charmap "猛", $14, $9e
 	charmap "梦", $14, $9f
-	charmap "靡", $14, $a0
+	charmap "迥", $14, $a0 ; CHS: Gen 1 (pokegoldjpn: 靡, which no Gen 1 project uses)
 	charmap "迷", $14, $a1
 	charmap "谜", $14, $a2
 	charmap "米", $14, $a3
 	charmap "秘", $14, $a4
 	charmap "蜜", $14, $a5
 	charmap "密", $14, $a6
-	charmap "棉", $14, $a7
+	charmap "述", $14, $a7 ; CHS: Gen 1 (pokegoldjpn: 棉, which no Gen 1 project uses)
 	charmap "眠", $14, $a8
 	charmap "免", $14, $a9
-	charmap "勉", $14, $aa
+	charmap "霆", $14, $aa ; CHS: Gen 1 (pokegoldjpn: 勉, which no Gen 1 project uses)
 	charmap "面", $14, $ab
-	charmap "苗", $14, $ac
+	charmap "鸡", $14, $ac ; CHS: Gen 1 (pokegoldjpn: 苗, which no Gen 1 project uses)
 	charmap "瞄", $14, $ad
 	charmap "渺", $14, $ae
 	charmap "妙", $14, $af
@@ -2446,168 +2446,13 @@
 	charmap "韩", $22, $b4
 	charmap "截", $22, $b5
 	charmap "跨", $22, $b6
-	charmap "乃", $22, $b7
-	charmap "亘", $22, $b8
-	charmap "伦", $22, $b9
-	charmap "佑", $22, $ba
-	charmap "促", $22, $bb
-	charmap "俄", $22, $bc
-	charmap "俺", $22, $bd
-	charmap "傻", $22, $be
-	charmap "僵", $22, $bf
-	charmap "八", $22, $c0
-	charmap "厨", $22, $c1
-	charmap "叛", $22, $c2
-	charmap "叮", $22, $c3
-	charmap "吝", $22, $c4
-	charmap "吩", $22, $c5
-	charmap "咐", $22, $c6
-	charmap "咔", $22, $c7
-	charmap "咯", $22, $c8
-	charmap "唧", $22, $c9
-	charmap "啁", $22, $ca
-	charmap "嘁", $22, $cb
-	charmap "噎", $22, $cc
-	charmap "嚏", $22, $cd
-	charmap "嚷", $22, $ce
-	charmap "塘", $22, $cf
-	charmap "央", $22, $d0
-	charmap "契", $22, $d1
-	charmap "婚", $22, $d2
-	charmap "宇", $22, $d3
-	charmap "尸", $22, $d4
-	charmap "幢", $22, $d5
-	charmap "徊", $22, $d6
-	charmap "徒", $22, $d7
-	charmap "徘", $22, $d8
-	charmap "惘", $22, $d9
-	charmap "拐", $22, $da
-	charmap "拒", $22, $db
-	charmap "拔", $22, $dc
-	charmap "拽", $22, $dd
-	charmap "捆", $22, $de
-	charmap "掺", $22, $df
-	charmap "桌", $22, $e0
-	charmap "泛", $22, $e1
-	charmap "洲", $22, $e2
-	charmap "济", $22, $e3
-	charmap "淤", $22, $e4
-	charmap "淬", $22, $e5
-	charmap "牲", $22, $e6
-	charmap "牺", $22, $e7
-	charmap "狈", $22, $e8
-	charmap "狭", $22, $e9
-	charmap "狼", $22, $ea
-	charmap "珀", $22, $eb
-	charmap "琥", $22, $ec
-	charmap "瓜", $22, $ed
-	charmap "疯", $22, $ee
-	charmap "省", $22, $ef
-	charmap "眺", $22, $f0
-	charmap "瞅", $22, $f1
-	charmap "瞰", $22, $f2
-	charmap "祭", $22, $f3
-	charmap "祸", $22, $f4
-	charmap "窜", $22, $f5
-	charmap "策", $22, $f6
-	charmap "绰", $22, $f7
-	charmap "绸", $22, $f8
-	charmap "缝", $22, $f9
-	charmap "缪", $22, $fa
-	charmap "罪", $22, $fb
-	charmap "肥", $22, $fc
-	charmap "肩", $21, $01
-	charmap "胁", $21, $02
-	charmap "莹", $21, $03
-	charmap "蔚", $21, $04
-	charmap "蛮", $21, $05
-	charmap "街", $21, $06
-	charmap "览", $21, $07
-	charmap "订", $21, $08
-	charmap "讯", $21, $09
-	charmap "诲", $21, $0a
-	charmap "豁", $21, $0b
-	charmap "豆", $21, $0c
-	charmap "贪", $21, $0d
-	charmap "跤", $21, $0e
-	charmap "轨", $21, $0f
-	charmap "辈", $21, $10
-	charmap "辟", $21, $11
-	charmap "逝", $21, $12
-	charmap "逮", $21, $13
-	charmap "遣", $21, $17
-	charmap "邀", $21, $18
-	charmap "邃", $21, $19
-	charmap "鄙", $21, $1a
-	charmap "酥", $21, $1b
-	charmap "酬", $21, $1c
-	charmap "钮", $21, $1d
-	charmap "院", $21, $1e
-	charmap "饥", $21, $1f
-	charmap "驶", $21, $20
-	charmap "驾", $21, $21
-	charmap "骚", $21, $22
-	charmap "黝", $21, $23
-	charmap "呸", $21, $24
-	charmap "嗖", $21, $25
-	charmap "宠", $21, $26
-	charmap "惕", $21, $27
-	charmap "慈", $21, $28
-	charmap "撤", $21, $29
-	charmap "权", $21, $2a
-	charmap "煎", $21, $2b
-	charmap "盐", $21, $2c
-	charmap "窣", $21, $2d
-	charmap "窥", $21, $2e
-	charmap "窸", $21, $2f
-	charmap "菲", $21, $30
-	charmap "伞", $21, $31
-	charmap "凌", $21, $32
-	charmap "厥", $21, $33
-	charmap "弭", $21, $34
-	charmap "扇", $21, $35
-	charmap "捅", $21, $36
-	charmap "斤", $21, $37
-	charmap "曳", $21, $38
-	charmap "涯", $21, $39
-	charmap "灿", $21, $3a
-	charmap "熄", $21, $3b
-	charmap "砸", $21, $3c
-	charmap "私", $21, $3d
-	charmap "秒", $21, $3e
-	charmap "窝", $21, $3f
-	charmap "粹", $21, $40
-	charmap "茄", $21, $41
-	charmap "蕊", $21, $42
-	charmap "藉", $21, $43
-	charmap "蚀", $21, $44
-	charmap "蜇", $21, $45
-	charmap "谬", $21, $46
-	charmap "揉", $21, $47
-	; charmap "　", $21, $48 ; one byte in charmap.asm
-	charmap "伶", $21, $49
-	charmap "俐", $21, $4a
-	charmap "俘", $21, $60
-	charmap "吮", $21, $61
-	charmap "咙", $21, $62
-	charmap "喉", $21, $63
-	charmap "弥", $21, $64
-	charmap "惬", $21, $65
-	charmap "掠", $21, $66
-	charmap "淋", $21, $67
-	charmap "硕", $21, $68
-	charmap "磷", $21, $69
-	charmap "肢", $21, $6a
-	charmap "藻", $21, $6b
-	charmap "氧", $21, $6c
-	charmap "瞻", $21, $6d
-	charmap "跌", $21, $6e
-	charmap "<PP多>", $21, $6f
-	charmap "<多项>", $21, $70
-	charmap "<全补>", $21, $71
-	charmap "<补剂>", $21, $72
-	charmap "<PP单>", $21, $73
-	charmap "<单项>", $21, $74
-	charmap "<小补>", $21, $75
+	; charmap "　", $22, $b7 ; one byte in charmap.asm
+	charmap "<PP多>", $22, $b8
+	charmap "<多项>", $22, $b9
+	charmap "<全补>", $22, $ba
+	charmap "<补剂>", $22, $bb
+	charmap "<PP单>", $22, $bc
+	charmap "<单项>", $22, $bd
+	charmap "<小补>", $22, $be
 
-	charmap "<WSP>", $21, $48 ; the full-width space as a 12x12 character
+	charmap "<WSP>", $22, $b7 ; the full-width space as a 12x12 character
