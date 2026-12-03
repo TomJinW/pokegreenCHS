@@ -25,24 +25,24 @@
 	charmap "阿", $01, $0f
 	charmap "挨", $01, $10
 	charmap "哎", $01, $11
-	charmap "乃", $01, $12 ; CHS: Gen 1 (pokegoldjpn: 唉, which no Gen 1 project uses)
-	charmap "亘", $01, $13 ; CHS: Gen 1 (pokegoldjpn: 哀, which no Gen 1 project uses)
+	charmap "唉", $01, $12
+	charmap "哀", $01, $13
 	charmap "碍", $01, $17
 	charmap "爱", $01, $18
 	charmap "安", $01, $19
 	charmap "按", $01, $1a
 	charmap "暗", $01, $1b
-	charmap "伦", $01, $1c ; CHS: Gen 1 (pokegoldjpn: 岸, which no Gen 1 project uses)
+	charmap "岸", $01, $1c
 	charmap "案", $01, $1d
 	charmap "翱", $01, $1e
 	charmap "傲", $01, $1f
 	charmap "奥", $01, $20
-	charmap "佑", $01, $21 ; CHS: Gen 1 (pokegoldjpn: 懊, which no Gen 1 project uses)
-	charmap "促", $01, $22 ; CHS: Gen 1 (pokegoldjpn: 芭, which no Gen 1 project uses)
+	charmap "懊", $01, $21
+	charmap "芭", $01, $22
 	charmap "叭", $01, $23
 	charmap "吧", $01, $24
 	charmap "巴", $01, $25
-	charmap "俄", $01, $26 ; CHS: Gen 1 (pokegoldjpn: 跋, which no Gen 1 project uses)
+	charmap "跋", $01, $26
 	charmap "把", $01, $27
 	charmap "霸", $01, $28
 	charmap "罢", $01, $29
@@ -53,7 +53,7 @@
 	charmap "摆", $01, $2e
 	charmap "败", $01, $2f
 	charmap "拜", $01, $30
-	charmap "俺", $01, $31 ; CHS: Gen 1 (pokegoldjpn: 斑, which no Gen 1 project uses)
+	charmap "斑", $01, $31
 	charmap "班", $01, $32
 	charmap "搬", $01, $33
 	charmap "般", $01, $34
@@ -74,7 +74,7 @@
 	charmap "剥", $01, $43
 	charmap "薄", $01, $44
 	charmap "保", $01, $45
-	charmap "傻", $01, $46 ; CHS: Gen 1 (pokegoldjpn: 堡, which no Gen 1 project uses)
+	charmap "堡", $01, $46
 	charmap "饱", $01, $47
 	charmap "宝", $01, $48
 	charmap "抱", $01, $49
@@ -88,13 +88,13 @@
 	charmap "贝", $01, $66
 	charmap "倍", $01, $67
 	charmap "备", $01, $68
-	charmap "僵", $01, $69 ; CHS: Gen 1 (pokegoldjpn: 惫, which no Gen 1 project uses)
+	charmap "惫", $01, $69
 	charmap "被", $01, $6a
 	charmap "奔", $01, $6b
 	charmap "本", $01, $6c
 	charmap "崩", $01, $6d
-	charmap "八", $01, $6e ; CHS: Gen 1 (pokegoldjpn: 甭, which no Gen 1 project uses)
-	charmap "厨", $01, $6f ; CHS: Gen 1 (pokegoldjpn: 蹦, which no Gen 1 project uses)
+	charmap "甭", $01, $6e
+	charmap "蹦", $01, $6f
 	charmap "鼻", $01, $70
 	charmap "比", $01, $71
 	charmap "笔", $01, $72
@@ -103,7 +103,7 @@
 	charmap "币", $01, $75
 	charmap "痹", $01, $76
 	charmap "闭", $01, $77
-	charmap "叛", $01, $78 ; CHS: Gen 1 (pokegoldjpn: 弊, which no Gen 1 project uses)
+	charmap "弊", $01, $78
 	charmap "必", $01, $79
 	charmap "壁", $01, $7a
 	charmap "避", $01, $7b
@@ -119,14 +119,14 @@
 	charmap "表", $01, $85
 	charmap "别", $01, $86
 	charmap "濒", $01, $87
-	charmap "叮", $01, $88 ; CHS: Gen 1 (pokegoldjpn: 滨, which no Gen 1 project uses)
+	charmap "滨", $01, $88
 	charmap "兵", $01, $89
 	charmap "冰", $01, $8a
-	charmap "吝", $01, $8b ; CHS: Gen 1 (pokegoldjpn: 病, which no Gen 1 project uses)
+	charmap "病", $01, $8b
 	charmap "并", $01, $8c
-	charmap "吩", $01, $8d ; CHS: Gen 1 (pokegoldjpn: 玻, which no Gen 1 project uses)
+	charmap "玻", $01, $8d
 	charmap "播", $01, $8e
-	charmap "咐", $01, $8f ; CHS: Gen 1 (pokegoldjpn: 钵, which no Gen 1 project uses)
+	charmap "钵", $01, $8f
 	charmap "波", $01, $90
 	charmap "博", $01, $91
 	charmap "伯", $01, $92
@@ -139,7 +139,7 @@
 	charmap "步", $01, $99
 	charmap "部", $01, $9a
 	charmap "怖", $01, $9b
-	charmap "咔", $01, $9c ; CHS: Gen 1 (pokegoldjpn: 擦, which no Gen 1 project uses)
+	charmap "擦", $01, $9c
 	charmap "猜", $01, $9d
 	charmap "材", $01, $9e
 	charmap "才", $01, $9f
@@ -148,24 +148,24 @@
 	charmap "采", $01, $a2
 	charmap "彩", $01, $a3
 	charmap "菜", $01, $a4
-	charmap "咯", $01, $a5 ; CHS: Gen 1 (pokegoldjpn: 餐, which no Gen 1 project uses)
+	charmap "餐", $01, $a5
 	charmap "参", $01, $a6
 	charmap "残", $01, $a7
-	charmap "唧", $01, $a8 ; CHS: Gen 1 (pokegoldjpn: 惭, which no Gen 1 project uses)
+	charmap "惭", $01, $a8
 	charmap "惨", $01, $a9
-	charmap "啁", $01, $aa ; CHS: Gen 1 (pokegoldjpn: 苍, which no Gen 1 project uses)
-	charmap "嘁", $01, $ab ; CHS: Gen 1 (pokegoldjpn: 仓, which no Gen 1 project uses)
+	charmap "苍", $01, $aa
+	charmap "仓", $01, $ab
 	charmap "藏", $01, $ac
 	charmap "操", $01, $ad
-	charmap "噎", $01, $ae ; CHS: Gen 1 (pokegoldjpn: 槽, which no Gen 1 project uses)
+	charmap "槽", $01, $ae
 	charmap "草", $01, $af
 	charmap "侧", $01, $b0
 	charmap "册", $01, $b1
 	charmap "测", $01, $b2
 	charmap "层", $01, $b3
 	charmap "插", $01, $b4
-	charmap "嚏", $01, $b5 ; CHS: Gen 1 (pokegoldjpn: 叉, which no Gen 1 project uses)
-	charmap "嚷", $01, $b6 ; CHS: Gen 1 (pokegoldjpn: 茶, which no Gen 1 project uses)
+	charmap "叉", $01, $b5
+	charmap "茶", $01, $b6
 	charmap "查", $01, $b7
 	charmap "察", $01, $b8
 	charmap "差", $01, $b9
@@ -175,21 +175,21 @@
 	charmap "尝", $01, $bd
 	charmap "常", $01, $be
 	charmap "长", $01, $bf
-	charmap "塘", $01, $c0 ; CHS: Gen 1 (pokegoldjpn: 偿, which no Gen 1 project uses)
+	charmap "偿", $01, $c0
 	charmap "厂", $01, $c1
 	charmap "畅", $01, $c2
 	charmap "唱", $01, $c3
 	charmap "超", $01, $c4
-	charmap "央", $01, $c5 ; CHS: Gen 1 (pokegoldjpn: 抄, which no Gen 1 project uses)
+	charmap "抄", $01, $c5
 	charmap "朝", $01, $c6
 	charmap "潮", $01, $c7
 	charmap "吵", $01, $c8
 	charmap "车", $01, $c9
-	charmap "契", $01, $ca ; CHS: Gen 1 (pokegoldjpn: 扯, which no Gen 1 project uses)
+	charmap "扯", $01, $ca
 	charmap "彻", $01, $cb
-	charmap "婚", $01, $cc ; CHS: Gen 1 (pokegoldjpn: 臣, which no Gen 1 project uses)
+	charmap "臣", $01, $cc
 	charmap "尘", $01, $cd
-	charmap "宇", $01, $ce ; CHS: Gen 1 (pokegoldjpn: 晨, which no Gen 1 project uses)
+	charmap "晨", $01, $ce
 	charmap "沉", $01, $cf
 	charmap "陈", $01, $d0
 	charmap "趁", $01, $d1
@@ -200,7 +200,7 @@
 	charmap "成", $01, $d6
 	charmap "乘", $01, $d7
 	charmap "程", $01, $d8
-	charmap "尸", $01, $d9 ; CHS: Gen 1 (pokegoldjpn: 惩, which no Gen 1 project uses)
+	charmap "惩", $01, $d9
 	charmap "诚", $01, $da
 	charmap "承", $01, $db
 	charmap "逞", $01, $dc
@@ -218,7 +218,7 @@
 	charmap "充", $01, $e8
 	charmap "冲", $01, $e9
 	charmap "虫", $01, $ea
-	charmap "幢", $01, $eb ; CHS: Gen 1 (pokegoldjpn: 崇, which no Gen 1 project uses)
+	charmap "崇", $01, $eb
 	charmap "抽", $01, $ec
 	charmap "筹", $01, $ed
 	charmap "仇", $01, $ee
@@ -236,23 +236,23 @@
 	charmap "传", $01, $fa
 	charmap "船", $01, $fb
 	charmap "喘", $01, $fc
-	charmap "徊", $02, $01 ; CHS: Gen 1 (pokegoldjpn: 窗, which no Gen 1 project uses)
+	charmap "窗", $02, $01
 	charmap "床", $02, $02
 	charmap "闯", $02, $03
 	charmap "创", $02, $04
 	charmap "吹", $02, $05
 	charmap "锤", $02, $06
 	charmap "垂", $02, $07
-	charmap "徒", $02, $08 ; CHS: Gen 1 (pokegoldjpn: 春, which no Gen 1 project uses)
-	charmap "徘", $02, $09 ; CHS: Gen 1 (pokegoldjpn: 椿, which no Gen 1 project uses)
+	charmap "春", $02, $08
+	charmap "椿", $02, $09
 	charmap "唇", $02, $0a
 	charmap "纯", $02, $0b
-	charmap "惘", $02, $0c ; CHS: Gen 1 (pokegoldjpn: 蠢, which no Gen 1 project uses)
-	charmap "拐", $02, $0d ; CHS: Gen 1 (pokegoldjpn: 戳, which no Gen 1 project uses)
+	charmap "蠢", $02, $0c
+	charmap "戳", $02, $0d
 	charmap "磁", $02, $0e
 	charmap "雌", $02, $0f
 	charmap "辞", $02, $10
-	charmap "拒", $02, $11 ; CHS: Gen 1 (pokegoldjpn: 词, which no Gen 1 project uses)
+	charmap "词", $02, $11
 	charmap "此", $02, $12
 	charmap "刺", $02, $13
 	charmap "赐", $02, $17
@@ -268,7 +268,7 @@
 	charmap "翠", $02, $21
 	charmap "存", $02, $22
 	charmap "寸", $02, $23
-	charmap "拔", $02, $24 ; CHS: Gen 1 (pokegoldjpn: 措, which no Gen 1 project uses)
+	charmap "措", $02, $24
 	charmap "错", $02, $25
 	charmap "搭", $02, $26
 	charmap "达", $02, $27
@@ -299,7 +299,7 @@
 	charmap "档", $02, $40
 	charmap "刀", $02, $41
 	charmap "捣", $02, $42
-	charmap "拽", $02, $43 ; CHS: Gen 1 (pokegoldjpn: 蹈, which no Gen 1 project uses)
+	charmap "蹈", $02, $43
 	charmap "倒", $02, $44
 	charmap "岛", $02, $45
 	charmap "祷", $02, $46
@@ -307,10 +307,10 @@
 	charmap "到", $02, $48
 	charmap "道", $02, $49
 	charmap "盗", $02, $4a
-	charmap "捆", $02, $60 ; CHS: Gen 1 (pokegoldjpn: 德, which no Gen 1 project uses)
+	charmap "德", $02, $60
 	charmap "得", $02, $61
 	charmap "的", $02, $62
-	charmap "掺", $02, $63 ; CHS: Gen 1 (pokegoldjpn: 蹬, which no Gen 1 project uses)
+	charmap "蹬", $02, $63
 	charmap "灯", $02, $64
 	charmap "登", $02, $65
 	charmap "等", $02, $66
@@ -324,21 +324,21 @@
 	charmap "地", $02, $6e
 	charmap "蒂", $02, $6f
 	charmap "第", $02, $70
-	charmap "桌", $02, $71 ; CHS: Gen 1 (pokegoldjpn: 帝, which no Gen 1 project uses)
+	charmap "帝", $02, $71
 	charmap "弟", $02, $72
-	charmap "泛", $02, $73 ; CHS: Gen 1 (pokegoldjpn: 递, which no Gen 1 project uses)
+	charmap "递", $02, $73
 	charmap "点", $02, $74
-	charmap "洲", $02, $75 ; CHS: Gen 1 (pokegoldjpn: 典, which no Gen 1 project uses)
+	charmap "典", $02, $75
 	charmap "电", $02, $76
 	charmap "店", $02, $77
-	charmap "济", $02, $78 ; CHS: Gen 1 (pokegoldjpn: 雕, which no Gen 1 project uses)
+	charmap "雕", $02, $78
 	charmap "掉", $02, $79
 	charmap "吊", $02, $7a
 	charmap "钓", $02, $7b
 	charmap "调", $02, $7c
-	charmap "淤", $02, $7d ; CHS: Gen 1 (pokegoldjpn: 爹, which no Gen 1 project uses)
+	charmap "爹", $02, $7d
 	charmap "蝶", $02, $7e
-	charmap "淬", $02, $7f ; CHS: Gen 1 (pokegoldjpn: 叠, which no Gen 1 project uses)
+	charmap "叠", $02, $7f
 	charmap "丁", $02, $80
 	charmap "盯", $02, $81
 	charmap "顶", $02, $82
@@ -363,7 +363,7 @@
 	charmap "肚", $02, $95
 	charmap "度", $02, $96
 	charmap "渡", $02, $97
-	charmap "牲", $02, $98 ; CHS: Gen 1 (pokegoldjpn: 妒, which no Gen 1 project uses)
+	charmap "妒", $02, $98
 	charmap "端", $02, $99
 	charmap "短", $02, $9a
 	charmap "锻", $02, $9b
@@ -374,9 +374,9 @@
 	charmap "队", $02, $a0
 	charmap "对", $02, $a1
 	charmap "吨", $02, $a2
-	charmap "牺", $02, $a3 ; CHS: Gen 1 (pokegoldjpn: 蹲, which no Gen 1 project uses)
+	charmap "蹲", $02, $a3
 	charmap "敦", $02, $a4
-	charmap "狈", $02, $a5 ; CHS: Gen 1 (pokegoldjpn: 顿, which no Gen 1 project uses)
+	charmap "顿", $02, $a5
 	charmap "哆", $02, $a6
 	charmap "多", $02, $a7
 	charmap "夺", $02, $a8
@@ -395,10 +395,10 @@
 	charmap "饵", $02, $b5
 	charmap "二", $02, $b6
 	charmap "发", $02, $b7
-	charmap "狭", $02, $b8 ; CHS: Gen 1 (pokegoldjpn: 罚, which no Gen 1 project uses)
-	charmap "狼", $02, $b9 ; CHS: Gen 1 (pokegoldjpn: 乏, which no Gen 1 project uses)
+	charmap "罚", $02, $b8
+	charmap "乏", $02, $b9
 	charmap "法", $02, $ba
-	charmap "珀", $02, $bb ; CHS: Gen 1 (pokegoldjpn: 帆, which no Gen 1 project uses)
+	charmap "帆", $02, $bb
 	charmap "番", $02, $bc
 	charmap "翻", $02, $bd
 	charmap "繁", $02, $be
@@ -423,7 +423,7 @@
 	charmap "费", $02, $d1
 	charmap "分", $02, $d2
 	charmap "坟", $02, $d3
-	charmap "琥", $02, $d4 ; CHS: Gen 1 (pokegoldjpn: 焚, which no Gen 1 project uses)
+	charmap "焚", $02, $d4
 	charmap "粉", $02, $d5
 	charmap "奋", $02, $d6
 	charmap "份", $02, $d7
@@ -431,25 +431,25 @@
 	charmap "丰", $02, $d9
 	charmap "封", $02, $da
 	charmap "蜂", $02, $db
-	charmap "瓜", $02, $dc ; CHS: Gen 1 (pokegoldjpn: 峰, which no Gen 1 project uses)
+	charmap "峰", $02, $dc
 	charmap "锋", $02, $dd
 	charmap "风", $02, $de
-	charmap "疯", $02, $df ; CHS: Gen 1 (pokegoldjpn: 逢, which no Gen 1 project uses)
+	charmap "逢", $02, $df
 	charmap "奉", $02, $e0
-	charmap "省", $02, $e1 ; CHS: Gen 1 (pokegoldjpn: 凤, which no Gen 1 project uses)
+	charmap "凤", $02, $e1
 	charmap "佛", $02, $e2
 	charmap "否", $02, $e3
 	charmap "夫", $02, $e4
 	charmap "肤", $02, $e5
-	charmap "眺", $02, $e6 ; CHS: Gen 1 (pokegoldjpn: 孵, which no Gen 1 project uses)
+	charmap "孵", $02, $e6
 	charmap "幅", $02, $e7
 	charmap "符", $02, $e8
 	charmap "伏", $02, $e9
 	charmap "服", $02, $ea
 	charmap "浮", $02, $eb
 	charmap "福", $02, $ec
-	charmap "瞅", $02, $ed ; CHS: Gen 1 (pokegoldjpn: 辅, which no Gen 1 project uses)
-	charmap "瞰", $02, $ee ; CHS: Gen 1 (pokegoldjpn: 赴, which no Gen 1 project uses)
+	charmap "辅", $02, $ed
+	charmap "赴", $02, $ee
 	charmap "副", $02, $ef
 	charmap "覆", $02, $f0
 	charmap "复", $02, $f1
@@ -460,9 +460,9 @@
 	charmap "负", $02, $f6
 	charmap "富", $02, $f7
 	charmap "附", $02, $f8
-	charmap "祭", $02, $f9 ; CHS: Gen 1 (pokegoldjpn: 妇, which no Gen 1 project uses)
-	charmap "祸", $02, $fa ; CHS: Gen 1 (pokegoldjpn: 缚, which no Gen 1 project uses)
-	charmap "窜", $02, $fb ; CHS: Gen 1 (pokegoldjpn: 噶, which no Gen 1 project uses)
+	charmap "妇", $02, $f9
+	charmap "缚", $02, $fa
+	charmap "噶", $02, $fb
 	charmap "嘎", $02, $fc
 	charmap "该", $03, $01
 	charmap "改", $03, $02
@@ -478,7 +478,7 @@
 	charmap "钢", $03, $0c
 	charmap "港", $03, $0d
 	charmap "高", $03, $0e
-	charmap "策", $03, $0f ; CHS: Gen 1 (pokegoldjpn: 羔, which no Gen 1 project uses)
+	charmap "羔", $03, $0f
 	charmap "糕", $03, $10
 	charmap "搞", $03, $11
 	charmap "告", $03, $12
@@ -492,10 +492,10 @@
 	charmap "给", $03, $1d
 	charmap "根", $03, $1e
 	charmap "跟", $03, $1f
-	charmap "绰", $03, $20 ; CHS: Gen 1 (pokegoldjpn: 耕, which no Gen 1 project uses)
+	charmap "耕", $03, $20
 	charmap "更", $03, $21
 	charmap "耿", $03, $22
-	charmap "绸", $03, $23 ; CHS: Gen 1 (pokegoldjpn: 梗, which no Gen 1 project uses)
+	charmap "梗", $03, $23
 	charmap "工", $03, $24
 	charmap "攻", $03, $25
 	charmap "功", $03, $26
@@ -505,9 +505,9 @@
 	charmap "宫", $03, $2a
 	charmap "共", $03, $2b
 	charmap "钩", $03, $2c
-	charmap "缝", $03, $2d ; CHS: Gen 1 (pokegoldjpn: 苟, which no Gen 1 project uses)
+	charmap "苟", $03, $2d
 	charmap "狗", $03, $2e
-	charmap "缪", $03, $2f ; CHS: Gen 1 (pokegoldjpn: 垢, which no Gen 1 project uses)
+	charmap "垢", $03, $2f
 	charmap "构", $03, $30
 	charmap "购", $03, $31
 	charmap "够", $03, $32
@@ -515,11 +515,11 @@
 	charmap "咕", $03, $34
 	charmap "估", $03, $35
 	charmap "孤", $03, $36
-	charmap "罪", $03, $37 ; CHS: Gen 1 (pokegoldjpn: 姑, which no Gen 1 project uses)
+	charmap "姑", $03, $37
 	charmap "鼓", $03, $38
 	charmap "古", $03, $39
 	charmap "骨", $03, $3a
-	charmap "肥", $03, $3b ; CHS: Gen 1 (pokegoldjpn: 谷, which no Gen 1 project uses)
+	charmap "谷", $03, $3b
 	charmap "股", $03, $3c
 	charmap "故", $03, $3d
 	charmap "顾", $03, $3e
@@ -532,7 +532,7 @@
 	charmap "观", $03, $45
 	charmap "管", $03, $46
 	charmap "馆", $03, $47
-	charmap "肩", $03, $48 ; CHS: Gen 1 (pokegoldjpn: 罐, which no Gen 1 project uses)
+	charmap "罐", $03, $48
 	charmap "惯", $03, $49
 	charmap "贯", $03, $4a
 	charmap "光", $03, $60
@@ -544,8 +544,8 @@
 	charmap "龟", $03, $66
 	charmap "闺", $03, $67
 	charmap "鬼", $03, $68
-	charmap "胁", $03, $69 ; CHS: Gen 1 (pokegoldjpn: 诡, which no Gen 1 project uses)
-	charmap "莹", $03, $6a ; CHS: Gen 1 (pokegoldjpn: 桂, which no Gen 1 project uses)
+	charmap "诡", $03, $69
+	charmap "桂", $03, $6a
 	charmap "柜", $03, $6b
 	charmap "跪", $03, $6c
 	charmap "贵", $03, $6d
@@ -558,14 +558,14 @@
 	charmap "孩", $03, $74
 	charmap "海", $03, $75
 	charmap "害", $03, $76
-	charmap "蔚", $03, $77 ; CHS: Gen 1 (pokegoldjpn: 骇, which no Gen 1 project uses)
+	charmap "骇", $03, $77
 	charmap "含", $03, $78
 	charmap "寒", $03, $79
 	charmap "喊", $03, $7a
 	charmap "翰", $03, $7b
-	charmap "蛮", $03, $7c ; CHS: Gen 1 (pokegoldjpn: 撼, which no Gen 1 project uses)
-	charmap "街", $03, $7d ; CHS: Gen 1 (pokegoldjpn: 捍, which no Gen 1 project uses)
-	charmap "览", $03, $7e ; CHS: Gen 1 (pokegoldjpn: 旱, which no Gen 1 project uses)
+	charmap "撼", $03, $7c
+	charmap "捍", $03, $7d
+	charmap "旱", $03, $7e
 	charmap "憾", $03, $7f
 	charmap "汗", $03, $80
 	charmap "汉", $03, $81
@@ -574,14 +574,14 @@
 	charmap "豪", $03, $84
 	charmap "毫", $03, $85
 	charmap "好", $03, $86
-	charmap "订", $03, $87 ; CHS: Gen 1 (pokegoldjpn: 耗, which no Gen 1 project uses)
+	charmap "耗", $03, $87
 	charmap "号", $03, $88
 	charmap "浩", $03, $89
 	charmap "呵", $03, $8a
 	charmap "喝", $03, $8b
-	charmap "讯", $03, $8c ; CHS: Gen 1 (pokegoldjpn: 荷, which no Gen 1 project uses)
+	charmap "荷", $03, $8c
 	charmap "核", $03, $8d
-	charmap "诲", $03, $8e ; CHS: Gen 1 (pokegoldjpn: 禾, which no Gen 1 project uses)
+	charmap "禾", $03, $8e
 	charmap "和", $03, $8f
 	charmap "何", $03, $90
 	charmap "合", $03, $91
@@ -591,14 +591,14 @@
 	charmap "贺", $03, $95
 	charmap "嘿", $03, $96
 	charmap "黑", $03, $97
-	charmap "豁", $03, $98 ; CHS: Gen 1 (pokegoldjpn: 痕, which no Gen 1 project uses)
+	charmap "痕", $03, $98
 	charmap "很", $03, $99
 	charmap "狠", $03, $9a
 	charmap "恨", $03, $9b
 	charmap "哼", $03, $9c
 	charmap "衡", $03, $9d
 	charmap "恒", $03, $9e
-	charmap "豆", $03, $9f ; CHS: Gen 1 (pokegoldjpn: 轰, which no Gen 1 project uses)
+	charmap "轰", $03, $9f
 	charmap "虹", $03, $a0
 	charmap "宏", $03, $a1
 	charmap "弘", $03, $a2
@@ -612,17 +612,17 @@
 	charmap "乎", $03, $aa
 	charmap "忽", $03, $ab
 	charmap "瑚", $03, $ac
-	charmap "贪", $03, $ad ; CHS: Gen 1 (pokegoldjpn: 壶, which no Gen 1 project uses)
+	charmap "壶", $03, $ad
 	charmap "胡", $03, $ae
 	charmap "糊", $03, $af
 	charmap "湖", $03, $b0
 	charmap "虎", $03, $b1
-	charmap "跤", $03, $b2 ; CHS: Gen 1 (pokegoldjpn: 唬, which no Gen 1 project uses)
+	charmap "唬", $03, $b2
 	charmap "护", $03, $b3
 	charmap "互", $03, $b4
 	charmap "户", $03, $b5
 	charmap "花", $03, $b6
-	charmap "轨", $03, $b7 ; CHS: Gen 1 (pokegoldjpn: 哗, which no Gen 1 project uses)
+	charmap "哗", $03, $b7
 	charmap "华", $03, $b8
 	charmap "滑", $03, $b9
 	charmap "画", $03, $ba
@@ -636,13 +636,13 @@
 	charmap "还", $03, $c2
 	charmap "缓", $03, $c3
 	charmap "换", $03, $c4
-	charmap "辈", $03, $c5 ; CHS: Gen 1 (pokegoldjpn: 患, which no Gen 1 project uses)
+	charmap "患", $03, $c5
 	charmap "唤", $03, $c6
 	charmap "幻", $03, $c7
 	charmap "慌", $03, $c8
 	charmap "黄", $03, $c9
-	charmap "辟", $03, $ca ; CHS: Gen 1 (pokegoldjpn: 皇, which no Gen 1 project uses)
-	charmap "逝", $03, $cb ; CHS: Gen 1 (pokegoldjpn: 惶, which no Gen 1 project uses)
+	charmap "皇", $03, $ca
+	charmap "惶", $03, $cb
 	charmap "煌", $03, $cc
 	charmap "晃", $03, $cd
 	charmap "灰", $03, $ce
@@ -653,12 +653,12 @@
 	charmap "回", $03, $d3
 	charmap "毁", $03, $d4
 	charmap "悔", $03, $d5
-	charmap "逮", $03, $d6 ; CHS: Gen 1 (pokegoldjpn: 慧, which no Gen 1 project uses)
+	charmap "慧", $03, $d6
 	charmap "惠", $03, $d7
-	charmap "遣", $03, $d8 ; CHS: Gen 1 (pokegoldjpn: 晦, which no Gen 1 project uses)
+	charmap "晦", $03, $d8
 	charmap "会", $03, $d9
-	charmap "邀", $03, $da ; CHS: Gen 1 (pokegoldjpn: 汇, which no Gen 1 project uses)
-	charmap "邃", $03, $db ; CHS: Gen 1 (pokegoldjpn: 绘, which no Gen 1 project uses)
+	charmap "汇", $03, $da
+	charmap "绘", $03, $db
 	charmap "昏", $03, $dc
 	charmap "魂", $03, $dd
 	charmap "浑", $03, $de
@@ -685,13 +685,13 @@
 	charmap "急", $03, $f3
 	charmap "疾", $03, $f4
 	charmap "即", $03, $f5
-	charmap "鄙", $03, $f6 ; CHS: Gen 1 (pokegoldjpn: 嫉, which no Gen 1 project uses)
+	charmap "嫉", $03, $f6
 	charmap "级", $03, $f7
-	charmap "酥", $03, $f8 ; CHS: Gen 1 (pokegoldjpn: 挤, which no Gen 1 project uses)
+	charmap "挤", $03, $f8
 	charmap "几", $03, $f9
 	charmap "己", $03, $fa
 	charmap "技", $03, $fb
-	charmap "酬", $03, $fc ; CHS: Gen 1 (pokegoldjpn: 季, which no Gen 1 project uses)
+	charmap "季", $03, $fc
 	charmap "剂", $04, $01
 	charmap "寄", $04, $02
 	charmap "寂", $04, $03
@@ -711,12 +711,12 @@
 	charmap "假", $04, $11
 	charmap "价", $04, $12
 	charmap "架", $04, $13
-	charmap "钮", $04, $17 ; CHS: Gen 1 (pokegoldjpn: 监, which no Gen 1 project uses)
+	charmap "监", $04, $17
 	charmap "坚", $04, $18
 	charmap "尖", $04, $19
 	charmap "间", $04, $1a
 	charmap "兼", $04, $1b
-	charmap "院", $04, $1c ; CHS: Gen 1 (pokegoldjpn: 艰, which no Gen 1 project uses)
+	charmap "艰", $04, $1c
 	charmap "检", $04, $1d
 	charmap "捡", $04, $1e
 	charmap "简", $04, $1f
@@ -724,7 +724,7 @@
 	charmap "减", $04, $21
 	charmap "荐", $04, $22
 	charmap "鉴", $04, $23
-	charmap "饥", $04, $24 ; CHS: Gen 1 (pokegoldjpn: 践, which no Gen 1 project uses)
+	charmap "践", $04, $24
 	charmap "见", $04, $25
 	charmap "键", $04, $26
 	charmap "箭", $04, $27
@@ -736,38 +736,38 @@
 	charmap "建", $04, $2d
 	charmap "将", $04, $2e
 	charmap "浆", $04, $2f
-	charmap "驶", $04, $30 ; CHS: Gen 1 (pokegoldjpn: 江, which no Gen 1 project uses)
+	charmap "江", $04, $30
 	charmap "奖", $04, $31
 	charmap "讲", $04, $32
-	charmap "驾", $04, $33 ; CHS: Gen 1 (pokegoldjpn: 匠, which no Gen 1 project uses)
+	charmap "匠", $04, $33
 	charmap "降", $04, $34
-	charmap "骚", $04, $35 ; CHS: Gen 1 (pokegoldjpn: 椒, which no Gen 1 project uses)
+	charmap "椒", $04, $35
 	charmap "焦", $04, $36
-	charmap "黝", $04, $37 ; CHS: Gen 1 (pokegoldjpn: 胶, which no Gen 1 project uses)
+	charmap "胶", $04, $37
 	charmap "交", $04, $38
-	charmap "呸", $04, $39 ; CHS: Gen 1 (pokegoldjpn: 浇, which no Gen 1 project uses)
-	charmap "嗖", $04, $3a ; CHS: Gen 1 (pokegoldjpn: 娇, which no Gen 1 project uses)
+	charmap "浇", $04, $39
+	charmap "娇", $04, $3a
 	charmap "嚼", $04, $3b
-	charmap "宠", $04, $3c ; CHS: Gen 1 (pokegoldjpn: 搅, which no Gen 1 project uses)
-	charmap "惕", $04, $3d ; CHS: Gen 1 (pokegoldjpn: 侥, which no Gen 1 project uses)
+	charmap "搅", $04, $3c
+	charmap "侥", $04, $3d
 	charmap "脚", $04, $3e
 	charmap "角", $04, $3f
 	charmap "教", $04, $40
 	charmap "较", $04, $41
 	charmap "叫", $04, $42
-	charmap "慈", $04, $43 ; CHS: Gen 1 (pokegoldjpn: 揭, which no Gen 1 project uses)
+	charmap "揭", $04, $43
 	charmap "接", $04, $44
 	charmap "劫", $04, $45
 	charmap "节", $04, $46
 	charmap "桔", $04, $47
 	charmap "杰", $04, $48
 	charmap "捷", $04, $49
-	charmap "撤", $04, $4a ; CHS: Gen 1 (pokegoldjpn: 竭, which no Gen 1 project uses)
-	charmap "权", $04, $60 ; CHS: Gen 1 (pokegoldjpn: 洁, which no Gen 1 project uses)
+	charmap "竭", $04, $4a
+	charmap "洁", $04, $60
 	charmap "结", $04, $61
 	charmap "解", $04, $62
 	charmap "姐", $04, $63
-	charmap "煎", $04, $64 ; CHS: Gen 1 (pokegoldjpn: 戒, which no Gen 1 project uses)
+	charmap "戒", $04, $64
 	charmap "界", $04, $65
 	charmap "借", $04, $66
 	charmap "介", $04, $67
@@ -779,7 +779,7 @@
 	charmap "进", $04, $6d
 	charmap "禁", $04, $6e
 	charmap "近", $04, $6f
-	charmap "盐", $04, $70 ; CHS: Gen 1 (pokegoldjpn: 浸, which no Gen 1 project uses)
+	charmap "浸", $04, $70
 	charmap "尽", $04, $71
 	charmap "劲", $04, $72
 	charmap "睛", $04, $73
@@ -788,14 +788,14 @@
 	charmap "惊", $04, $76
 	charmap "精", $04, $77
 	charmap "经", $04, $78
-	charmap "窣", $04, $79 ; CHS: Gen 1 (pokegoldjpn: 井, which no Gen 1 project uses)
+	charmap "井", $04, $79
 	charmap "警", $04, $7a
 	charmap "景", $04, $7b
 	charmap "静", $04, $7c
 	charmap "敬", $04, $7d
 	charmap "镜", $04, $7e
 	charmap "径", $04, $7f
-	charmap "窥", $04, $80 ; CHS: Gen 1 (pokegoldjpn: 靖, which no Gen 1 project uses)
+	charmap "靖", $04, $80
 	charmap "竟", $04, $81
 	charmap "竞", $04, $82
 	charmap "净", $04, $83
@@ -808,7 +808,7 @@
 	charmap "居", $04, $8a
 	charmap "菊", $04, $8b
 	charmap "局", $04, $8c
-	charmap "窸", $04, $8d ; CHS: Gen 1 (pokegoldjpn: 矩, which no Gen 1 project uses)
+	charmap "矩", $04, $8d
 	charmap "举", $04, $8e
 	charmap "聚", $04, $8f
 	charmap "据", $04, $90
@@ -820,7 +820,7 @@
 	charmap "句", $04, $96
 	charmap "惧", $04, $97
 	charmap "剧", $04, $98
-	charmap "菲", $04, $99 ; CHS: Gen 1 (pokegoldjpn: 娟, which no Gen 1 project uses)
+	charmap "娟", $04, $99
 	charmap "卷", $04, $9a
 	charmap "掘", $04, $9b
 	charmap "觉", $04, $9c
@@ -830,8 +830,8 @@
 	charmap "均", $04, $a0
 	charmap "军", $04, $a1
 	charmap "君", $04, $a2
-	charmap "伞", $04, $a3 ; CHS: Gen 1 (pokegoldjpn: 峻, which no Gen 1 project uses)
-	charmap "凌", $04, $a4 ; CHS: Gen 1 (pokegoldjpn: 俊, which no Gen 1 project uses)
+	charmap "峻", $04, $a3
+	charmap "俊", $04, $a4
 	charmap "卡", $04, $a5
 	charmap "开", $04, $a6
 	charmap "凯", $04, $a7
@@ -843,8 +843,8 @@
 	charmap "抗", $04, $ad
 	charmap "考", $04, $ae
 	charmap "靠", $04, $af
-	charmap "厥", $04, $b0 ; CHS: Gen 1 (pokegoldjpn: 苛, which no Gen 1 project uses)
-	charmap "弭", $04, $b1 ; CHS: Gen 1 (pokegoldjpn: 棵, which no Gen 1 project uses)
+	charmap "苛", $04, $b0
+	charmap "棵", $04, $b1
 	charmap "颗", $04, $b2
 	charmap "科", $04, $b3
 	charmap "壳", $04, $b4
@@ -856,34 +856,34 @@
 	charmap "客", $04, $ba
 	charmap "课", $04, $bb
 	charmap "肯", $04, $bc
-	charmap "扇", $04, $bd ; CHS: Gen 1 (pokegoldjpn: 坑, which no Gen 1 project uses)
+	charmap "坑", $04, $bd
 	charmap "空", $04, $be
 	charmap "恐", $04, $bf
 	charmap "控", $04, $c0
 	charmap "口", $04, $c1
-	charmap "捅", $04, $c2 ; CHS: Gen 1 (pokegoldjpn: 扣, which no Gen 1 project uses)
+	charmap "扣", $04, $c2
 	charmap "枯", $04, $c3
 	charmap "哭", $04, $c4
 	charmap "窟", $04, $c5
 	charmap "苦", $04, $c6
 	charmap "酷", $04, $c7
-	charmap "斤", $04, $c8 ; CHS: Gen 1 (pokegoldjpn: 库, which no Gen 1 project uses)
+	charmap "库", $04, $c8
 	charmap "裤", $04, $c9
 	charmap "夸", $04, $ca
-	charmap "曳", $04, $cb ; CHS: Gen 1 (pokegoldjpn: 胯, which no Gen 1 project uses)
+	charmap "胯", $04, $cb
 	charmap "块", $04, $cc
 	charmap "快", $04, $cd
-	charmap "涯", $04, $ce ; CHS: Gen 1 (pokegoldjpn: 宽, which no Gen 1 project uses)
+	charmap "宽", $04, $ce
 	charmap "款", $04, $cf
 	charmap "狂", $04, $d0
-	charmap "灿", $04, $d1 ; CHS: Gen 1 (pokegoldjpn: 框, which no Gen 1 project uses)
-	charmap "熄", $04, $d2 ; CHS: Gen 1 (pokegoldjpn: 旷, which no Gen 1 project uses)
+	charmap "框", $04, $d1
+	charmap "旷", $04, $d2
 	charmap "况", $04, $d3
 	charmap "亏", $04, $d4
 	charmap "盔", $04, $d5
-	charmap "砸", $04, $d6 ; CHS: Gen 1 (pokegoldjpn: 葵, which no Gen 1 project uses)
+	charmap "葵", $04, $d6
 	charmap "愧", $04, $d7
-	charmap "私", $04, $d8 ; CHS: Gen 1 (pokegoldjpn: 溃, which no Gen 1 project uses)
+	charmap "溃", $04, $d8
 	charmap "昆", $04, $d9
 	charmap "困", $04, $da
 	charmap "括", $04, $db
@@ -892,7 +892,7 @@
 	charmap "垃", $04, $de
 	charmap "拉", $04, $df
 	charmap "喇", $04, $e0
-	charmap "秒", $04, $e1 ; CHS: Gen 1 (pokegoldjpn: 辣, which no Gen 1 project uses)
+	charmap "辣", $04, $e1
 	charmap "啦", $04, $e2
 	charmap "来", $04, $e3
 	charmap "赖", $04, $e4
@@ -902,1557 +902,1720 @@
 	charmap "兰", $04, $e8
 	charmap "懒", $04, $e9
 	charmap "烂", $04, $ea
-	charmap "窝", $04, $eb ; CHS: Gen 1 (pokegoldjpn: 琅, which no Gen 1 project uses)
+	charmap "琅", $04, $eb
 	charmap "郎", $04, $ec
 	charmap "朗", $04, $ed
 	charmap "浪", $04, $ee
 	charmap "劳", $04, $ef
 	charmap "老", $04, $f0
-	charmap "粹", $04, $f1 ; CHS: Gen 1 (pokegoldjpn: 佬, which no Gen 1 project uses)
+	charmap "佬", $04, $f1
 	charmap "乐", $04, $f2
 	charmap "雷", $04, $f3
-	charmap "茄", $04, $f4 ; CHS: Gen 1 (pokegoldjpn: 蕾, which no Gen 1 project uses)
+	charmap "蕾", $04, $f4
 	charmap "累", $04, $f5
-	charmap "蕊", $04, $f6 ; CHS: Gen 1 (pokegoldjpn: 垒, which no Gen 1 project uses)
-	charmap "藉", $04, $f7 ; CHS: Gen 1 (pokegoldjpn: 擂, which no Gen 1 project uses)
-	charmap "类", $04, $f8
-	charmap "棱", $04, $f9
-	charmap "冷", $04, $fa
-	charmap "厘", $04, $fb
-	charmap "蚀", $04, $fc ; CHS: Gen 1 (pokegoldjpn: 梨, which no Gen 1 project uses)
-	charmap "离", $14, $01
-	charmap "理", $14, $02
-	charmap "李", $14, $03
-	charmap "里", $14, $04
-	charmap "鲤", $14, $05
-	charmap "礼", $14, $06
-	charmap "莉", $14, $07
-	charmap "蜇", $14, $08 ; CHS: Gen 1 (pokegoldjpn: 栗, which no Gen 1 project uses)
-	charmap "丽", $14, $09
-	charmap "厉", $14, $0a
-	charmap "励", $14, $0b
-	charmap "历", $14, $0c
-	charmap "利", $14, $0d
-	charmap "例", $14, $0e
-	charmap "立", $14, $0f
-	charmap "力", $14, $10
-	charmap "谬", $14, $11 ; CHS: Gen 1 (pokegoldjpn: 璃, which no Gen 1 project uses)
-	charmap "哩", $14, $12
-	charmap "联", $14, $13
-	charmap "莲", $14, $17
-	charmap "连", $14, $18
-	charmap "镰", $14, $19
-	charmap "揉", $14, $1a ; CHS: Gen 1 (pokegoldjpn: 廉, which no Gen 1 project uses)
-	charmap "怜", $14, $1b
-	charmap "伶", $14, $1c ; CHS: Gen 1 (pokegoldjpn: 帘, which no Gen 1 project uses)
-	charmap "脸", $14, $1d
-	charmap "俐", $14, $1e ; CHS: Gen 1 (pokegoldjpn: 恋, which no Gen 1 project uses)
-	charmap "炼", $14, $1f
-	charmap "练", $14, $20
-	charmap "俘", $14, $21 ; CHS: Gen 1 (pokegoldjpn: 凉, which no Gen 1 project uses)
-	charmap "吮", $14, $22 ; CHS: Gen 1 (pokegoldjpn: 良, which no Gen 1 project uses)
-	charmap "两", $14, $23
-	charmap "辆", $14, $24
-	charmap "量", $14, $25
-	charmap "亮", $14, $26
-	charmap "谅", $14, $27
-	charmap "聊", $14, $28
-	charmap "疗", $14, $29
-	charmap "咙", $14, $2a ; CHS: Gen 1 (pokegoldjpn: 辽, which no Gen 1 project uses)
-	charmap "了", $14, $2b
-	charmap "料", $14, $2c
-	charmap "列", $14, $2d
-	charmap "裂", $14, $2e
-	charmap "烈", $14, $2f
-	charmap "猎", $14, $30
-	charmap "喉", $14, $31 ; CHS: Gen 1 (pokegoldjpn: 琳, which no Gen 1 project uses)
-	charmap "林", $14, $32
-	charmap "临", $14, $33
-	charmap "弥", $14, $34 ; CHS: Gen 1 (pokegoldjpn: 邻, which no Gen 1 project uses)
-	charmap "鳞", $14, $35
-	charmap "菱", $14, $36
-	charmap "零", $14, $37
-	charmap "龄", $14, $38
-	charmap "惬", $14, $39 ; CHS: Gen 1 (pokegoldjpn: 铃, which no Gen 1 project uses)
-	charmap "灵", $14, $3a
-	charmap "掠", $14, $3b ; CHS: Gen 1 (pokegoldjpn: 陵, which no Gen 1 project uses)
-	charmap "淋", $14, $3c ; CHS: Gen 1 (pokegoldjpn: 岭, which no Gen 1 project uses)
-	charmap "领", $14, $3d
-	charmap "另", $14, $3e
-	charmap "令", $14, $3f
-	charmap "溜", $14, $40
-	charmap "留", $14, $41
-	charmap "流", $14, $42
-	charmap "硕", $14, $43 ; CHS: Gen 1 (pokegoldjpn: 柳, which no Gen 1 project uses)
-	charmap "六", $14, $44
-	charmap "龙", $14, $45
-	charmap "笼", $14, $46
-	charmap "隆", $14, $47
-	charmap "楼", $14, $48
-	charmap "鲁", $14, $49
-	charmap "露", $14, $4a
-	charmap "路", $14, $60
-	charmap "磷", $14, $61 ; CHS: Gen 1 (pokegoldjpn: 鹿, which no Gen 1 project uses)
-	charmap "录", $14, $62
-	charmap "陆", $14, $63
-	charmap "旅", $14, $64
-	charmap "虑", $14, $65
-	charmap "律", $14, $66
-	charmap "率", $14, $67
-	charmap "绿", $14, $68
-	charmap "乱", $14, $69
-	charmap "略", $14, $6a
-	charmap "轮", $14, $6b
-	charmap "肢", $14, $6c ; CHS: Gen 1 (pokegoldjpn: 沦, which no Gen 1 project uses)
-	charmap "论", $14, $6d
-	charmap "罗", $14, $6e
-	charmap "藻", $14, $6f ; CHS: Gen 1 (pokegoldjpn: 逻, which no Gen 1 project uses)
-	charmap "落", $14, $70
-	charmap "氧", $14, $71 ; CHS: Gen 1 (pokegoldjpn: 洛, which no Gen 1 project uses)
-	charmap "妈", $14, $72
-	charmap "麻", $14, $73
-	charmap "玛", $14, $74
-	charmap "码", $14, $75
-	charmap "马", $14, $76
-	charmap "骂", $14, $77
-	charmap "嘛", $14, $78
-	charmap "吗", $14, $79
-	charmap "埋", $14, $7a
-	charmap "买", $14, $7b
-	charmap "瞻", $14, $7c ; CHS: Gen 1 (pokegoldjpn: 麦, which no Gen 1 project uses)
-	charmap "卖", $14, $7d
-	charmap "跌", $14, $7e ; CHS: Gen 1 (pokegoldjpn: 迈, which no Gen 1 project uses)
-	charmap "囤", $14, $7f ; CHS: Gen 1 (pokegoldjpn: 馒, which no Gen 1 project uses)
-	charmap "满", $14, $80
-	charmap "蔓", $14, $81
-	charmap "慢", $14, $82
-	charmap "漫", $14, $83
-	charmap "芒", $14, $84
-	charmap "垠", $14, $85 ; CHS: Gen 1 (pokegoldjpn: 茫, which no Gen 1 project uses)
-	charmap "忙", $14, $86
-	charmap "悍", $14, $87 ; CHS: Gen 1 (pokegoldjpn: 莽, which no Gen 1 project uses)
-	charmap "猫", $14, $88
-	charmap "毛", $14, $89
-	charmap "茂", $14, $8a
-	charmap "冒", $14, $8b
-	charmap "貌", $14, $8c
-	charmap "描", $14, $8d ; CHS: Gen 1 (pokegoldjpn: 贸, which no Gen 1 project uses)
-	charmap "么", $14, $8e
-	charmap "枚", $14, $8f
-	charmap "洼", $14, $90 ; CHS: Gen 1 (pokegoldjpn: 梅, which no Gen 1 project uses)
-	charmap "霉", $14, $91
-	charmap "没", $14, $92
-	charmap "炒", $14, $93 ; CHS: Gen 1 (pokegoldjpn: 眉, which no Gen 1 project uses)
-	charmap "每", $14, $94
-	charmap "美", $14, $95
-	charmap "寐", $14, $96
-	charmap "妹", $14, $97
-	charmap "门", $14, $98
-	charmap "闷", $14, $99
-	charmap "们", $14, $9a
-	charmap "窒", $14, $9b ; CHS: Gen 1 (pokegoldjpn: 萌, which no Gen 1 project uses)
-	charmap "蒜", $14, $9c ; CHS: Gen 1 (pokegoldjpn: 蒙, which no Gen 1 project uses)
-	charmap "盟", $14, $9d
-	charmap "猛", $14, $9e
-	charmap "梦", $14, $9f
-	charmap "迥", $14, $a0 ; CHS: Gen 1 (pokegoldjpn: 靡, which no Gen 1 project uses)
-	charmap "迷", $14, $a1
-	charmap "谜", $14, $a2
-	charmap "米", $14, $a3
-	charmap "秘", $14, $a4
-	charmap "蜜", $14, $a5
-	charmap "密", $14, $a6
-	charmap "述", $14, $a7 ; CHS: Gen 1 (pokegoldjpn: 棉, which no Gen 1 project uses)
-	charmap "眠", $14, $a8
-	charmap "免", $14, $a9
-	charmap "霆", $14, $aa ; CHS: Gen 1 (pokegoldjpn: 勉, which no Gen 1 project uses)
-	charmap "面", $14, $ab
-	charmap "鸡", $14, $ac ; CHS: Gen 1 (pokegoldjpn: 苗, which no Gen 1 project uses)
-	charmap "瞄", $14, $ad
-	charmap "渺", $14, $ae
-	charmap "妙", $14, $af
-	charmap "灭", $14, $b0
-	charmap "民", $14, $b1
-	charmap "敏", $14, $b2
-	charmap "明", $14, $b3
-	charmap "鸣", $14, $b4
-	charmap "名", $14, $b5
-	charmap "命", $14, $b6
-	charmap "摸", $14, $b7
-	charmap "蘑", $14, $b8
-	charmap "模", $14, $b9
-	charmap "膜", $14, $ba
-	charmap "磨", $14, $bb
-	charmap "摩", $14, $bc
-	charmap "魔", $14, $bd
-	charmap "末", $14, $be
-	charmap "莫", $14, $bf
-	charmap "墨", $14, $c0
-	charmap "默", $14, $c1
-	charmap "沫", $14, $c2
-	charmap "陌", $14, $c3
-	charmap "谋", $14, $c4
-	charmap "某", $14, $c5
-	charmap "姆", $14, $c6
-	charmap "母", $14, $c7
-	charmap "墓", $14, $c8
-	charmap "暮", $14, $c9
-	charmap "幕", $14, $ca
-	charmap "慕", $14, $cb
-	charmap "木", $14, $cc
-	charmap "目", $14, $cd
-	charmap "牧", $14, $ce
-	charmap "拿", $14, $cf
-	charmap "哪", $14, $d0
-	charmap "呐", $14, $d1
-	charmap "那", $14, $d2
-	charmap "娜", $14, $d3
-	charmap "纳", $14, $d4
-	charmap "奶", $14, $d5
-	charmap "耐", $14, $d6
-	charmap "奈", $14, $d7
-	charmap "南", $14, $d8
-	charmap "男", $14, $d9
-	charmap "难", $14, $da
-	charmap "囊", $14, $db
-	charmap "脑", $14, $dc
-	charmap "恼", $14, $dd
-	charmap "闹", $14, $de
-	charmap "呢", $14, $df
-	charmap "内", $14, $e0
-	charmap "能", $14, $e1
-	charmap "妮", $14, $e2
-	charmap "泥", $14, $e3
-	charmap "尼", $14, $e4
-	charmap "你", $14, $e5
-	charmap "匿", $14, $e6
-	charmap "腻", $14, $e7
-	charmap "逆", $14, $e8
-	charmap "溺", $14, $e9
-	charmap "年", $14, $ea
-	charmap "念", $14, $eb
-	charmap "娘", $14, $ec
-	charmap "鸟", $14, $ed
-	charmap "尿", $14, $ee
-	charmap "您", $14, $ef
-	charmap "宁", $14, $f0
-	charmap "牛", $14, $f1
-	charmap "扭", $14, $f2
-	charmap "纽", $14, $f3
-	charmap "浓", $14, $f4
-	charmap "农", $14, $f5
-	charmap "弄", $14, $f6
-	charmap "奴", $14, $f7
-	charmap "努", $14, $f8
-	charmap "怒", $14, $f9
-	charmap "女", $14, $fa
-	charmap "暖", $14, $fb
-	charmap "虐", $14, $fc
-	charmap "诺", $15, $01
-	charmap "哦", $15, $02
-	charmap "呕", $15, $03
-	charmap "偶", $15, $04
-	charmap "啪", $15, $05
-	charmap "趴", $15, $06
-	charmap "爬", $15, $07
-	charmap "帕", $15, $08
-	charmap "怕", $15, $09
-	charmap "拍", $15, $0a
-	charmap "排", $15, $0b
-	charmap "牌", $15, $0c
-	charmap "派", $15, $0d
-	charmap "攀", $15, $0e
-	charmap "盘", $15, $0f
-	charmap "磐", $15, $10
-	charmap "畔", $15, $11
-	charmap "判", $15, $12
-	charmap "旁", $15, $13
-	charmap "胖", $15, $17
-	charmap "抛", $15, $18
-	charmap "炮", $15, $19
-	charmap "跑", $15, $1a
-	charmap "泡", $15, $1b
-	charmap "培", $15, $1c
-	charmap "赔", $15, $1d
-	charmap "陪", $15, $1e
-	charmap "配", $15, $1f
-	charmap "佩", $15, $20
-	charmap "沛", $15, $21
-	charmap "喷", $15, $22
-	charmap "盆", $15, $23
-	charmap "砰", $15, $24
-	charmap "蓬", $15, $25
-	charmap "篷", $15, $26
-	charmap "朋", $15, $27
-	charmap "碰", $15, $28
-	charmap "霹", $15, $29
-	charmap "批", $15, $2a
-	charmap "披", $15, $2b
-	charmap "劈", $15, $2c
-	charmap "疲", $15, $2d
-	charmap "皮", $15, $2e
-	charmap "匹", $15, $2f
-	charmap "屁", $15, $30
-	charmap "偏", $15, $31
-	charmap "片", $15, $32
-	charmap "骗", $15, $33
-	charmap "飘", $15, $34
-	charmap "漂", $15, $35
-	charmap "瓢", $15, $36
-	charmap "票", $15, $37
-	charmap "拼", $15, $38
-	charmap "频", $15, $39
-	charmap "贫", $15, $3a
-	charmap "品", $15, $3b
-	charmap "坪", $15, $3c
-	charmap "平", $15, $3d
-	charmap "凭", $15, $3e
-	charmap "评", $15, $3f
-	charmap "屏", $15, $40
-	charmap "坡", $15, $41
-	charmap "泼", $15, $42
-	charmap "婆", $15, $43
-	charmap "破", $15, $44
-	charmap "魄", $15, $45
-	charmap "迫", $15, $46
-	charmap "扑", $15, $47
-	charmap "铺", $15, $48
-	charmap "普", $15, $49
-	charmap "谱", $15, $4a
-	charmap "瀑", $15, $60
-	charmap "期", $15, $61
-	charmap "欺", $15, $62
-	charmap "栖", $15, $63
-	charmap "漆", $15, $64
-	charmap "其", $15, $65
-	charmap "奇", $15, $66
-	charmap "齐", $15, $67
-	charmap "旗", $15, $68
-	charmap "祈", $15, $69
-	charmap "骑", $15, $6a
-	charmap "起", $15, $6b
-	charmap "岂", $15, $6c
-	charmap "启", $15, $6d
-	charmap "器", $15, $6e
-	charmap "气", $15, $6f
-	charmap "迄", $15, $70
-	charmap "弃", $15, $71
-	charmap "汽", $15, $72
-	charmap "泣", $15, $73
-	charmap "恰", $15, $74
-	charmap "牵", $15, $75
-	charmap "千", $15, $76
-	charmap "迁", $15, $77
-	charmap "签", $15, $78
-	charmap "钱", $15, $79
-	charmap "钳", $15, $7a
-	charmap "前", $15, $7b
-	charmap "潜", $15, $7c
-	charmap "浅", $15, $7d
-	charmap "欠", $15, $7e
-	charmap "歉", $15, $7f
-	charmap "枪", $15, $80
-	charmap "墙", $15, $81
-	charmap "强", $15, $82
-	charmap "抢", $15, $83
-	charmap "敲", $15, $84
-	charmap "悄", $15, $85
-	charmap "桥", $15, $86
-	charmap "瞧", $15, $87
-	charmap "乔", $15, $88
-	charmap "巧", $15, $89
-	charmap "翘", $15, $8a
-	charmap "俏", $15, $8b
-	charmap "窍", $15, $8c
-	charmap "切", $15, $8d
-	charmap "且", $15, $8e
-	charmap "怯", $15, $8f
-	charmap "窃", $15, $90
-	charmap "侵", $15, $91
-	charmap "亲", $15, $92
-	charmap "勤", $15, $93
-	charmap "寝", $15, $94
-	charmap "青", $15, $95
-	charmap "轻", $15, $96
-	charmap "倾", $15, $97
-	charmap "清", $15, $98
-	charmap "晴", $15, $99
-	charmap "情", $15, $9a
-	charmap "请", $15, $9b
-	charmap "庆", $15, $9c
-	charmap "穷", $15, $9d
-	charmap "秋", $15, $9e
-	charmap "丘", $15, $9f
-	charmap "球", $15, $a0
-	charmap "求", $15, $a1
-	charmap "区", $15, $a2
-	charmap "曲", $15, $a3
-	charmap "躯", $15, $a4
-	charmap "驱", $15, $a5
-	charmap "取", $15, $a6
-	charmap "趣", $15, $a7
-	charmap "去", $15, $a8
-	charmap "圈", $15, $a9
-	charmap "全", $15, $aa
-	charmap "痊", $15, $ab
-	charmap "拳", $15, $ac
-	charmap "犬", $15, $ad
-	charmap "券", $15, $ae
-	charmap "劝", $15, $af
-	charmap "缺", $15, $b0
-	charmap "却", $15, $b1
-	charmap "确", $15, $b2
-	charmap "雀", $15, $b3
-	charmap "裙", $15, $b4
-	charmap "群", $15, $b5
-	charmap "然", $15, $b6
-	charmap "燃", $15, $b7
-	charmap "染", $15, $b8
-	charmap "让", $15, $b9
-	charmap "饶", $15, $ba
-	charmap "扰", $15, $bb
-	charmap "绕", $15, $bc
-	charmap "热", $15, $bd
-	charmap "仁", $15, $be
-	charmap "人", $15, $bf
-	charmap "忍", $15, $c0
-	charmap "韧", $15, $c1
-	charmap "任", $15, $c2
-	charmap "认", $15, $c3
-	charmap "刃", $15, $c4
-	charmap "扔", $15, $c5
-	charmap "仍", $15, $c6
-	charmap "日", $15, $c7
-	charmap "茸", $15, $c8
-	charmap "荣", $15, $c9
-	charmap "融", $15, $ca
-	charmap "熔", $15, $cb
-	charmap "溶", $15, $cc
-	charmap "容", $15, $cd
-	charmap "绒", $15, $ce
-	charmap "柔", $15, $cf
-	charmap "肉", $15, $d0
-	charmap "如", $15, $d1
-	charmap "入", $15, $d2
-	charmap "软", $15, $d3
-	charmap "瑞", $15, $d4
-	charmap "锐", $15, $d5
-	charmap "润", $15, $d6
-	charmap "若", $15, $d7
-	charmap "弱", $15, $d8
-	charmap "撒", $15, $d9
-	charmap "洒", $15, $da
-	charmap "塞", $15, $db
-	charmap "赛", $15, $dc
-	charmap "三", $15, $dd
-	charmap "散", $15, $de
-	charmap "扫", $15, $df
-	charmap "色", $15, $e0
-	charmap "涩", $15, $e1
-	charmap "森", $15, $e2
-	charmap "僧", $15, $e3
-	charmap "杀", $15, $e4
-	charmap "沙", $15, $e5
-	charmap "纱", $15, $e6
-	charmap "啥", $15, $e7
-	charmap "煞", $15, $e8
-	charmap "晒", $15, $e9
-	charmap "珊", $15, $ea
-	charmap "山", $15, $eb
-	charmap "删", $15, $ec
-	charmap "闪", $15, $ed
-	charmap "擅", $15, $ee
-	charmap "善", $15, $ef
-	charmap "伤", $15, $f0
-	charmap "商", $15, $f1
-	charmap "赏", $15, $f2
-	charmap "上", $15, $f3
-	charmap "尚", $15, $f4
-	charmap "稍", $15, $f5
-	charmap "烧", $15, $f6
-	charmap "少", $15, $f7
-	charmap "哨", $15, $f8
-	charmap "绍", $15, $f9
-	charmap "蛇", $15, $fa
-	charmap "舌", $15, $fb
-	charmap "舍", $15, $fc
-	charmap "摄", $16, $01
-	charmap "射", $16, $02
-	charmap "涉", $16, $03
-	charmap "社", $16, $04
-	charmap "设", $16, $05
-	charmap "申", $16, $06
-	charmap "伸", $16, $07
-	charmap "身", $16, $08
-	charmap "深", $16, $09
-	charmap "绅", $16, $0a
-	charmap "神", $16, $0b
-	charmap "审", $16, $0c
-	charmap "甚", $16, $0d
-	charmap "声", $16, $0e
-	charmap "生", $16, $0f
-	charmap "升", $16, $10
-	charmap "绳", $16, $11
-	charmap "盛", $16, $12
-	charmap "剩", $16, $13
-	charmap "胜", $16, $17
-	charmap "圣", $16, $18
-	charmap "师", $16, $19
-	charmap "失", $16, $1a
-	charmap "狮", $16, $1b
-	charmap "施", $16, $1c
-	charmap "诗", $16, $1d
-	charmap "十", $16, $1e
-	charmap "石", $16, $1f
-	charmap "拾", $16, $20
-	charmap "时", $16, $21
-	charmap "什", $16, $22
-	charmap "食", $16, $23
-	charmap "实", $16, $24
-	charmap "识", $16, $25
-	charmap "史", $16, $26
-	charmap "矢", $16, $27
-	charmap "使", $16, $28
-	charmap "始", $16, $29
-	charmap "式", $16, $2a
-	charmap "示", $16, $2b
-	charmap "士", $16, $2c
-	charmap "世", $16, $2d
-	charmap "事", $16, $2e
-	charmap "拭", $16, $2f
-	charmap "势", $16, $30
-	charmap "是", $16, $31
-	charmap "噬", $16, $32
-	charmap "适", $16, $33
-	charmap "释", $16, $34
-	charmap "饰", $16, $35
-	charmap "市", $16, $36
-	charmap "室", $16, $37
-	charmap "视", $16, $38
-	charmap "试", $16, $39
-	charmap "收", $16, $3a
-	charmap "手", $16, $3b
-	charmap "首", $16, $3c
-	charmap "守", $16, $3d
-	charmap "授", $16, $3e
-	charmap "售", $16, $3f
-	charmap "受", $16, $40
-	charmap "兽", $16, $41
-	charmap "梳", $16, $42
-	charmap "殊", $16, $43
-	charmap "输", $16, $44
-	charmap "叔", $16, $45
-	charmap "舒", $16, $46
-	charmap "淑", $16, $47
-	charmap "疏", $16, $48
-	charmap "书", $16, $49
-	charmap "孰", $16, $4a
-	charmap "熟", $16, $60
-	charmap "暑", $16, $61
-	charmap "署", $16, $62
-	charmap "鼠", $16, $63
-	charmap "属", $16, $64
-	charmap "术", $16, $65
-	charmap "树", $16, $66
-	charmap "束", $16, $67
-	charmap "数", $16, $68
-	charmap "刷", $16, $69
-	charmap "耍", $16, $6a
-	charmap "摔", $16, $6b
-	charmap "帅", $16, $6c
-	charmap "霜", $16, $6d
-	charmap "双", $16, $6e
-	charmap "爽", $16, $6f
-	charmap "谁", $16, $70
-	charmap "水", $16, $71
-	charmap "睡", $16, $72
-	charmap "瞬", $16, $73
-	charmap "顺", $16, $74
-	charmap "舜", $16, $75
-	charmap "说", $16, $76
-	charmap "烁", $16, $77
-	charmap "斯", $16, $78
-	charmap "撕", $16, $79
-	charmap "嘶", $16, $7a
-	charmap "思", $16, $7b
-	charmap "司", $16, $7c
-	charmap "丝", $16, $7d
-	charmap "死", $16, $7e
-	charmap "肆", $16, $7f
-	charmap "四", $16, $80
-	charmap "似", $16, $81
-	charmap "饲", $16, $82
-	charmap "松", $16, $83
-	charmap "送", $16, $84
-	charmap "搜", $16, $85
-	charmap "艘", $16, $86
-	charmap "苏", $16, $87
-	charmap "俗", $16, $88
-	charmap "素", $16, $89
-	charmap "速", $16, $8a
-	charmap "宿", $16, $8b
-	charmap "诉", $16, $8c
-	charmap "酸", $16, $8d
-	charmap "算", $16, $8e
-	charmap "虽", $16, $8f
-	charmap "随", $16, $90
-	charmap "碎", $16, $91
-	charmap "岁", $16, $92
-	charmap "穗", $16, $93
-	charmap "隧", $16, $94
-	charmap "祟", $16, $95
-	charmap "孙", $16, $96
-	charmap "损", $16, $97
-	charmap "缩", $16, $98
-	charmap "索", $16, $99
-	charmap "锁", $16, $9a
-	charmap "所", $16, $9b
-	charmap "塌", $16, $9c
-	charmap "他", $16, $9d
-	charmap "它", $16, $9e
-	charmap "她", $16, $9f
-	charmap "塔", $16, $a0
-	charmap "踏", $16, $a1
-	charmap "胎", $16, $a2
-	charmap "抬", $16, $a3
-	charmap "台", $16, $a4
-	charmap "泰", $16, $a5
-	charmap "太", $16, $a6
-	charmap "态", $16, $a7
-	charmap "坍", $16, $a8
-	charmap "滩", $16, $a9
-	charmap "坛", $16, $aa
-	charmap "谈", $16, $ab
-	charmap "坦", $16, $ac
-	charmap "毯", $16, $ad
-	charmap "探", $16, $ae
-	charmap "叹", $16, $af
-	charmap "炭", $16, $b0
-	charmap "汤", $16, $b1
-	charmap "堂", $16, $b2
-	charmap "糖", $16, $b3
-	charmap "淌", $16, $b4
-	charmap "趟", $16, $b5
-	charmap "烫", $16, $b6
-	charmap "涛", $16, $b7
-	charmap "桃", $16, $b8
-	charmap "逃", $16, $b9
-	charmap "陶", $16, $ba
-	charmap "讨", $16, $bb
-	charmap "套", $16, $bc
-	charmap "特", $16, $bd
-	charmap "藤", $16, $be
-	charmap "腾", $16, $bf
-	charmap "疼", $16, $c0
-	charmap "梯", $16, $c1
-	charmap "剔", $16, $c2
-	charmap "踢", $16, $c3
-	charmap "提", $16, $c4
-	charmap "题", $16, $c5
-	charmap "啼", $16, $c6
-	charmap "体", $16, $c7
-	charmap "替", $16, $c8
-	charmap "剃", $16, $c9
-	charmap "天", $16, $ca
-	charmap "添", $16, $cb
-	charmap "填", $16, $cc
-	charmap "甜", $16, $cd
-	charmap "舔", $16, $ce
-	charmap "挑", $16, $cf
-	charmap "条", $16, $d0
-	charmap "跳", $16, $d1
-	charmap "贴", $16, $d2
-	charmap "铁", $16, $d3
-	charmap "听", $16, $d4
-	charmap "停", $16, $d5
-	charmap "挺", $16, $d6
-	charmap "通", $16, $d7
-	charmap "桐", $16, $d8
-	charmap "瞳", $16, $d9
-	charmap "同", $16, $da
-	charmap "铜", $16, $db
-	charmap "童", $16, $dc
-	charmap "桶", $16, $dd
-	charmap "统", $16, $de
-	charmap "痛", $16, $df
-	charmap "偷", $16, $e0
-	charmap "投", $16, $e1
-	charmap "头", $16, $e2
-	charmap "透", $16, $e3
-	charmap "突", $16, $e4
-	charmap "图", $16, $e5
-	charmap "途", $16, $e6
-	charmap "涂", $16, $e7
-	charmap "土", $16, $e8
-	charmap "吐", $16, $e9
-	charmap "团", $16, $ea
-	charmap "推", $16, $eb
-	charmap "腿", $16, $ec
-	charmap "退", $16, $ed
-	charmap "吞", $16, $ee
-	charmap "拖", $16, $ef
-	charmap "托", $16, $f0
-	charmap "脱", $16, $f1
-	charmap "妥", $16, $f2
-	charmap "拓", $16, $f3
-	charmap "挖", $16, $f4
-	charmap "哇", $16, $f5
-	charmap "蛙", $16, $f6
-	charmap "娃", $16, $f7
-	charmap "瓦", $16, $f8
-	charmap "外", $16, $f9
-	charmap "弯", $16, $fa
-	charmap "玩", $16, $fb
-	charmap "顽", $16, $fc
-	charmap "完", $17, $01
-	charmap "碗", $17, $02
-	charmap "晚", $17, $03
-	charmap "万", $17, $04
-	charmap "腕", $17, $05
-	charmap "汪", $17, $06
-	charmap "王", $17, $07
-	charmap "亡", $17, $08
-	charmap "网", $17, $09
-	charmap "往", $17, $0a
-	charmap "旺", $17, $0b
-	charmap "望", $17, $0c
-	charmap "忘", $17, $0d
-	charmap "威", $17, $0e
-	charmap "微", $17, $0f
-	charmap "危", $17, $10
-	charmap "违", $17, $11
-	charmap "围", $17, $12
-	charmap "为", $17, $13
-	charmap "维", $17, $17
-	charmap "委", $17, $18
-	charmap "伟", $17, $19
-	charmap "伪", $17, $1a
-	charmap "尾", $17, $1b
-	charmap "未", $17, $1c
-	charmap "味", $17, $1d
-	charmap "畏", $17, $1e
-	charmap "胃", $17, $1f
-	charmap "喂", $17, $20
-	charmap "位", $17, $21
-	charmap "谓", $17, $22
-	charmap "慰", $17, $23
-	charmap "卫", $17, $24
-	charmap "温", $17, $25
-	charmap "蚊", $17, $26
-	charmap "文", $17, $27
-	charmap "闻", $17, $28
-	charmap "纹", $17, $29
-	charmap "吻", $17, $2a
-	charmap "稳", $17, $2b
-	charmap "问", $17, $2c
-	charmap "嗡", $17, $2d
-	charmap "翁", $17, $2e
-	charmap "蜗", $17, $2f
-	charmap "涡", $17, $30
-	charmap "我", $17, $31
-	charmap "卧", $17, $32
-	charmap "握", $17, $33
-	charmap "呜", $17, $34
-	charmap "乌", $17, $35
-	charmap "污", $17, $36
-	charmap "屋", $17, $37
-	charmap "无", $17, $38
-	charmap "吾", $17, $39
-	charmap "武", $17, $3a
-	charmap "五", $17, $3b
-	charmap "午", $17, $3c
-	charmap "舞", $17, $3d
-	charmap "伍", $17, $3e
-	charmap "雾", $17, $3f
-	charmap "物", $17, $40
-	charmap "勿", $17, $41
-	charmap "务", $17, $42
-	charmap "悟", $17, $43
-	charmap "误", $17, $44
-	charmap "昔", $17, $45
-	charmap "西", $17, $46
-	charmap "嘻", $17, $47
-	charmap "吸", $17, $48
-	charmap "稀", $17, $49
-	charmap "息", $17, $4a
-	charmap "希", $17, $60
-	charmap "膝", $17, $61
-	charmap "惜", $17, $62
-	charmap "犀", $17, $63
-	charmap "袭", $17, $64
-	charmap "习", $17, $65
-	charmap "喜", $17, $66
-	charmap "洗", $17, $67
-	charmap "系", $17, $68
-	charmap "隙", $17, $69
-	charmap "戏", $17, $6a
-	charmap "细", $17, $6b
-	charmap "瞎", $17, $6c
-	charmap "霞", $17, $6d
-	charmap "侠", $17, $6e
-	charmap "下", $17, $6f
-	charmap "厦", $17, $70
-	charmap "夏", $17, $71
-	charmap "吓", $17, $72
-	charmap "掀", $17, $73
-	charmap "先", $17, $74
-	charmap "鲜", $17, $75
-	charmap "贤", $17, $76
-	charmap "闲", $17, $77
-	charmap "嫌", $17, $78
-	charmap "显", $17, $79
-	charmap "险", $17, $7a
-	charmap "现", $17, $7b
-	charmap "羡", $17, $7c
-	charmap "宪", $17, $7d
-	charmap "陷", $17, $7e
-	charmap "限", $17, $7f
-	charmap "线", $17, $80
-	charmap "相", $17, $81
-	charmap "厢", $17, $82
-	charmap "香", $17, $83
-	charmap "箱", $17, $84
-	charmap "乡", $17, $85
-	charmap "翔", $17, $86
-	charmap "详", $17, $87
-	charmap "想", $17, $88
-	charmap "响", $17, $89
-	charmap "享", $17, $8a
-	charmap "项", $17, $8b
-	charmap "巷", $17, $8c
-	charmap "像", $17, $8d
-	charmap "向", $17, $8e
-	charmap "象", $17, $8f
-	charmap "削", $17, $90
-	charmap "嚣", $17, $91
-	charmap "销", $17, $92
-	charmap "消", $17, $93
-	charmap "晓", $17, $94
-	charmap "小", $17, $95
-	charmap "孝", $17, $96
-	charmap "校", $17, $97
-	charmap "肖", $17, $98
-	charmap "啸", $17, $99
-	charmap "笑", $17, $9a
-	charmap "效", $17, $9b
-	charmap "些", $17, $9c
-	charmap "歇", $17, $9d
-	charmap "蝎", $17, $9e
-	charmap "协", $17, $9f
-	charmap "携", $17, $a0
-	charmap "邪", $17, $a1
-	charmap "斜", $17, $a2
-	charmap "谐", $17, $a3
-	charmap "写", $17, $a4
-	charmap "械", $17, $a5
-	charmap "蟹", $17, $a6
-	charmap "谢", $17, $a7
-	charmap "欣", $17, $a8
-	charmap "辛", $17, $a9
-	charmap "新", $17, $aa
-	charmap "心", $17, $ab
-	charmap "信", $17, $ac
-	charmap "星", $17, $ad
-	charmap "兴", $17, $ae
-	charmap "型", $17, $af
-	charmap "形", $17, $b0
-	charmap "行", $17, $b1
-	charmap "醒", $17, $b2
-	charmap "幸", $17, $b3
-	charmap "杏", $17, $b4
-	charmap "性", $17, $b5
-	charmap "姓", $17, $b6
-	charmap "兄", $17, $b7
-	charmap "凶", $17, $b8
-	charmap "胸", $17, $b9
-	charmap "汹", $17, $ba
-	charmap "雄", $17, $bb
-	charmap "熊", $17, $bc
-	charmap "休", $17, $bd
-	charmap "修", $17, $be
-	charmap "羞", $17, $bf
-	charmap "秀", $17, $c0
-	charmap "需", $17, $c1
-	charmap "虚", $17, $c2
-	charmap "嘘", $17, $c3
-	charmap "须", $17, $c4
-	charmap "许", $17, $c5
-	charmap "序", $17, $c6
-	charmap "续", $17, $c7
-	charmap "喧", $17, $c8
-	charmap "宣", $17, $c9
-	charmap "悬", $17, $ca
-	charmap "旋", $17, $cb
-	charmap "选", $17, $cc
-	charmap "眩", $17, $cd
-	charmap "绚", $17, $ce
-	charmap "学", $17, $cf
-	charmap "穴", $17, $d0
-	charmap "雪", $17, $d1
-	charmap "血", $17, $d2
-	charmap "询", $17, $d3
-	charmap "寻", $17, $d4
-	charmap "驯", $17, $d5
-	charmap "巡", $17, $d6
-	charmap "训", $17, $d7
-	charmap "逊", $17, $d8
-	charmap "迅", $17, $d9
-	charmap "压", $17, $da
-	charmap "鸦", $17, $db
-	charmap "鸭", $17, $dc
-	charmap "呀", $17, $dd
-	charmap "丫", $17, $de
-	charmap "芽", $17, $df
-	charmap "牙", $17, $e0
-	charmap "雅", $17, $e1
-	charmap "亚", $17, $e2
-	charmap "讶", $17, $e3
-	charmap "咽", $17, $e4
-	charmap "烟", $17, $e5
-	charmap "严", $17, $e6
-	charmap "研", $17, $e7
-	charmap "岩", $17, $e8
-	charmap "延", $17, $e9
-	charmap "言", $17, $ea
-	charmap "颜", $17, $eb
-	charmap "炎", $17, $ec
-	charmap "沿", $17, $ed
-	charmap "奄", $17, $ee
-	charmap "掩", $17, $ef
-	charmap "眼", $17, $f0
-	charmap "演", $17, $f1
-	charmap "厌", $17, $f2
-	charmap "雁", $17, $f3
-	charmap "彦", $17, $f4
-	charmap "焰", $17, $f5
-	charmap "验", $17, $f6
-	charmap "扬", $17, $f7
-	charmap "羊", $17, $f8
-	charmap "洋", $17, $f9
-	charmap "阳", $17, $fa
-	charmap "仰", $17, $fb
-	charmap "痒", $17, $fc
-	charmap "养", $18, $01
-	charmap "样", $18, $02
-	charmap "漾", $18, $03
-	charmap "腰", $18, $04
-	charmap "妖", $18, $05
-	charmap "摇", $18, $06
-	charmap "遥", $18, $07
-	charmap "咬", $18, $08
-	charmap "药", $18, $09
-	charmap "要", $18, $0a
-	charmap "耀", $18, $0b
-	charmap "椰", $18, $0c
-	charmap "耶", $18, $0d
-	charmap "爷", $18, $0e
-	charmap "野", $18, $0f
-	charmap "也", $18, $10
-	charmap "页", $18, $11
-	charmap "业", $18, $12
-	charmap "叶", $18, $13
-	charmap "夜", $18, $17
-	charmap "液", $18, $18
-	charmap "一", $18, $19
-	charmap "依", $18, $1a
-	charmap "伊", $18, $1b
-	charmap "衣", $18, $1c
-	charmap "遗", $18, $1d
-	charmap "移", $18, $1e
-	charmap "仪", $18, $1f
-	charmap "疑", $18, $20
-	charmap "已", $18, $21
-	charmap "以", $18, $22
-	charmap "艺", $18, $23
-	charmap "易", $18, $24
-	charmap "逸", $18, $25
-	charmap "亦", $18, $26
-	charmap "意", $18, $27
-	charmap "毅", $18, $28
-	charmap "忆", $18, $29
-	charmap "义", $18, $2a
-	charmap "益", $18, $2b
-	charmap "溢", $18, $2c
-	charmap "议", $18, $2d
-	charmap "谊", $18, $2e
-	charmap "译", $18, $2f
-	charmap "异", $18, $30
-	charmap "翼", $18, $31
-	charmap "因", $18, $32
-	charmap "音", $18, $33
-	charmap "阴", $18, $34
-	charmap "银", $18, $35
-	charmap "饮", $18, $36
-	charmap "引", $18, $37
-	charmap "隐", $18, $38
-	charmap "印", $18, $39
-	charmap "英", $18, $3a
-	charmap "樱", $18, $3b
-	charmap "鹰", $18, $3c
-	charmap "应", $18, $3d
-	charmap "营", $18, $3e
-	charmap "迎", $18, $3f
-	charmap "赢", $18, $40
-	charmap "盈", $18, $41
-	charmap "影", $18, $42
-	charmap "颖", $18, $43
-	charmap "硬", $18, $44
-	charmap "映", $18, $45
-	charmap "哟", $18, $46
-	charmap "拥", $18, $47
-	charmap "蛹", $18, $48
-	charmap "泳", $18, $49
-	charmap "涌", $18, $4a
-	charmap "永", $18, $60
-	charmap "勇", $18, $61
-	charmap "用", $18, $62
-	charmap "幽", $18, $63
-	charmap "优", $18, $64
-	charmap "悠", $18, $65
-	charmap "忧", $18, $66
-	charmap "尤", $18, $67
-	charmap "由", $18, $68
-	charmap "邮", $18, $69
-	charmap "犹", $18, $6a
-	charmap "油", $18, $6b
-	charmap "游", $18, $6c
-	charmap "有", $18, $6d
-	charmap "友", $18, $6e
-	charmap "右", $18, $6f
-	charmap "诱", $18, $70
-	charmap "又", $18, $71
-	charmap "幼", $18, $72
-	charmap "于", $18, $73
-	charmap "余", $18, $74
-	charmap "鱼", $18, $75
-	charmap "愉", $18, $76
-	charmap "渔", $18, $77
-	charmap "予", $18, $78
-	charmap "雨", $18, $79
-	charmap "与", $18, $7a
-	charmap "屿", $18, $7b
-	charmap "语", $18, $7c
-	charmap "羽", $18, $7d
-	charmap "玉", $18, $7e
-	charmap "域", $18, $7f
-	charmap "郁", $18, $80
-	charmap "吁", $18, $81
-	charmap "遇", $18, $82
-	charmap "御", $18, $83
-	charmap "愈", $18, $84
-	charmap "欲", $18, $85
-	charmap "狱", $18, $86
-	charmap "育", $18, $87
-	charmap "裕", $18, $88
-	charmap "预", $18, $89
-	charmap "豫", $18, $8a
-	charmap "冤", $18, $8b
-	charmap "元", $18, $8c
-	charmap "原", $18, $8d
-	charmap "园", $18, $8e
-	charmap "员", $18, $8f
-	charmap "圆", $18, $90
-	charmap "源", $18, $91
-	charmap "缘", $18, $92
-	charmap "远", $18, $93
-	charmap "苑", $18, $94
-	charmap "愿", $18, $95
-	charmap "怨", $18, $96
-	charmap "约", $18, $97
-	charmap "越", $18, $98
-	charmap "跃", $18, $99
-	charmap "钥", $18, $9a
-	charmap "月", $18, $9b
-	charmap "悦", $18, $9c
-	charmap "阅", $18, $9d
-	charmap "云", $18, $9e
-	charmap "允", $18, $9f
-	charmap "运", $18, $a0
-	charmap "晕", $18, $a1
-	charmap "杂", $18, $a2
-	charmap "栽", $18, $a3
-	charmap "哉", $18, $a4
-	charmap "灾", $18, $a5
-	charmap "载", $18, $a6
-	charmap "再", $18, $a7
-	charmap "在", $18, $a8
-	charmap "咱", $18, $a9
-	charmap "攒", $18, $aa
-	charmap "暂", $18, $ab
-	charmap "赞", $18, $ac
-	charmap "脏", $18, $ad
-	charmap "糟", $18, $ae
-	charmap "早", $18, $af
-	charmap "澡", $18, $b0
-	charmap "躁", $18, $b1
-	charmap "造", $18, $b2
-	charmap "责", $18, $b3
-	charmap "择", $18, $b4
-	charmap "则", $18, $b5
-	charmap "泽", $18, $b6
-	charmap "怎", $18, $b7
-	charmap "增", $18, $b8
-	charmap "曾", $18, $b9
-	charmap "赠", $18, $ba
-	charmap "扎", $18, $bb
-	charmap "闸", $18, $bc
-	charmap "眨", $18, $bd
-	charmap "栅", $18, $be
-	charmap "榨", $18, $bf
-	charmap "乍", $18, $c0
-	charmap "炸", $18, $c1
-	charmap "诈", $18, $c2
-	charmap "窄", $18, $c3
-	charmap "粘", $18, $c4
-	charmap "斩", $18, $c5
-	charmap "展", $18, $c6
-	charmap "栈", $18, $c7
-	charmap "占", $18, $c8
-	charmap "战", $18, $c9
-	charmap "站", $18, $ca
-	charmap "湛", $18, $cb
-	charmap "章", $18, $cc
-	charmap "彰", $18, $cd
-	charmap "张", $18, $ce
-	charmap "掌", $18, $cf
-	charmap "丈", $18, $d0
-	charmap "帐", $18, $d1
-	charmap "仗", $18, $d2
-	charmap "胀", $18, $d3
-	charmap "障", $18, $d4
-	charmap "招", $18, $d5
-	charmap "昭", $18, $d6
-	charmap "找", $18, $d7
-	charmap "沼", $18, $d8
-	charmap "照", $18, $d9
-	charmap "罩", $18, $da
-	charmap "兆", $18, $db
-	charmap "遮", $18, $dc
-	charmap "折", $18, $dd
-	charmap "辙", $18, $de
-	charmap "者", $18, $df
-	charmap "这", $18, $e0
-	charmap "珍", $18, $e1
-	charmap "真", $18, $e2
-	charmap "贞", $18, $e3
-	charmap "针", $18, $e4
-	charmap "震", $18, $e5
-	charmap "镇", $18, $e6
-	charmap "阵", $18, $e7
-	charmap "蒸", $18, $e8
-	charmap "挣", $18, $e9
-	charmap "征", $18, $ea
-	charmap "争", $18, $eb
-	charmap "整", $18, $ec
-	charmap "拯", $18, $ed
-	charmap "正", $18, $ee
-	charmap "政", $18, $ef
-	charmap "证", $18, $f0
-	charmap "枝", $18, $f1
-	charmap "吱", $18, $f2
-	charmap "知", $18, $f3
-	charmap "汁", $18, $f4
-	charmap "之", $18, $f5
-	charmap "织", $18, $f6
-	charmap "职", $18, $f7
-	charmap "直", $18, $f8
-	charmap "植", $18, $f9
-	charmap "殖", $18, $fa
-	charmap "执", $18, $fb
-	charmap "值", $18, $fc
-	charmap "指", $20, $01
-	charmap "止", $20, $02
-	charmap "只", $20, $03
-	charmap "纸", $20, $04
-	charmap "志", $20, $05
-	charmap "掷", $20, $06
-	charmap "至", $20, $07
-	charmap "致", $20, $08
-	charmap "置", $20, $09
-	charmap "制", $20, $0a
-	charmap "智", $20, $0b
-	charmap "质", $20, $0c
-	charmap "炙", $20, $0d
-	charmap "治", $20, $0e
-	charmap "中", $20, $0f
-	charmap "忠", $20, $10
-	charmap "钟", $20, $11
-	charmap "衷", $20, $12
-	charmap "终", $20, $13
-	charmap "种", $20, $17
-	charmap "重", $20, $18
-	charmap "众", $20, $19
-	charmap "周", $20, $1a
-	charmap "咒", $20, $1b
-	charmap "宙", $20, $1c
-	charmap "珠", $20, $1d
-	charmap "蛛", $20, $1e
-	charmap "朱", $20, $1f
-	charmap "猪", $20, $20
-	charmap "诸", $20, $21
-	charmap "逐", $20, $22
-	charmap "主", $20, $23
-	charmap "著", $20, $24
-	charmap "柱", $20, $25
-	charmap "助", $20, $26
-	charmap "筑", $20, $27
-	charmap "住", $20, $28
-	charmap "注", $20, $29
-	charmap "祝", $20, $2a
-	charmap "抓", $20, $2b
-	charmap "爪", $20, $2c
-	charmap "专", $20, $2d
-	charmap "砖", $20, $2e
-	charmap "转", $20, $2f
-	charmap "赚", $20, $30
-	charmap "庄", $20, $31
-	charmap "装", $20, $32
-	charmap "撞", $20, $33
-	charmap "状", $20, $34
-	charmap "追", $20, $35
-	charmap "准", $20, $36
-	charmap "捉", $20, $37
-	charmap "啄", $20, $38
-	charmap "着", $20, $39
-	charmap "灼", $20, $3a
-	charmap "浊", $20, $3b
-	charmap "咨", $20, $3c
-	charmap "资", $20, $3d
-	charmap "姿", $20, $3e
-	charmap "滋", $20, $3f
-	charmap "紫", $20, $40
-	charmap "仔", $20, $41
-	charmap "子", $20, $42
-	charmap "自", $20, $43
-	charmap "字", $20, $44
-	charmap "踪", $20, $45
-	charmap "宗", $20, $46
-	charmap "总", $20, $47
-	charmap "纵", $20, $48
-	charmap "走", $20, $49
-	charmap "奏", $20, $4a
-	charmap "揍", $20, $60
-	charmap "足", $20, $61
-	charmap "族", $20, $62
-	charmap "诅", $20, $63
-	charmap "阻", $20, $64
-	charmap "组", $20, $65
-	charmap "钻", $20, $66
-	charmap "嘴", $20, $67
-	charmap "醉", $20, $68
-	charmap "最", $20, $69
-	charmap "尊", $20, $6a
-	charmap "遵", $20, $6b
-	charmap "昨", $20, $6c
-	charmap "左", $20, $6d
-	charmap "佐", $20, $6e
-	charmap "做", $20, $6f
-	charmap "作", $20, $70
-	charmap "坐", $20, $71
-	charmap "座", $20, $72
-	charmap "伽", $20, $73
-	charmap "侑", $20, $74
-	charmap "冥", $20, $75
-	charmap "诶", $20, $76
-	charmap "谧", $20, $77
-	charmap "阱", $20, $78
-	charmap "叟", $20, $79
-	charmap "坂", $20, $7a
-	charmap "茉", $20, $7b
-	charmap "茏", $20, $7c
-	charmap "茜", $20, $7d
-	charmap "茱", $20, $7e
-	charmap "莓", $20, $7f
-	charmap "尬", $20, $80
-	charmap "尴", $20, $81
-	charmap "忒", $20, $82
-	charmap "叽", $20, $83
-	charmap "呃", $20, $84
-	charmap "呗", $20, $85
-	charmap "呱", $20, $86
-	charmap "咚", $20, $87
-	charmap "呦", $20, $88
-	charmap "哐", $20, $89
-	charmap "哒", $20, $8a
-	charmap "咧", $20, $8b
-	charmap "咦", $20, $8c
-	charmap "哔", $20, $8d
-	charmap "咻", $20, $8e
-	charmap "咿", $20, $8f
-	charmap "咩", $20, $90
-	charmap "咪", $20, $91
-	charmap "哞", $20, $92
-	charmap "唔", $20, $93
-	charmap "喵", $20, $94
-	charmap "唷", $20, $95
-	charmap "嗒", $20, $96
-	charmap "啾", $20, $97
-	charmap "喽", $20, $98
-	charmap "喔", $20, $99
-	charmap "喙", $20, $9a
-	charmap "嗷", $20, $9b
-	charmap "嘟", $20, $9c
-	charmap "嗬", $20, $9d
-	charmap "嗦", $20, $9e
-	charmap "嗝", $20, $9f
-	charmap "嗯", $20, $a0
-	charmap "嗨", $20, $a1
-	charmap "嘞", $20, $a2
-	charmap "噗", $20, $a3
-	charmap "噢", $20, $a4
-	charmap "噜", $20, $a5
-	charmap "噫", $20, $a6
-	charmap "嚯", $20, $a7
-	charmap "囔", $20, $a8
-	charmap "犷", $20, $a9
-	charmap "狃", $20, $aa
-	charmap "狩", $20, $ab
-	charmap "獠", $20, $ac
-	charmap "馍", $20, $ad
-	charmap "憬", $20, $ae
-	charmap "憧", $20, $af
-	charmap "渚", $20, $b0
-	charmap "漩", $20, $b1
-	charmap "逅", $20, $b2
-	charmap "邂", $20, $b3
-	charmap "咫", $20, $b4
-	charmap "娴", $20, $b5
-	charmap "孢", $20, $b6
-	charmap "绯", $20, $b7
-	charmap "缇", $20, $b8
-	charmap "缥", $20, $b9
-	charmap "琪", $20, $ba
-	charmap "瑜", $20, $bb
-	charmap "瑙", $20, $bc
-	charmap "杵", $20, $bd
-	charmap "柚", $20, $be
-	charmap "栎", $20, $bf
-	charmap "桧", $20, $c0
-	charmap "榛", $20, $c1
-	charmap "昵", $20, $c2
-	charmap "毽", $20, $c3
-	charmap "斐", $20, $c4
-	charmap "炫", $20, $c5
-	charmap "烊", $20, $c6
-	charmap "祠", $20, $c7
-	charmap "祺", $20, $c8
-	charmap "砺", $20, $c9
-	charmap "砥", $20, $ca
-	charmap "睐", $20, $cb
-	charmap "瞌", $20, $cc
-	charmap "铛", $20, $cd
-	charmap "锃", $20, $ce
-	charmap "锵", $20, $cf
-	charmap "镖", $20, $d0
-	charmap "黏", $20, $d1
-	charmap "鹉", $20, $d2
-	charmap "鹦", $20, $d3
-	charmap "癖", $20, $d4
-	charmap "聆", $20, $d5
-	charmap "蚪", $20, $d6
-	charmap "蜓", $20, $d7
-	charmap "蜻", $20, $d8
-	charmap "蜷", $20, $d9
-	charmap "螂", $20, $da
-	charmap "蝠", $20, $db
-	charmap "蝌", $20, $dc
-	charmap "螳", $20, $dd
-	charmap "罄", $20, $de
-	charmap "竺", $20, $df
-	charmap "舻", $20, $e0
-	charmap "袈", $20, $e1
-	charmap "裟", $20, $e2
-	charmap "翩", $20, $e3
-	charmap "貘", $20, $e4
-	charmap "雳", $20, $e5
-	charmap "鳄", $20, $e6
-	charmap "魅", $20, $e7
-	charmap "麒", $20, $e8
-	charmap "麟", $20, $e9
-	charmap "鼾", $20, $ea
-	; charmap "·", $20, $eb ; CHS: charmap.asm maps it
-	charmap "—", $20, $ec
-	charmap "〇", $20, $ed
-	charmap "啰", $20, $ee
-	charmap "颁", $20, $ef
-	charmap "七", $20, $f0
-	charmap "乳", $20, $f1
-	charmap "亢", $20, $f2
-	charmap "伫", $20, $f3
-	charmap "倦", $20, $f4
-	charmap "偎", $20, $f5
-	charmap "兔", $20, $f6
-	charmap "凛", $20, $f7
-	charmap "凝", $20, $f8
-	charmap "凸", $20, $f9
-	charmap "凹", $20, $fa
-	charmap "勒", $20, $fb
-	charmap "卓", $20, $fc
-	charmap "卵", $22, $01
-	charmap "叼", $22, $02
-	charmap "吠", $22, $03
-	charmap "呈", $22, $04
-	charmap "哑", $22, $05
-	charmap "哺", $22, $06
-	charmap "唯", $22, $07
-	charmap "唾", $22, $08
-	charmap "啃", $22, $09
-	charmap "嗅", $22, $0a
-	charmap "嗽", $22, $0b
-	charmap "境", $22, $0c
-	charmap "壤", $22, $0d
-	charmap "壮", $22, $0e
-	charmap "妄", $22, $0f
-	charmap "嬉", $22, $10
-	charmap "孔", $22, $11
-	charmap "宜", $22, $12
-	charmap "寞", $22, $13
-	charmap "寿", $22, $17
-	charmap "履", $22, $18
-	charmap "峭", $22, $19
-	charmap "崽", $22, $1a
-	charmap "巢", $22, $1b
-	charmap "廓", $22, $1c
-	charmap "循", $22, $1d
-	charmap "忌", $22, $1e
-	charmap "恙", $22, $1f
-	charmap "惹", $22, $20
-	charmap "慎", $22, $21
-	charmap "慑", $22, $22
-	charmap "憨", $22, $23
-	charmap "懈", $22, $24
-	charmap "懦", $22, $25
-	charmap "抑", $22, $26
-	charmap "抚", $22, $27
-	charmap "抡", $22, $28
-	charmap "拂", $22, $29
-	charmap "拟", $22, $2a
-	charmap "拧", $22, $2b
-	charmap "挂", $22, $2c
-	charmap "搏", $22, $2d
-	charmap "摁", $22, $2e
-	charmap "支", $22, $2f
-	charmap "暹", $22, $30
-	charmap "梁", $22, $31
-	charmap "棘", $22, $32
-	charmap "横", $22, $33
-	charmap "橡", $22, $34
-	charmap "歪", $22, $35
-	charmap "沐", $22, $36
-	charmap "沸", $22, $37
-	charmap "沾", $22, $38
-	charmap "泉", $22, $39
-	charmap "泌", $22, $3a
-	charmap "泪", $22, $3b
-	charmap "浴", $22, $3c
-	charmap "涕", $22, $3d
-	charmap "涨", $22, $3e
-	charmap "渗", $22, $3f
-	charmap "渣", $22, $40
-	charmap "湍", $22, $41
-	charmap "湿", $22, $42
-	charmap "漏", $22, $43
-	charmap "澈", $22, $44
-	charmap "澜", $22, $45
-	charmap "烤", $22, $46
-	charmap "焕", $22, $47
-	charmap "燥", $22, $48
-	charmap "牢", $22, $49
-	charmap "犄", $22, $4a
-	charmap "狐", $22, $60
-	charmap "狸", $22, $61
-	charmap "琵", $22, $62
-	charmap "琶", $22, $63
-	charmap "甩", $22, $64
-	charmap "田", $22, $65
-	charmap "瘦", $22, $66
-	charmap "睹", $22, $67
-	charmap "砾", $22, $68
-	charmap "碌", $22, $69
-	charmap "碟", $22, $6a
-	charmap "稠", $22, $6b
-	charmap "竖", $22, $6c
-	charmap "笨", $22, $6d
-	charmap "筝", $22, $6e
-	charmap "篝", $22, $6f
-	charmap "纤", $22, $70
-	charmap "络", $22, $71
-	charmap "绪", $22, $72
-	charmap "绵", $22, $73
-	charmap "绽", $22, $74
-	charmap "罕", $22, $75
-	charmap "肌", $22, $76
-	charmap "肮", $22, $77
-	charmap "脉", $22, $78
-	charmap "脊", $22, $79
-	charmap "脖", $22, $7a
-	charmap "膨", $22, $7b
-	charmap "臀", $22, $7c
-	charmap "臂", $22, $7d
-	charmap "臼", $22, $7e
-	charmap "芳", $22, $7f
-	charmap "苔", $22, $80
-	charmap "苞", $22, $81
-	charmap "茎", $22, $82
-	charmap "荆", $22, $83
-	charmap "菌", $22, $84
-	charmap "萎", $22, $85
-	charmap "蓄", $22, $86
-	charmap "蓑", $22, $87
-	charmap "蔽", $22, $88
-	charmap "蕴", $22, $89
-	charmap "藓", $22, $8a
-	charmap "蛰", $22, $8b
-	charmap "蜕", $22, $8c
-	charmap "蜥", $22, $8d
-	charmap "蜴", $22, $8e
-	charmap "蝇", $22, $8f
-	charmap "蝙", $22, $90
-	charmap "蝴", $22, $91
-	charmap "袤", $22, $92
-	charmap "觅", $22, $93
-	charmap "觊", $22, $94
-	charmap "觎", $22, $95
-	charmap "讳", $22, $96
-	charmap "谨", $22, $97
-	charmap "贮", $22, $98
-	charmap "跚", $22, $99
-	charmap "蹄", $22, $9a
-	charmap "蹒", $22, $9b
-	charmap "蹼", $22, $9c
-	charmap "躺", $22, $9d
-	charmap "逗", $22, $9e
-	charmap "逼", $22, $9f
-	charmap "遭", $22, $a0
-	charmap "酵", $22, $a1
-	charmap "钝", $22, $a2
-	charmap "铠", $22, $a3
-	charmap "锥", $22, $a4
-	charmap "锹", $22, $a5
-	charmap "雏", $22, $a6
-	charmap "颈", $22, $a7
-	charmap "颚", $22, $a8
-	charmap "颤", $22, $a9
-	charmap "骤", $22, $aa
-	charmap "鬃", $22, $ab
-	charmap "鳍", $22, $ac
-	charmap "鼹", $22, $ad
-	charmap "碧", $22, $ae
-	charmap "瑶", $22, $af
-	charmap "溥", $22, $b0
-	charmap "欧", $22, $b1
-	charmap "（", $22, $b2
-	charmap "）", $22, $b3
-	charmap "韩", $22, $b4
-	charmap "截", $22, $b5
-	charmap "跨", $22, $b6
-	; charmap "　", $22, $b7 ; one byte in charmap.asm
-	charmap "<PP多>", $22, $b8
-	charmap "<多项>", $22, $b9
-	charmap "<全补>", $22, $ba
-	charmap "<补剂>", $22, $bb
-	charmap "<PP单>", $22, $bc
-	charmap "<单项>", $22, $bd
-	charmap "<小补>", $22, $be
+	charmap "垒", $04, $f6
+	charmap "类", $04, $f7
+	charmap "棱", $04, $f8
+	charmap "冷", $04, $f9
+	charmap "厘", $04, $fa
+	charmap "梨", $04, $fb
+	charmap "离", $04, $fc
+	charmap "理", $14, $01
+	charmap "李", $14, $02
+	charmap "里", $14, $03
+	charmap "鲤", $14, $04
+	charmap "礼", $14, $05
+	charmap "莉", $14, $06
+	charmap "栗", $14, $07
+	charmap "丽", $14, $08
+	charmap "厉", $14, $09
+	charmap "励", $14, $0a
+	charmap "历", $14, $0b
+	charmap "利", $14, $0c
+	charmap "例", $14, $0d
+	charmap "立", $14, $0e
+	charmap "力", $14, $0f
+	charmap "璃", $14, $10
+	charmap "哩", $14, $11
+	charmap "联", $14, $12
+	charmap "莲", $14, $13
+	charmap "连", $14, $17
+	charmap "镰", $14, $18
+	charmap "廉", $14, $19
+	charmap "怜", $14, $1a
+	charmap "帘", $14, $1b
+	charmap "脸", $14, $1c
+	charmap "恋", $14, $1d
+	charmap "炼", $14, $1e
+	charmap "练", $14, $1f
+	charmap "凉", $14, $20
+	charmap "良", $14, $21
+	charmap "两", $14, $22
+	charmap "辆", $14, $23
+	charmap "量", $14, $24
+	charmap "亮", $14, $25
+	charmap "谅", $14, $26
+	charmap "聊", $14, $27
+	charmap "疗", $14, $28
+	charmap "辽", $14, $29
+	charmap "了", $14, $2a
+	charmap "料", $14, $2b
+	charmap "列", $14, $2c
+	charmap "裂", $14, $2d
+	charmap "烈", $14, $2e
+	charmap "猎", $14, $2f
+	charmap "琳", $14, $30
+	charmap "林", $14, $31
+	charmap "临", $14, $32
+	charmap "邻", $14, $33
+	charmap "鳞", $14, $34
+	charmap "菱", $14, $35
+	charmap "零", $14, $36
+	charmap "龄", $14, $37
+	charmap "铃", $14, $38
+	charmap "灵", $14, $39
+	charmap "陵", $14, $3a
+	charmap "岭", $14, $3b
+	charmap "领", $14, $3c
+	charmap "另", $14, $3d
+	charmap "令", $14, $3e
+	charmap "溜", $14, $3f
+	charmap "留", $14, $40
+	charmap "流", $14, $41
+	charmap "柳", $14, $42
+	charmap "六", $14, $43
+	charmap "龙", $14, $44
+	charmap "笼", $14, $45
+	charmap "隆", $14, $46
+	charmap "楼", $14, $47
+	charmap "鲁", $14, $48
+	charmap "露", $14, $49
+	charmap "路", $14, $4a
+	charmap "鹿", $14, $60
+	charmap "录", $14, $61
+	charmap "陆", $14, $62
+	charmap "旅", $14, $63
+	charmap "虑", $14, $64
+	charmap "律", $14, $65
+	charmap "率", $14, $66
+	charmap "绿", $14, $67
+	charmap "乱", $14, $68
+	charmap "略", $14, $69
+	charmap "轮", $14, $6a
+	charmap "沦", $14, $6b
+	charmap "论", $14, $6c
+	charmap "罗", $14, $6d
+	charmap "逻", $14, $6e
+	charmap "落", $14, $6f
+	charmap "洛", $14, $70
+	charmap "妈", $14, $71
+	charmap "麻", $14, $72
+	charmap "玛", $14, $73
+	charmap "码", $14, $74
+	charmap "马", $14, $75
+	charmap "骂", $14, $76
+	charmap "嘛", $14, $77
+	charmap "吗", $14, $78
+	charmap "埋", $14, $79
+	charmap "买", $14, $7a
+	charmap "麦", $14, $7b
+	charmap "卖", $14, $7c
+	charmap "迈", $14, $7d
+	charmap "馒", $14, $7e
+	charmap "满", $14, $7f
+	charmap "蔓", $14, $80
+	charmap "慢", $14, $81
+	charmap "漫", $14, $82
+	charmap "芒", $14, $83
+	charmap "茫", $14, $84
+	charmap "忙", $14, $85
+	charmap "莽", $14, $86
+	charmap "猫", $14, $87
+	charmap "毛", $14, $88
+	charmap "茂", $14, $89
+	charmap "冒", $14, $8a
+	charmap "貌", $14, $8b
+	charmap "贸", $14, $8c
+	charmap "么", $14, $8d
+	charmap "枚", $14, $8e
+	charmap "梅", $14, $8f
+	charmap "霉", $14, $90
+	charmap "没", $14, $91
+	charmap "眉", $14, $92
+	charmap "每", $14, $93
+	charmap "美", $14, $94
+	charmap "寐", $14, $95
+	charmap "妹", $14, $96
+	charmap "门", $14, $97
+	charmap "闷", $14, $98
+	charmap "们", $14, $99
+	charmap "蒙", $14, $9a
+	charmap "盟", $14, $9b
+	charmap "猛", $14, $9c
+	charmap "梦", $14, $9d
+	charmap "靡", $14, $9e
+	charmap "迷", $14, $9f
+	charmap "谜", $14, $a0
+	charmap "米", $14, $a1
+	charmap "秘", $14, $a2
+	charmap "蜜", $14, $a3
+	charmap "密", $14, $a4
+	charmap "棉", $14, $a5
+	charmap "眠", $14, $a6
+	charmap "免", $14, $a7
+	charmap "勉", $14, $a8
+	charmap "面", $14, $a9
+	charmap "苗", $14, $aa
+	charmap "瞄", $14, $ab
+	charmap "渺", $14, $ac
+	charmap "妙", $14, $ad
+	charmap "灭", $14, $ae
+	charmap "民", $14, $af
+	charmap "敏", $14, $b0
+	charmap "明", $14, $b1
+	charmap "鸣", $14, $b2
+	charmap "名", $14, $b3
+	charmap "命", $14, $b4
+	charmap "摸", $14, $b5
+	charmap "蘑", $14, $b6
+	charmap "模", $14, $b7
+	charmap "膜", $14, $b8
+	charmap "磨", $14, $b9
+	charmap "摩", $14, $ba
+	charmap "魔", $14, $bb
+	charmap "末", $14, $bc
+	charmap "莫", $14, $bd
+	charmap "墨", $14, $be
+	charmap "默", $14, $bf
+	charmap "沫", $14, $c0
+	charmap "陌", $14, $c1
+	charmap "谋", $14, $c2
+	charmap "某", $14, $c3
+	charmap "姆", $14, $c4
+	charmap "母", $14, $c5
+	charmap "墓", $14, $c6
+	charmap "暮", $14, $c7
+	charmap "幕", $14, $c8
+	charmap "慕", $14, $c9
+	charmap "木", $14, $ca
+	charmap "目", $14, $cb
+	charmap "牧", $14, $cc
+	charmap "拿", $14, $cd
+	charmap "哪", $14, $ce
+	charmap "呐", $14, $cf
+	charmap "那", $14, $d0
+	charmap "娜", $14, $d1
+	charmap "纳", $14, $d2
+	charmap "奶", $14, $d3
+	charmap "耐", $14, $d4
+	charmap "奈", $14, $d5
+	charmap "南", $14, $d6
+	charmap "男", $14, $d7
+	charmap "难", $14, $d8
+	charmap "囊", $14, $d9
+	charmap "脑", $14, $da
+	charmap "恼", $14, $db
+	charmap "闹", $14, $dc
+	charmap "呢", $14, $dd
+	charmap "内", $14, $de
+	charmap "能", $14, $df
+	charmap "妮", $14, $e0
+	charmap "泥", $14, $e1
+	charmap "尼", $14, $e2
+	charmap "你", $14, $e3
+	charmap "匿", $14, $e4
+	charmap "腻", $14, $e5
+	charmap "逆", $14, $e6
+	charmap "溺", $14, $e7
+	charmap "年", $14, $e8
+	charmap "念", $14, $e9
+	charmap "娘", $14, $ea
+	charmap "鸟", $14, $eb
+	charmap "尿", $14, $ec
+	charmap "您", $14, $ed
+	charmap "宁", $14, $ee
+	charmap "牛", $14, $ef
+	charmap "扭", $14, $f0
+	charmap "纽", $14, $f1
+	charmap "浓", $14, $f2
+	charmap "农", $14, $f3
+	charmap "弄", $14, $f4
+	charmap "奴", $14, $f5
+	charmap "努", $14, $f6
+	charmap "怒", $14, $f7
+	charmap "女", $14, $f8
+	charmap "暖", $14, $f9
+	charmap "虐", $14, $fa
+	charmap "诺", $14, $fb
+	charmap "哦", $14, $fc
+	charmap "呕", $15, $01
+	charmap "偶", $15, $02
+	charmap "啪", $15, $03
+	charmap "趴", $15, $04
+	charmap "爬", $15, $05
+	charmap "帕", $15, $06
+	charmap "怕", $15, $07
+	charmap "拍", $15, $08
+	charmap "排", $15, $09
+	charmap "牌", $15, $0a
+	charmap "派", $15, $0b
+	charmap "攀", $15, $0c
+	charmap "盘", $15, $0d
+	charmap "磐", $15, $0e
+	charmap "畔", $15, $0f
+	charmap "判", $15, $10
+	charmap "旁", $15, $11
+	charmap "胖", $15, $12
+	charmap "抛", $15, $13
+	charmap "炮", $15, $17
+	charmap "跑", $15, $18
+	charmap "泡", $15, $19
+	charmap "培", $15, $1a
+	charmap "赔", $15, $1b
+	charmap "陪", $15, $1c
+	charmap "配", $15, $1d
+	charmap "佩", $15, $1e
+	charmap "沛", $15, $1f
+	charmap "喷", $15, $20
+	charmap "盆", $15, $21
+	charmap "砰", $15, $22
+	charmap "蓬", $15, $23
+	charmap "篷", $15, $24
+	charmap "朋", $15, $25
+	charmap "碰", $15, $26
+	charmap "霹", $15, $27
+	charmap "批", $15, $28
+	charmap "披", $15, $29
+	charmap "劈", $15, $2a
+	charmap "疲", $15, $2b
+	charmap "皮", $15, $2c
+	charmap "匹", $15, $2d
+	charmap "屁", $15, $2e
+	charmap "偏", $15, $2f
+	charmap "片", $15, $30
+	charmap "骗", $15, $31
+	charmap "飘", $15, $32
+	charmap "漂", $15, $33
+	charmap "瓢", $15, $34
+	charmap "票", $15, $35
+	charmap "拼", $15, $36
+	charmap "频", $15, $37
+	charmap "贫", $15, $38
+	charmap "品", $15, $39
+	charmap "坪", $15, $3a
+	charmap "平", $15, $3b
+	charmap "凭", $15, $3c
+	charmap "评", $15, $3d
+	charmap "屏", $15, $3e
+	charmap "坡", $15, $3f
+	charmap "泼", $15, $40
+	charmap "婆", $15, $41
+	charmap "破", $15, $42
+	charmap "魄", $15, $43
+	charmap "迫", $15, $44
+	charmap "扑", $15, $45
+	charmap "铺", $15, $46
+	charmap "普", $15, $47
+	charmap "谱", $15, $48
+	charmap "瀑", $15, $49
+	charmap "期", $15, $4a
+	charmap "欺", $15, $60
+	charmap "栖", $15, $61
+	charmap "漆", $15, $62
+	charmap "其", $15, $63
+	charmap "奇", $15, $64
+	charmap "齐", $15, $65
+	charmap "旗", $15, $66
+	charmap "祈", $15, $67
+	charmap "骑", $15, $68
+	charmap "起", $15, $69
+	charmap "岂", $15, $6a
+	charmap "启", $15, $6b
+	charmap "器", $15, $6c
+	charmap "气", $15, $6d
+	charmap "迄", $15, $6e
+	charmap "弃", $15, $6f
+	charmap "汽", $15, $70
+	charmap "泣", $15, $71
+	charmap "恰", $15, $72
+	charmap "牵", $15, $73
+	charmap "千", $15, $74
+	charmap "迁", $15, $75
+	charmap "签", $15, $76
+	charmap "钱", $15, $77
+	charmap "钳", $15, $78
+	charmap "前", $15, $79
+	charmap "潜", $15, $7a
+	charmap "浅", $15, $7b
+	charmap "欠", $15, $7c
+	charmap "歉", $15, $7d
+	charmap "枪", $15, $7e
+	charmap "墙", $15, $7f
+	charmap "强", $15, $80
+	charmap "抢", $15, $81
+	charmap "敲", $15, $82
+	charmap "悄", $15, $83
+	charmap "桥", $15, $84
+	charmap "瞧", $15, $85
+	charmap "乔", $15, $86
+	charmap "巧", $15, $87
+	charmap "翘", $15, $88
+	charmap "俏", $15, $89
+	charmap "窍", $15, $8a
+	charmap "切", $15, $8b
+	charmap "且", $15, $8c
+	charmap "怯", $15, $8d
+	charmap "窃", $15, $8e
+	charmap "侵", $15, $8f
+	charmap "亲", $15, $90
+	charmap "勤", $15, $91
+	charmap "寝", $15, $92
+	charmap "青", $15, $93
+	charmap "轻", $15, $94
+	charmap "倾", $15, $95
+	charmap "清", $15, $96
+	charmap "晴", $15, $97
+	charmap "情", $15, $98
+	charmap "请", $15, $99
+	charmap "庆", $15, $9a
+	charmap "穷", $15, $9b
+	charmap "秋", $15, $9c
+	charmap "丘", $15, $9d
+	charmap "球", $15, $9e
+	charmap "求", $15, $9f
+	charmap "区", $15, $a0
+	charmap "曲", $15, $a1
+	charmap "躯", $15, $a2
+	charmap "驱", $15, $a3
+	charmap "取", $15, $a4
+	charmap "趣", $15, $a5
+	charmap "去", $15, $a6
+	charmap "圈", $15, $a7
+	charmap "全", $15, $a8
+	charmap "痊", $15, $a9
+	charmap "拳", $15, $aa
+	charmap "犬", $15, $ab
+	charmap "券", $15, $ac
+	charmap "劝", $15, $ad
+	charmap "缺", $15, $ae
+	charmap "却", $15, $af
+	charmap "确", $15, $b0
+	charmap "雀", $15, $b1
+	charmap "裙", $15, $b2
+	charmap "群", $15, $b3
+	charmap "然", $15, $b4
+	charmap "燃", $15, $b5
+	charmap "染", $15, $b6
+	charmap "让", $15, $b7
+	charmap "饶", $15, $b8
+	charmap "扰", $15, $b9
+	charmap "绕", $15, $ba
+	charmap "热", $15, $bb
+	charmap "仁", $15, $bc
+	charmap "人", $15, $bd
+	charmap "忍", $15, $be
+	charmap "韧", $15, $bf
+	charmap "任", $15, $c0
+	charmap "认", $15, $c1
+	charmap "刃", $15, $c2
+	charmap "扔", $15, $c3
+	charmap "仍", $15, $c4
+	charmap "日", $15, $c5
+	charmap "茸", $15, $c6
+	charmap "荣", $15, $c7
+	charmap "融", $15, $c8
+	charmap "熔", $15, $c9
+	charmap "溶", $15, $ca
+	charmap "容", $15, $cb
+	charmap "绒", $15, $cc
+	charmap "柔", $15, $cd
+	charmap "肉", $15, $ce
+	charmap "如", $15, $cf
+	charmap "入", $15, $d0
+	charmap "软", $15, $d1
+	charmap "瑞", $15, $d2
+	charmap "锐", $15, $d3
+	charmap "润", $15, $d4
+	charmap "若", $15, $d5
+	charmap "弱", $15, $d6
+	charmap "撒", $15, $d7
+	charmap "洒", $15, $d8
+	charmap "塞", $15, $d9
+	charmap "赛", $15, $da
+	charmap "三", $15, $db
+	charmap "散", $15, $dc
+	charmap "扫", $15, $dd
+	charmap "色", $15, $de
+	charmap "涩", $15, $df
+	charmap "森", $15, $e0
+	charmap "僧", $15, $e1
+	charmap "杀", $15, $e2
+	charmap "沙", $15, $e3
+	charmap "纱", $15, $e4
+	charmap "啥", $15, $e5
+	charmap "煞", $15, $e6
+	charmap "晒", $15, $e7
+	charmap "珊", $15, $e8
+	charmap "山", $15, $e9
+	charmap "删", $15, $ea
+	charmap "闪", $15, $eb
+	charmap "擅", $15, $ec
+	charmap "善", $15, $ed
+	charmap "伤", $15, $ee
+	charmap "商", $15, $ef
+	charmap "赏", $15, $f0
+	charmap "上", $15, $f1
+	charmap "尚", $15, $f2
+	charmap "稍", $15, $f3
+	charmap "烧", $15, $f4
+	charmap "少", $15, $f5
+	charmap "哨", $15, $f6
+	charmap "绍", $15, $f7
+	charmap "蛇", $15, $f8
+	charmap "舌", $15, $f9
+	charmap "舍", $15, $fa
+	charmap "摄", $15, $fb
+	charmap "射", $15, $fc
+	charmap "涉", $16, $01
+	charmap "社", $16, $02
+	charmap "设", $16, $03
+	charmap "申", $16, $04
+	charmap "伸", $16, $05
+	charmap "身", $16, $06
+	charmap "深", $16, $07
+	charmap "绅", $16, $08
+	charmap "神", $16, $09
+	charmap "审", $16, $0a
+	charmap "甚", $16, $0b
+	charmap "声", $16, $0c
+	charmap "生", $16, $0d
+	charmap "升", $16, $0e
+	charmap "绳", $16, $0f
+	charmap "盛", $16, $10
+	charmap "剩", $16, $11
+	charmap "胜", $16, $12
+	charmap "圣", $16, $13
+	charmap "师", $16, $17
+	charmap "失", $16, $18
+	charmap "狮", $16, $19
+	charmap "施", $16, $1a
+	charmap "诗", $16, $1b
+	charmap "十", $16, $1c
+	charmap "石", $16, $1d
+	charmap "拾", $16, $1e
+	charmap "时", $16, $1f
+	charmap "什", $16, $20
+	charmap "食", $16, $21
+	charmap "实", $16, $22
+	charmap "识", $16, $23
+	charmap "史", $16, $24
+	charmap "矢", $16, $25
+	charmap "使", $16, $26
+	charmap "始", $16, $27
+	charmap "式", $16, $28
+	charmap "示", $16, $29
+	charmap "士", $16, $2a
+	charmap "世", $16, $2b
+	charmap "事", $16, $2c
+	charmap "拭", $16, $2d
+	charmap "势", $16, $2e
+	charmap "是", $16, $2f
+	charmap "噬", $16, $30
+	charmap "适", $16, $31
+	charmap "释", $16, $32
+	charmap "饰", $16, $33
+	charmap "市", $16, $34
+	charmap "室", $16, $35
+	charmap "视", $16, $36
+	charmap "试", $16, $37
+	charmap "收", $16, $38
+	charmap "手", $16, $39
+	charmap "首", $16, $3a
+	charmap "守", $16, $3b
+	charmap "授", $16, $3c
+	charmap "售", $16, $3d
+	charmap "受", $16, $3e
+	charmap "兽", $16, $3f
+	charmap "梳", $16, $40
+	charmap "殊", $16, $41
+	charmap "输", $16, $42
+	charmap "叔", $16, $43
+	charmap "舒", $16, $44
+	charmap "淑", $16, $45
+	charmap "疏", $16, $46
+	charmap "书", $16, $47
+	charmap "孰", $16, $48
+	charmap "熟", $16, $49
+	charmap "暑", $16, $4a
+	charmap "署", $16, $60
+	charmap "鼠", $16, $61
+	charmap "属", $16, $62
+	charmap "术", $16, $63
+	charmap "树", $16, $64
+	charmap "束", $16, $65
+	charmap "数", $16, $66
+	charmap "刷", $16, $67
+	charmap "耍", $16, $68
+	charmap "摔", $16, $69
+	charmap "帅", $16, $6a
+	charmap "霜", $16, $6b
+	charmap "双", $16, $6c
+	charmap "爽", $16, $6d
+	charmap "谁", $16, $6e
+	charmap "水", $16, $6f
+	charmap "睡", $16, $70
+	charmap "瞬", $16, $71
+	charmap "顺", $16, $72
+	charmap "舜", $16, $73
+	charmap "说", $16, $74
+	charmap "烁", $16, $75
+	charmap "斯", $16, $76
+	charmap "撕", $16, $77
+	charmap "嘶", $16, $78
+	charmap "思", $16, $79
+	charmap "司", $16, $7a
+	charmap "丝", $16, $7b
+	charmap "死", $16, $7c
+	charmap "肆", $16, $7d
+	charmap "四", $16, $7e
+	charmap "似", $16, $7f
+	charmap "饲", $16, $80
+	charmap "松", $16, $81
+	charmap "送", $16, $82
+	charmap "搜", $16, $83
+	charmap "艘", $16, $84
+	charmap "苏", $16, $85
+	charmap "俗", $16, $86
+	charmap "素", $16, $87
+	charmap "速", $16, $88
+	charmap "宿", $16, $89
+	charmap "诉", $16, $8a
+	charmap "酸", $16, $8b
+	charmap "算", $16, $8c
+	charmap "虽", $16, $8d
+	charmap "随", $16, $8e
+	charmap "碎", $16, $8f
+	charmap "岁", $16, $90
+	charmap "穗", $16, $91
+	charmap "隧", $16, $92
+	charmap "祟", $16, $93
+	charmap "孙", $16, $94
+	charmap "损", $16, $95
+	charmap "缩", $16, $96
+	charmap "索", $16, $97
+	charmap "锁", $16, $98
+	charmap "所", $16, $99
+	charmap "塌", $16, $9a
+	charmap "他", $16, $9b
+	charmap "它", $16, $9c
+	charmap "她", $16, $9d
+	charmap "塔", $16, $9e
+	charmap "踏", $16, $9f
+	charmap "胎", $16, $a0
+	charmap "抬", $16, $a1
+	charmap "台", $16, $a2
+	charmap "泰", $16, $a3
+	charmap "太", $16, $a4
+	charmap "态", $16, $a5
+	charmap "坍", $16, $a6
+	charmap "滩", $16, $a7
+	charmap "坛", $16, $a8
+	charmap "谈", $16, $a9
+	charmap "坦", $16, $aa
+	charmap "毯", $16, $ab
+	charmap "探", $16, $ac
+	charmap "叹", $16, $ad
+	charmap "炭", $16, $ae
+	charmap "汤", $16, $af
+	charmap "堂", $16, $b0
+	charmap "糖", $16, $b1
+	charmap "淌", $16, $b2
+	charmap "趟", $16, $b3
+	charmap "烫", $16, $b4
+	charmap "涛", $16, $b5
+	charmap "桃", $16, $b6
+	charmap "逃", $16, $b7
+	charmap "陶", $16, $b8
+	charmap "讨", $16, $b9
+	charmap "套", $16, $ba
+	charmap "特", $16, $bb
+	charmap "藤", $16, $bc
+	charmap "腾", $16, $bd
+	charmap "疼", $16, $be
+	charmap "梯", $16, $bf
+	charmap "剔", $16, $c0
+	charmap "踢", $16, $c1
+	charmap "提", $16, $c2
+	charmap "题", $16, $c3
+	charmap "啼", $16, $c4
+	charmap "体", $16, $c5
+	charmap "替", $16, $c6
+	charmap "剃", $16, $c7
+	charmap "天", $16, $c8
+	charmap "添", $16, $c9
+	charmap "填", $16, $ca
+	charmap "甜", $16, $cb
+	charmap "舔", $16, $cc
+	charmap "挑", $16, $cd
+	charmap "条", $16, $ce
+	charmap "跳", $16, $cf
+	charmap "贴", $16, $d0
+	charmap "铁", $16, $d1
+	charmap "听", $16, $d2
+	charmap "停", $16, $d3
+	charmap "挺", $16, $d4
+	charmap "通", $16, $d5
+	charmap "桐", $16, $d6
+	charmap "瞳", $16, $d7
+	charmap "同", $16, $d8
+	charmap "铜", $16, $d9
+	charmap "童", $16, $da
+	charmap "桶", $16, $db
+	charmap "统", $16, $dc
+	charmap "痛", $16, $dd
+	charmap "偷", $16, $de
+	charmap "投", $16, $df
+	charmap "头", $16, $e0
+	charmap "透", $16, $e1
+	charmap "突", $16, $e2
+	charmap "图", $16, $e3
+	charmap "途", $16, $e4
+	charmap "涂", $16, $e5
+	charmap "土", $16, $e6
+	charmap "吐", $16, $e7
+	charmap "团", $16, $e8
+	charmap "推", $16, $e9
+	charmap "腿", $16, $ea
+	charmap "退", $16, $eb
+	charmap "吞", $16, $ec
+	charmap "拖", $16, $ed
+	charmap "托", $16, $ee
+	charmap "脱", $16, $ef
+	charmap "妥", $16, $f0
+	charmap "拓", $16, $f1
+	charmap "挖", $16, $f2
+	charmap "哇", $16, $f3
+	charmap "蛙", $16, $f4
+	charmap "娃", $16, $f5
+	charmap "瓦", $16, $f6
+	charmap "外", $16, $f7
+	charmap "弯", $16, $f8
+	charmap "玩", $16, $f9
+	charmap "顽", $16, $fa
+	charmap "完", $16, $fb
+	charmap "碗", $16, $fc
+	charmap "晚", $17, $01
+	charmap "万", $17, $02
+	charmap "腕", $17, $03
+	charmap "汪", $17, $04
+	charmap "王", $17, $05
+	charmap "亡", $17, $06
+	charmap "网", $17, $07
+	charmap "往", $17, $08
+	charmap "旺", $17, $09
+	charmap "望", $17, $0a
+	charmap "忘", $17, $0b
+	charmap "威", $17, $0c
+	charmap "微", $17, $0d
+	charmap "危", $17, $0e
+	charmap "违", $17, $0f
+	charmap "围", $17, $10
+	charmap "为", $17, $11
+	charmap "维", $17, $12
+	charmap "委", $17, $13
+	charmap "伟", $17, $17
+	charmap "伪", $17, $18
+	charmap "尾", $17, $19
+	charmap "未", $17, $1a
+	charmap "味", $17, $1b
+	charmap "畏", $17, $1c
+	charmap "胃", $17, $1d
+	charmap "喂", $17, $1e
+	charmap "位", $17, $1f
+	charmap "谓", $17, $20
+	charmap "慰", $17, $21
+	charmap "卫", $17, $22
+	charmap "温", $17, $23
+	charmap "蚊", $17, $24
+	charmap "文", $17, $25
+	charmap "闻", $17, $26
+	charmap "纹", $17, $27
+	charmap "吻", $17, $28
+	charmap "稳", $17, $29
+	charmap "问", $17, $2a
+	charmap "嗡", $17, $2b
+	charmap "翁", $17, $2c
+	charmap "蜗", $17, $2d
+	charmap "涡", $17, $2e
+	charmap "我", $17, $2f
+	charmap "卧", $17, $30
+	charmap "握", $17, $31
+	charmap "呜", $17, $32
+	charmap "乌", $17, $33
+	charmap "污", $17, $34
+	charmap "屋", $17, $35
+	charmap "无", $17, $36
+	charmap "吾", $17, $37
+	charmap "武", $17, $38
+	charmap "五", $17, $39
+	charmap "午", $17, $3a
+	charmap "舞", $17, $3b
+	charmap "伍", $17, $3c
+	charmap "雾", $17, $3d
+	charmap "物", $17, $3e
+	charmap "勿", $17, $3f
+	charmap "务", $17, $40
+	charmap "悟", $17, $41
+	charmap "误", $17, $42
+	charmap "昔", $17, $43
+	charmap "西", $17, $44
+	charmap "嘻", $17, $45
+	charmap "吸", $17, $46
+	charmap "稀", $17, $47
+	charmap "息", $17, $48
+	charmap "希", $17, $49
+	charmap "膝", $17, $4a
+	charmap "惜", $17, $60
+	charmap "犀", $17, $61
+	charmap "袭", $17, $62
+	charmap "习", $17, $63
+	charmap "喜", $17, $64
+	charmap "洗", $17, $65
+	charmap "系", $17, $66
+	charmap "隙", $17, $67
+	charmap "戏", $17, $68
+	charmap "细", $17, $69
+	charmap "瞎", $17, $6a
+	charmap "霞", $17, $6b
+	charmap "侠", $17, $6c
+	charmap "下", $17, $6d
+	charmap "厦", $17, $6e
+	charmap "夏", $17, $6f
+	charmap "吓", $17, $70
+	charmap "掀", $17, $71
+	charmap "先", $17, $72
+	charmap "鲜", $17, $73
+	charmap "贤", $17, $74
+	charmap "闲", $17, $75
+	charmap "嫌", $17, $76
+	charmap "显", $17, $77
+	charmap "险", $17, $78
+	charmap "现", $17, $79
+	charmap "羡", $17, $7a
+	charmap "宪", $17, $7b
+	charmap "陷", $17, $7c
+	charmap "限", $17, $7d
+	charmap "线", $17, $7e
+	charmap "相", $17, $7f
+	charmap "厢", $17, $80
+	charmap "香", $17, $81
+	charmap "箱", $17, $82
+	charmap "乡", $17, $83
+	charmap "翔", $17, $84
+	charmap "详", $17, $85
+	charmap "想", $17, $86
+	charmap "响", $17, $87
+	charmap "享", $17, $88
+	charmap "项", $17, $89
+	charmap "巷", $17, $8a
+	charmap "像", $17, $8b
+	charmap "向", $17, $8c
+	charmap "象", $17, $8d
+	charmap "削", $17, $8e
+	charmap "嚣", $17, $8f
+	charmap "销", $17, $90
+	charmap "消", $17, $91
+	charmap "晓", $17, $92
+	charmap "小", $17, $93
+	charmap "孝", $17, $94
+	charmap "校", $17, $95
+	charmap "肖", $17, $96
+	charmap "啸", $17, $97
+	charmap "笑", $17, $98
+	charmap "效", $17, $99
+	charmap "些", $17, $9a
+	charmap "歇", $17, $9b
+	charmap "蝎", $17, $9c
+	charmap "协", $17, $9d
+	charmap "携", $17, $9e
+	charmap "邪", $17, $9f
+	charmap "斜", $17, $a0
+	charmap "谐", $17, $a1
+	charmap "写", $17, $a2
+	charmap "械", $17, $a3
+	charmap "蟹", $17, $a4
+	charmap "谢", $17, $a5
+	charmap "欣", $17, $a6
+	charmap "辛", $17, $a7
+	charmap "新", $17, $a8
+	charmap "心", $17, $a9
+	charmap "信", $17, $aa
+	charmap "星", $17, $ab
+	charmap "兴", $17, $ac
+	charmap "型", $17, $ad
+	charmap "形", $17, $ae
+	charmap "行", $17, $af
+	charmap "醒", $17, $b0
+	charmap "幸", $17, $b1
+	charmap "杏", $17, $b2
+	charmap "性", $17, $b3
+	charmap "姓", $17, $b4
+	charmap "兄", $17, $b5
+	charmap "凶", $17, $b6
+	charmap "胸", $17, $b7
+	charmap "汹", $17, $b8
+	charmap "雄", $17, $b9
+	charmap "熊", $17, $ba
+	charmap "休", $17, $bb
+	charmap "修", $17, $bc
+	charmap "羞", $17, $bd
+	charmap "秀", $17, $be
+	charmap "需", $17, $bf
+	charmap "虚", $17, $c0
+	charmap "嘘", $17, $c1
+	charmap "须", $17, $c2
+	charmap "许", $17, $c3
+	charmap "序", $17, $c4
+	charmap "续", $17, $c5
+	charmap "喧", $17, $c6
+	charmap "宣", $17, $c7
+	charmap "悬", $17, $c8
+	charmap "旋", $17, $c9
+	charmap "选", $17, $ca
+	charmap "眩", $17, $cb
+	charmap "绚", $17, $cc
+	charmap "学", $17, $cd
+	charmap "穴", $17, $ce
+	charmap "雪", $17, $cf
+	charmap "血", $17, $d0
+	charmap "询", $17, $d1
+	charmap "寻", $17, $d2
+	charmap "驯", $17, $d3
+	charmap "巡", $17, $d4
+	charmap "训", $17, $d5
+	charmap "逊", $17, $d6
+	charmap "迅", $17, $d7
+	charmap "压", $17, $d8
+	charmap "鸦", $17, $d9
+	charmap "鸭", $17, $da
+	charmap "呀", $17, $db
+	charmap "丫", $17, $dc
+	charmap "芽", $17, $dd
+	charmap "牙", $17, $de
+	charmap "雅", $17, $df
+	charmap "亚", $17, $e0
+	charmap "讶", $17, $e1
+	charmap "咽", $17, $e2
+	charmap "烟", $17, $e3
+	charmap "严", $17, $e4
+	charmap "研", $17, $e5
+	charmap "岩", $17, $e6
+	charmap "延", $17, $e7
+	charmap "言", $17, $e8
+	charmap "颜", $17, $e9
+	charmap "炎", $17, $ea
+	charmap "沿", $17, $eb
+	charmap "奄", $17, $ec
+	charmap "掩", $17, $ed
+	charmap "眼", $17, $ee
+	charmap "演", $17, $ef
+	charmap "厌", $17, $f0
+	charmap "雁", $17, $f1
+	charmap "彦", $17, $f2
+	charmap "焰", $17, $f3
+	charmap "验", $17, $f4
+	charmap "扬", $17, $f5
+	charmap "羊", $17, $f6
+	charmap "洋", $17, $f7
+	charmap "阳", $17, $f8
+	charmap "仰", $17, $f9
+	charmap "痒", $17, $fa
+	charmap "养", $17, $fb
+	charmap "样", $17, $fc
+	charmap "漾", $18, $01
+	charmap "腰", $18, $02
+	charmap "妖", $18, $03
+	charmap "摇", $18, $04
+	charmap "遥", $18, $05
+	charmap "咬", $18, $06
+	charmap "药", $18, $07
+	charmap "要", $18, $08
+	charmap "耀", $18, $09
+	charmap "椰", $18, $0a
+	charmap "耶", $18, $0b
+	charmap "爷", $18, $0c
+	charmap "野", $18, $0d
+	charmap "也", $18, $0e
+	charmap "页", $18, $0f
+	charmap "业", $18, $10
+	charmap "叶", $18, $11
+	charmap "夜", $18, $12
+	charmap "液", $18, $13
+	charmap "一", $18, $17
+	charmap "依", $18, $18
+	charmap "伊", $18, $19
+	charmap "衣", $18, $1a
+	charmap "遗", $18, $1b
+	charmap "移", $18, $1c
+	charmap "仪", $18, $1d
+	charmap "疑", $18, $1e
+	charmap "已", $18, $1f
+	charmap "以", $18, $20
+	charmap "艺", $18, $21
+	charmap "易", $18, $22
+	charmap "逸", $18, $23
+	charmap "亦", $18, $24
+	charmap "意", $18, $25
+	charmap "毅", $18, $26
+	charmap "忆", $18, $27
+	charmap "义", $18, $28
+	charmap "益", $18, $29
+	charmap "溢", $18, $2a
+	charmap "议", $18, $2b
+	charmap "谊", $18, $2c
+	charmap "译", $18, $2d
+	charmap "异", $18, $2e
+	charmap "翼", $18, $2f
+	charmap "因", $18, $30
+	charmap "音", $18, $31
+	charmap "阴", $18, $32
+	charmap "银", $18, $33
+	charmap "饮", $18, $34
+	charmap "引", $18, $35
+	charmap "隐", $18, $36
+	charmap "印", $18, $37
+	charmap "英", $18, $38
+	charmap "樱", $18, $39
+	charmap "鹰", $18, $3a
+	charmap "应", $18, $3b
+	charmap "营", $18, $3c
+	charmap "迎", $18, $3d
+	charmap "赢", $18, $3e
+	charmap "盈", $18, $3f
+	charmap "影", $18, $40
+	charmap "颖", $18, $41
+	charmap "硬", $18, $42
+	charmap "映", $18, $43
+	charmap "哟", $18, $44
+	charmap "拥", $18, $45
+	charmap "蛹", $18, $46
+	charmap "泳", $18, $47
+	charmap "涌", $18, $48
+	charmap "永", $18, $49
+	charmap "勇", $18, $4a
+	charmap "用", $18, $60
+	charmap "幽", $18, $61
+	charmap "优", $18, $62
+	charmap "悠", $18, $63
+	charmap "忧", $18, $64
+	charmap "尤", $18, $65
+	charmap "由", $18, $66
+	charmap "邮", $18, $67
+	charmap "犹", $18, $68
+	charmap "油", $18, $69
+	charmap "游", $18, $6a
+	charmap "有", $18, $6b
+	charmap "友", $18, $6c
+	charmap "右", $18, $6d
+	charmap "诱", $18, $6e
+	charmap "又", $18, $6f
+	charmap "幼", $18, $70
+	charmap "于", $18, $71
+	charmap "余", $18, $72
+	charmap "鱼", $18, $73
+	charmap "愉", $18, $74
+	charmap "渔", $18, $75
+	charmap "予", $18, $76
+	charmap "雨", $18, $77
+	charmap "与", $18, $78
+	charmap "屿", $18, $79
+	charmap "语", $18, $7a
+	charmap "羽", $18, $7b
+	charmap "玉", $18, $7c
+	charmap "域", $18, $7d
+	charmap "郁", $18, $7e
+	charmap "吁", $18, $7f
+	charmap "遇", $18, $80
+	charmap "御", $18, $81
+	charmap "愈", $18, $82
+	charmap "欲", $18, $83
+	charmap "狱", $18, $84
+	charmap "育", $18, $85
+	charmap "裕", $18, $86
+	charmap "预", $18, $87
+	charmap "豫", $18, $88
+	charmap "冤", $18, $89
+	charmap "元", $18, $8a
+	charmap "原", $18, $8b
+	charmap "园", $18, $8c
+	charmap "员", $18, $8d
+	charmap "圆", $18, $8e
+	charmap "源", $18, $8f
+	charmap "缘", $18, $90
+	charmap "远", $18, $91
+	charmap "苑", $18, $92
+	charmap "愿", $18, $93
+	charmap "怨", $18, $94
+	charmap "约", $18, $95
+	charmap "越", $18, $96
+	charmap "跃", $18, $97
+	charmap "钥", $18, $98
+	charmap "月", $18, $99
+	charmap "悦", $18, $9a
+	charmap "阅", $18, $9b
+	charmap "云", $18, $9c
+	charmap "允", $18, $9d
+	charmap "运", $18, $9e
+	charmap "晕", $18, $9f
+	charmap "杂", $18, $a0
+	charmap "栽", $18, $a1
+	charmap "哉", $18, $a2
+	charmap "灾", $18, $a3
+	charmap "载", $18, $a4
+	charmap "再", $18, $a5
+	charmap "在", $18, $a6
+	charmap "咱", $18, $a7
+	charmap "攒", $18, $a8
+	charmap "暂", $18, $a9
+	charmap "赞", $18, $aa
+	charmap "脏", $18, $ab
+	charmap "糟", $18, $ac
+	charmap "早", $18, $ad
+	charmap "澡", $18, $ae
+	charmap "躁", $18, $af
+	charmap "造", $18, $b0
+	charmap "责", $18, $b1
+	charmap "择", $18, $b2
+	charmap "则", $18, $b3
+	charmap "泽", $18, $b4
+	charmap "怎", $18, $b5
+	charmap "增", $18, $b6
+	charmap "曾", $18, $b7
+	charmap "赠", $18, $b8
+	charmap "扎", $18, $b9
+	charmap "闸", $18, $ba
+	charmap "眨", $18, $bb
+	charmap "栅", $18, $bc
+	charmap "榨", $18, $bd
+	charmap "乍", $18, $be
+	charmap "炸", $18, $bf
+	charmap "诈", $18, $c0
+	charmap "窄", $18, $c1
+	charmap "粘", $18, $c2
+	charmap "斩", $18, $c3
+	charmap "展", $18, $c4
+	charmap "栈", $18, $c5
+	charmap "占", $18, $c6
+	charmap "战", $18, $c7
+	charmap "站", $18, $c8
+	charmap "湛", $18, $c9
+	charmap "章", $18, $ca
+	charmap "彰", $18, $cb
+	charmap "张", $18, $cc
+	charmap "掌", $18, $cd
+	charmap "丈", $18, $ce
+	charmap "帐", $18, $cf
+	charmap "仗", $18, $d0
+	charmap "胀", $18, $d1
+	charmap "障", $18, $d2
+	charmap "招", $18, $d3
+	charmap "昭", $18, $d4
+	charmap "找", $18, $d5
+	charmap "沼", $18, $d6
+	charmap "照", $18, $d7
+	charmap "罩", $18, $d8
+	charmap "兆", $18, $d9
+	charmap "遮", $18, $da
+	charmap "折", $18, $db
+	charmap "辙", $18, $dc
+	charmap "者", $18, $dd
+	charmap "这", $18, $de
+	charmap "珍", $18, $df
+	charmap "真", $18, $e0
+	charmap "贞", $18, $e1
+	charmap "针", $18, $e2
+	charmap "震", $18, $e3
+	charmap "镇", $18, $e4
+	charmap "阵", $18, $e5
+	charmap "蒸", $18, $e6
+	charmap "挣", $18, $e7
+	charmap "征", $18, $e8
+	charmap "争", $18, $e9
+	charmap "整", $18, $ea
+	charmap "拯", $18, $eb
+	charmap "正", $18, $ec
+	charmap "政", $18, $ed
+	charmap "证", $18, $ee
+	charmap "枝", $18, $ef
+	charmap "吱", $18, $f0
+	charmap "知", $18, $f1
+	charmap "汁", $18, $f2
+	charmap "之", $18, $f3
+	charmap "织", $18, $f4
+	charmap "职", $18, $f5
+	charmap "直", $18, $f6
+	charmap "植", $18, $f7
+	charmap "殖", $18, $f8
+	charmap "执", $18, $f9
+	charmap "值", $18, $fa
+	charmap "指", $18, $fb
+	charmap "止", $18, $fc
+	charmap "只", $20, $01
+	charmap "纸", $20, $02
+	charmap "志", $20, $03
+	charmap "掷", $20, $04
+	charmap "至", $20, $05
+	charmap "致", $20, $06
+	charmap "置", $20, $07
+	charmap "制", $20, $08
+	charmap "智", $20, $09
+	charmap "质", $20, $0a
+	charmap "炙", $20, $0b
+	charmap "治", $20, $0c
+	charmap "中", $20, $0d
+	charmap "忠", $20, $0e
+	charmap "钟", $20, $0f
+	charmap "衷", $20, $10
+	charmap "终", $20, $11
+	charmap "种", $20, $12
+	charmap "重", $20, $13
+	charmap "众", $20, $17
+	charmap "周", $20, $18
+	charmap "咒", $20, $19
+	charmap "宙", $20, $1a
+	charmap "珠", $20, $1b
+	charmap "蛛", $20, $1c
+	charmap "朱", $20, $1d
+	charmap "猪", $20, $1e
+	charmap "诸", $20, $1f
+	charmap "逐", $20, $20
+	charmap "主", $20, $21
+	charmap "著", $20, $22
+	charmap "柱", $20, $23
+	charmap "助", $20, $24
+	charmap "筑", $20, $25
+	charmap "住", $20, $26
+	charmap "注", $20, $27
+	charmap "祝", $20, $28
+	charmap "抓", $20, $29
+	charmap "爪", $20, $2a
+	charmap "专", $20, $2b
+	charmap "砖", $20, $2c
+	charmap "转", $20, $2d
+	charmap "赚", $20, $2e
+	charmap "庄", $20, $2f
+	charmap "装", $20, $30
+	charmap "撞", $20, $31
+	charmap "状", $20, $32
+	charmap "追", $20, $33
+	charmap "准", $20, $34
+	charmap "捉", $20, $35
+	charmap "啄", $20, $36
+	charmap "着", $20, $37
+	charmap "灼", $20, $38
+	charmap "浊", $20, $39
+	charmap "咨", $20, $3a
+	charmap "资", $20, $3b
+	charmap "姿", $20, $3c
+	charmap "滋", $20, $3d
+	charmap "紫", $20, $3e
+	charmap "仔", $20, $3f
+	charmap "子", $20, $40
+	charmap "自", $20, $41
+	charmap "字", $20, $42
+	charmap "踪", $20, $43
+	charmap "宗", $20, $44
+	charmap "总", $20, $45
+	charmap "纵", $20, $46
+	charmap "走", $20, $47
+	charmap "奏", $20, $48
+	charmap "揍", $20, $49
+	charmap "足", $20, $4a
+	charmap "族", $20, $60
+	charmap "诅", $20, $61
+	charmap "阻", $20, $62
+	charmap "组", $20, $63
+	charmap "钻", $20, $64
+	charmap "嘴", $20, $65
+	charmap "醉", $20, $66
+	charmap "最", $20, $67
+	charmap "尊", $20, $68
+	charmap "遵", $20, $69
+	charmap "昨", $20, $6a
+	charmap "左", $20, $6b
+	charmap "做", $20, $6c
+	charmap "作", $20, $6d
+	charmap "坐", $20, $6e
+	charmap "座", $20, $6f
+	charmap "伽", $20, $70
+	charmap "侑", $20, $71
+	charmap "冥", $20, $72
+	charmap "诶", $20, $73
+	charmap "谧", $20, $74
+	charmap "阱", $20, $75
+	charmap "叟", $20, $76
+	charmap "坂", $20, $77
+	charmap "茉", $20, $78
+	charmap "茏", $20, $79
+	charmap "茜", $20, $7a
+	charmap "茱", $20, $7b
+	charmap "莓", $20, $7c
+	charmap "尬", $20, $7d
+	charmap "尴", $20, $7e
+	charmap "忒", $20, $7f
+	charmap "叽", $20, $80
+	charmap "呃", $20, $81
+	charmap "呗", $20, $82
+	charmap "呱", $20, $83
+	charmap "咚", $20, $84
+	charmap "呦", $20, $85
+	charmap "哐", $20, $86
+	charmap "哒", $20, $87
+	charmap "咧", $20, $88
+	charmap "咦", $20, $89
+	charmap "哔", $20, $8a
+	charmap "咻", $20, $8b
+	charmap "咿", $20, $8c
+	charmap "咩", $20, $8d
+	charmap "咪", $20, $8e
+	charmap "哞", $20, $8f
+	charmap "唔", $20, $90
+	charmap "喵", $20, $91
+	charmap "唷", $20, $92
+	charmap "嗒", $20, $93
+	charmap "啾", $20, $94
+	charmap "喽", $20, $95
+	charmap "喔", $20, $96
+	charmap "喙", $20, $97
+	charmap "嗷", $20, $98
+	charmap "嘟", $20, $99
+	charmap "嗬", $20, $9a
+	charmap "嗦", $20, $9b
+	charmap "嗝", $20, $9c
+	charmap "嗯", $20, $9d
+	charmap "嗨", $20, $9e
+	charmap "嘞", $20, $9f
+	charmap "噗", $20, $a0
+	charmap "噢", $20, $a1
+	charmap "噜", $20, $a2
+	charmap "噫", $20, $a3
+	charmap "嚯", $20, $a4
+	charmap "囔", $20, $a5
+	charmap "犷", $20, $a6
+	charmap "狃", $20, $a7
+	charmap "狩", $20, $a8
+	charmap "獠", $20, $a9
+	charmap "馍", $20, $aa
+	charmap "憬", $20, $ab
+	charmap "憧", $20, $ac
+	charmap "渚", $20, $ad
+	charmap "漩", $20, $ae
+	charmap "逅", $20, $af
+	charmap "邂", $20, $b0
+	charmap "咫", $20, $b1
+	charmap "娴", $20, $b2
+	charmap "孢", $20, $b3
+	charmap "绯", $20, $b4
+	charmap "缇", $20, $b5
+	charmap "缥", $20, $b6
+	charmap "琪", $20, $b7
+	charmap "瑜", $20, $b8
+	charmap "瑙", $20, $b9
+	charmap "杵", $20, $ba
+	charmap "柚", $20, $bb
+	charmap "栎", $20, $bc
+	charmap "桧", $20, $bd
+	charmap "榛", $20, $be
+	charmap "昵", $20, $bf
+	charmap "毽", $20, $c0
+	charmap "斐", $20, $c1
+	charmap "炫", $20, $c2
+	charmap "烊", $20, $c3
+	charmap "祠", $20, $c4
+	charmap "祺", $20, $c5
+	charmap "砺", $20, $c6
+	charmap "砥", $20, $c7
+	charmap "睐", $20, $c8
+	charmap "瞌", $20, $c9
+	charmap "铛", $20, $ca
+	charmap "锃", $20, $cb
+	charmap "锵", $20, $cc
+	charmap "镖", $20, $cd
+	charmap "黏", $20, $ce
+	charmap "鹉", $20, $cf
+	charmap "鹦", $20, $d0
+	charmap "癖", $20, $d1
+	charmap "聆", $20, $d2
+	charmap "蚪", $20, $d3
+	charmap "蜓", $20, $d4
+	charmap "蜻", $20, $d5
+	charmap "蜷", $20, $d6
+	charmap "螂", $20, $d7
+	charmap "蝠", $20, $d8
+	charmap "蝌", $20, $d9
+	charmap "螳", $20, $da
+	charmap "罄", $20, $db
+	charmap "竺", $20, $dc
+	charmap "舻", $20, $dd
+	charmap "袈", $20, $de
+	charmap "裟", $20, $df
+	charmap "翩", $20, $e0
+	charmap "貘", $20, $e1
+	charmap "雳", $20, $e2
+	charmap "鳄", $20, $e3
+	charmap "魅", $20, $e4
+	charmap "麒", $20, $e5
+	charmap "麟", $20, $e6
+	charmap "鼾", $20, $e7
+	; charmap "·", $20, $e8 ; CHS: charmap.asm maps it
+	charmap "—", $20, $e9
+	charmap "〇", $20, $ea
+	charmap "啰", $20, $eb
+	charmap "七", $20, $ec
+	charmap "乳", $20, $ed
+	charmap "亢", $20, $ee
+	charmap "伫", $20, $ef
+	charmap "倦", $20, $f0
+	charmap "偎", $20, $f1
+	charmap "兔", $20, $f2
+	charmap "凛", $20, $f3
+	charmap "凝", $20, $f4
+	charmap "凸", $20, $f5
+	charmap "凹", $20, $f6
+	charmap "勒", $20, $f7
+	charmap "卓", $20, $f8
+	charmap "卵", $20, $f9
+	charmap "叼", $20, $fa
+	charmap "吠", $20, $fb
+	charmap "呈", $20, $fc
+	charmap "哑", $22, $01
+	charmap "哺", $22, $02
+	charmap "唯", $22, $03
+	charmap "唾", $22, $04
+	charmap "啃", $22, $05
+	charmap "嗅", $22, $06
+	charmap "嗽", $22, $07
+	charmap "境", $22, $08
+	charmap "壤", $22, $09
+	charmap "壮", $22, $0a
+	charmap "妄", $22, $0b
+	charmap "嬉", $22, $0c
+	charmap "孔", $22, $0d
+	charmap "宜", $22, $0e
+	charmap "寞", $22, $0f
+	charmap "寿", $22, $10
+	charmap "履", $22, $11
+	charmap "峭", $22, $12
+	charmap "崽", $22, $13
+	charmap "巢", $22, $17
+	charmap "廓", $22, $18
+	charmap "循", $22, $19
+	charmap "忌", $22, $1a
+	charmap "恙", $22, $1b
+	charmap "惹", $22, $1c
+	charmap "慎", $22, $1d
+	charmap "慑", $22, $1e
+	charmap "憨", $22, $1f
+	charmap "懈", $22, $20
+	charmap "懦", $22, $21
+	charmap "抑", $22, $22
+	charmap "抚", $22, $23
+	charmap "抡", $22, $24
+	charmap "拂", $22, $25
+	charmap "拟", $22, $26
+	charmap "拧", $22, $27
+	charmap "挂", $22, $28
+	charmap "搏", $22, $29
+	charmap "摁", $22, $2a
+	charmap "支", $22, $2b
+	charmap "暹", $22, $2c
+	charmap "梁", $22, $2d
+	charmap "棘", $22, $2e
+	charmap "横", $22, $2f
+	charmap "橡", $22, $30
+	charmap "歪", $22, $31
+	charmap "沐", $22, $32
+	charmap "沸", $22, $33
+	charmap "沾", $22, $34
+	charmap "泉", $22, $35
+	charmap "泌", $22, $36
+	charmap "泪", $22, $37
+	charmap "浴", $22, $38
+	charmap "涕", $22, $39
+	charmap "涨", $22, $3a
+	charmap "渗", $22, $3b
+	charmap "渣", $22, $3c
+	charmap "湍", $22, $3d
+	charmap "湿", $22, $3e
+	charmap "漏", $22, $3f
+	charmap "澈", $22, $40
+	charmap "澜", $22, $41
+	charmap "烤", $22, $42
+	charmap "焕", $22, $43
+	charmap "燥", $22, $44
+	charmap "牢", $22, $45
+	charmap "犄", $22, $46
+	charmap "狐", $22, $47
+	charmap "狸", $22, $48
+	charmap "琵", $22, $49
+	charmap "琶", $22, $4a
+	charmap "甩", $22, $60
+	charmap "田", $22, $61
+	charmap "瘦", $22, $62
+	charmap "睹", $22, $63
+	charmap "砾", $22, $64
+	charmap "碌", $22, $65
+	charmap "碟", $22, $66
+	charmap "稠", $22, $67
+	charmap "竖", $22, $68
+	charmap "笨", $22, $69
+	charmap "筝", $22, $6a
+	charmap "篝", $22, $6b
+	charmap "纤", $22, $6c
+	charmap "络", $22, $6d
+	charmap "绪", $22, $6e
+	charmap "绵", $22, $6f
+	charmap "绽", $22, $70
+	charmap "罕", $22, $71
+	charmap "肌", $22, $72
+	charmap "肮", $22, $73
+	charmap "脉", $22, $74
+	charmap "脊", $22, $75
+	charmap "脖", $22, $76
+	charmap "膨", $22, $77
+	charmap "臀", $22, $78
+	charmap "臂", $22, $79
+	charmap "臼", $22, $7a
+	charmap "芳", $22, $7b
+	charmap "苔", $22, $7c
+	charmap "苞", $22, $7d
+	charmap "茎", $22, $7e
+	charmap "荆", $22, $7f
+	charmap "菌", $22, $80
+	charmap "萎", $22, $81
+	charmap "蓄", $22, $82
+	charmap "蓑", $22, $83
+	charmap "蔽", $22, $84
+	charmap "蕴", $22, $85
+	charmap "藓", $22, $86
+	charmap "蛰", $22, $87
+	charmap "蜕", $22, $88
+	charmap "蜥", $22, $89
+	charmap "蜴", $22, $8a
+	charmap "蝇", $22, $8b
+	charmap "蝙", $22, $8c
+	charmap "蝴", $22, $8d
+	charmap "袤", $22, $8e
+	charmap "觅", $22, $8f
+	charmap "觊", $22, $90
+	charmap "觎", $22, $91
+	charmap "讳", $22, $92
+	charmap "谨", $22, $93
+	charmap "贮", $22, $94
+	charmap "跚", $22, $95
+	charmap "蹄", $22, $96
+	charmap "蹒", $22, $97
+	charmap "蹼", $22, $98
+	charmap "躺", $22, $99
+	charmap "逗", $22, $9a
+	charmap "逼", $22, $9b
+	charmap "遭", $22, $9c
+	charmap "酵", $22, $9d
+	charmap "钝", $22, $9e
+	charmap "铠", $22, $9f
+	charmap "锥", $22, $a0
+	charmap "锹", $22, $a1
+	charmap "雏", $22, $a2
+	charmap "颈", $22, $a3
+	charmap "颚", $22, $a4
+	charmap "颤", $22, $a5
+	charmap "骤", $22, $a6
+	charmap "鬃", $22, $a7
+	charmap "鳍", $22, $a8
+	charmap "鼹", $22, $a9
+	charmap "碧", $22, $aa
+	charmap "瑶", $22, $ab
+	charmap "溥", $22, $ac
+	charmap "欧", $22, $ad
+	charmap "（", $22, $ae
+	charmap "）", $22, $af
+	charmap "韩", $22, $b0
+	charmap "截", $22, $b1
+	charmap "跨", $22, $b2
+	charmap "乃", $22, $b3
+	charmap "亘", $22, $b4
+	charmap "伦", $22, $b5
+	charmap "佑", $22, $b6
+	charmap "促", $22, $b7
+	charmap "俄", $22, $b8
+	charmap "俺", $22, $b9
+	charmap "傻", $22, $ba
+	charmap "僵", $22, $bb
+	charmap "八", $22, $bc
+	charmap "厨", $22, $bd
+	charmap "叛", $22, $be
+	charmap "叮", $22, $bf
+	charmap "吝", $22, $c0
+	charmap "吩", $22, $c1
+	charmap "咐", $22, $c2
+	charmap "咔", $22, $c3
+	charmap "咯", $22, $c4
+	charmap "唧", $22, $c5
+	charmap "啁", $22, $c6
+	charmap "嘁", $22, $c7
+	charmap "噎", $22, $c8
+	charmap "嚏", $22, $c9
+	charmap "嚷", $22, $ca
+	charmap "塘", $22, $cb
+	charmap "央", $22, $cc
+	charmap "契", $22, $cd
+	charmap "婚", $22, $ce
+	charmap "宇", $22, $cf
+	charmap "尸", $22, $d0
+	charmap "幢", $22, $d1
+	charmap "徊", $22, $d2
+	charmap "徒", $22, $d3
+	charmap "徘", $22, $d4
+	charmap "惘", $22, $d5
+	charmap "拐", $22, $d6
+	charmap "拒", $22, $d7
+	charmap "拔", $22, $d8
+	charmap "拽", $22, $d9
+	charmap "捆", $22, $da
+	charmap "掺", $22, $db
+	charmap "桌", $22, $dc
+	charmap "泛", $22, $dd
+	charmap "洲", $22, $de
+	charmap "济", $22, $df
+	charmap "淤", $22, $e0
+	charmap "淬", $22, $e1
+	charmap "牲", $22, $e2
+	charmap "牺", $22, $e3
+	charmap "狈", $22, $e4
+	charmap "狭", $22, $e5
+	charmap "狼", $22, $e6
+	charmap "珀", $22, $e7
+	charmap "琥", $22, $e8
+	charmap "瓜", $22, $e9
+	charmap "疯", $22, $ea
+	charmap "省", $22, $eb
+	charmap "眺", $22, $ec
+	charmap "瞅", $22, $ed
+	charmap "瞰", $22, $ee
+	charmap "祭", $22, $ef
+	charmap "祸", $22, $f0
+	charmap "窜", $22, $f1
+	charmap "策", $22, $f2
+	charmap "绰", $22, $f3
+	charmap "绸", $22, $f4
+	charmap "缝", $22, $f5
+	charmap "缪", $22, $f6
+	charmap "罪", $22, $f7
+	charmap "肥", $22, $f8
+	charmap "肩", $22, $f9
+	charmap "胁", $22, $fa
+	charmap "莹", $22, $fb
+	charmap "蔚", $22, $fc
+	charmap "蛮", $21, $01
+	charmap "街", $21, $02
+	charmap "览", $21, $03
+	charmap "订", $21, $04
+	charmap "讯", $21, $05
+	charmap "诲", $21, $06
+	charmap "豁", $21, $07
+	charmap "豆", $21, $08
+	charmap "贪", $21, $09
+	charmap "跤", $21, $0a
+	charmap "轨", $21, $0b
+	charmap "辈", $21, $0c
+	charmap "辟", $21, $0d
+	charmap "逝", $21, $0e
+	charmap "逮", $21, $0f
+	charmap "遣", $21, $10
+	charmap "邀", $21, $11
+	charmap "邃", $21, $12
+	charmap "鄙", $21, $13
+	charmap "酥", $21, $17
+	charmap "酬", $21, $18
+	charmap "钮", $21, $19
+	charmap "院", $21, $1a
+	charmap "饥", $21, $1b
+	charmap "驶", $21, $1c
+	charmap "驾", $21, $1d
+	charmap "骚", $21, $1e
+	charmap "黝", $21, $1f
+	charmap "呸", $21, $20
+	charmap "嗖", $21, $21
+	charmap "宠", $21, $22
+	charmap "惕", $21, $23
+	charmap "慈", $21, $24
+	charmap "撤", $21, $25
+	charmap "权", $21, $26
+	charmap "煎", $21, $27
+	charmap "盐", $21, $28
+	charmap "窣", $21, $29
+	charmap "窥", $21, $2a
+	charmap "窸", $21, $2b
+	charmap "菲", $21, $2c
+	charmap "伞", $21, $2d
+	charmap "凌", $21, $2e
+	charmap "厥", $21, $2f
+	charmap "弭", $21, $30
+	charmap "扇", $21, $31
+	charmap "捅", $21, $32
+	charmap "斤", $21, $33
+	charmap "曳", $21, $34
+	charmap "涯", $21, $35
+	charmap "灿", $21, $36
+	charmap "熄", $21, $37
+	charmap "砸", $21, $38
+	charmap "私", $21, $39
+	charmap "秒", $21, $3a
+	charmap "窝", $21, $3b
+	charmap "粹", $21, $3c
+	charmap "茄", $21, $3d
+	charmap "蕊", $21, $3e
+	charmap "藉", $21, $3f
+	charmap "蚀", $21, $40
+	charmap "蜇", $21, $41
+	charmap "谬", $21, $42
+	charmap "揉", $21, $43
+	; charmap "　", $21, $44 ; one byte in charmap.asm
+	charmap "伶", $21, $45
+	charmap "俐", $21, $46
+	charmap "俘", $21, $47
+	charmap "吮", $21, $48
+	charmap "咙", $21, $49
+	charmap "喉", $21, $4a
+	charmap "弥", $21, $60
+	charmap "惬", $21, $61
+	charmap "掠", $21, $62
+	charmap "淋", $21, $63
+	charmap "硕", $21, $64
+	charmap "磷", $21, $65
+	charmap "肢", $21, $66
+	charmap "藻", $21, $67
+	charmap "氧", $21, $68
+	charmap "瞻", $21, $69
+	charmap "跌", $21, $6a
+	charmap "囤", $21, $6b
+	charmap "垠", $21, $6c
+	charmap "悍", $21, $6d
+	charmap "描", $21, $6e
+	charmap "洼", $21, $6f
+	charmap "炒", $21, $70
+	charmap "窒", $21, $71
+	charmap "蒜", $21, $72
+	charmap "迥", $21, $73
+	charmap "述", $21, $74
+	charmap "霆", $21, $75
+	charmap "鸡", $21, $76
+	charmap "<PP多>", $21, $77
+	charmap "<多项>", $21, $78
+	charmap "<全补>", $21, $79
+	charmap "<补剂>", $21, $7a
+	charmap "<PP单>", $21, $7b
+	charmap "<单项>", $21, $7c
+	charmap "<小补>", $21, $7d
 
-	charmap "<WSP>", $22, $b7 ; the full-width space as a 12x12 character
+	charmap "<WSP>", $21, $44 ; the full-width space as a 12x12 character
