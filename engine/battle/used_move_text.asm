@@ -56,7 +56,7 @@ UsedMoveText_CheckObedience:
 	ret
 
 .UsedInsteadText:
-	text "不听指挥，@"
+	text "无视命令@" ; CHS (pokeredCHS _InsteadText)
 	text_asm
 	; fall through
 
