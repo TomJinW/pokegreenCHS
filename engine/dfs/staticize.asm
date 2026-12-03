@@ -10,6 +10,8 @@
 ; - the mart's buy/sell menu beside the item list: the text box tiles $60-$78;
 ;   the screens that show :L, № etc. load their tiles again
 ;   (LoadHpBarAndStatusTilePatterns), so they are not restored (pokeredCHS)
+; - the player's PC menu beside the item lists: the text box tiles $60-$78;
+;   ExitPlayerPC reloads them (LoadTextBoxTilePatterns)
 ; - the party menu: tiles $00-$5f (the map tileset, or in battle the two
 ;   pics); hDFSPartyStaticTiles makes RestoreScreenTilesAndReloadTilePatterns
 ;   or LoadHudTilePatterns reload them The save prompt needs no
@@ -191,4 +193,18 @@ DFSStaticizeMartMenu::
 	ld e, DFS_STATIC_LAST
 	hlcoord 2, 1
 	lb bc, 6, 3
+	jp DFSStaticize
+
+DFSStaticizePlayerPCMenu::
+; The player's PC (PlayerPCWithdraw/Deposit/Toss), before the item list opens:
+; the menu's part beside the list (columns 2-3, and the upper halves of the
+; first line on row 1) leaves the cache (pokeredCHS). Tiles that are already
+; static (the list loop comes here again) are skipped.
+	ld a, DFS_STATIC_FIRST
+	ld e, DFS_STATIC_LAST
+	hlcoord 2, 1
+	lb bc, 8, 2
+	call DFSStaticize
+	hlcoord 4, 1
+	lb bc, 1, 6
 	jp DFSStaticize

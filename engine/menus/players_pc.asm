@@ -74,6 +74,7 @@ ExitPlayerPC:
 	ld hl, wMiscFlags
 	res BIT_NO_MENU_BUTTON_SOUND, [hl]
 	call LoadScreenTilesFromBuffer2
+	call LoadTextBoxTilePatterns ; CHS: tiles $60-$78 held the menu (DFSStaticizePlayerPCMenu)
 	xor a
 	ld [wListScrollOffset], a
 	ld [wBagSavedMenuItem], a
@@ -105,6 +106,7 @@ PlayerPCDeposit:
 	ld [wPrintItemPrices], a
 	ld a, ITEMLISTMENU
 	ld [wListMenuID], a
+	callfar DFSStaticizePlayerPCMenu ; CHS: the menu beside the list leaves the DFS cache
 	call DisplayListMenuID
 	jp c, PlayerPCMenu
 	call IsKeyItem
@@ -159,6 +161,7 @@ PlayerPCWithdraw:
 	ld [wPrintItemPrices], a
 	ld a, ITEMLISTMENU
 	ld [wListMenuID], a
+	callfar DFSStaticizePlayerPCMenu ; CHS: the menu beside the list leaves the DFS cache
 	call DisplayListMenuID
 	jp c, PlayerPCMenu
 	call IsKeyItem
@@ -214,6 +217,7 @@ PlayerPCToss:
 	ld a, ITEMLISTMENU
 	ld [wListMenuID], a
 	push hl
+	callfar DFSStaticizePlayerPCMenu ; CHS: the menu beside the list leaves the DFS cache
 	call DisplayListMenuID
 	pop hl
 	jp c, PlayerPCMenu
