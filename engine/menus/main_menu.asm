@@ -467,6 +467,9 @@ DisplayOptionMenu:
 	ld de, OptionMenuCancelText
 	call PlaceString
 	call PlaceMonNamesOptionText ; CHS
+	hlcoord 15, 1 ; CHS: the translation's version (pokegoldjpn's options show it too)
+	ld de, ChsVersionText
+	call PlaceString
 	xor a
 	ld [wCurrentMenuItem], a
 	ld [wLastMenuItem], a
@@ -624,6 +627,11 @@ PlaceMonNamesOptionText:
 .place
 	hlcoord 6, 16
 	jp PlaceString
+
+ChsVersionText:
+; CHS: CHS8's v (two bytes): the font's bold Ｖ ($69) is among the text box
+; tiles that the save prompt takes and does not restore
+	db "v010@"
 
 ; $21, $c4: CHS8's ◀ (charmap CHS8 would also make the hanzi 8x8)
 MonNamesChineseText:
