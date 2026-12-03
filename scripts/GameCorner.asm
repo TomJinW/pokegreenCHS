@@ -518,7 +518,10 @@ GameCornerDrawCoinBox:
 	hlcoord 12, 4
 	ld de, GameCornerBlankText
 	call PlaceString
-	hlcoord 14, 4
+	hlcoord 17, 4 ; CHS: the unit, as まい (its upper half on row 3, beside 代币)
+	ld de, GameCornerCoinUnitText
+	call PlaceString
+	hlcoord 13, 4 ; CHS: as the Japanese game (was 14, 4 with no unit)
 	ld de, wPlayerCoins
 	ld c, 2 | LEADING_ZEROES
 	call PrintBCDNumber
@@ -536,6 +539,9 @@ GameCornerCoinText:
 
 GameCornerBlankText:
 	db "　　　　　　　@"
+
+GameCornerCoinUnitText:
+	db "枚@"
 
 Has9990Coins:
 	ld a, $99
