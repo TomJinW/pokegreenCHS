@@ -655,11 +655,11 @@ ChsVersionText:
 ; tiles that the save prompt takes and does not restore
 	db "v010@"
 
-; $21, $c4: CHS8's ◀ (charmap CHS8 would also make the hanzi 8x8)
+; $21, $eb: CHS8's ◀ (charmap CHS8 would also make the hanzi 8x8)
 MonNamesChineseText:
-	db $21, $c4, "▶宝可梦名称：中文@"
+	db $21, $eb, "▶宝可梦名称：中文@"
 MonNamesJapaneseText:
-	db $21, $c4, "▶宝可梦名称：原文@"
+	db $21, $eb, "▶宝可梦名称：原文@"
 
 ; sets the options variable according to the current placement of the menu cursors in the options menu
 SetOptionsFromCursorPositions:

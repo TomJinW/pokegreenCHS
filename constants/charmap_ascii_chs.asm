@@ -52,19 +52,19 @@
 	charmap "x", $21, $b7
 	charmap "y", $21, $b8
 	charmap "z", $21, $b9
-	charmap "'d", $21, $d0
-	charmap "'l", $21, $d1
-	charmap "'m", $21, $d2
-	charmap "'r", $21, $d3
-	charmap "'s", $21, $d4
-	charmap "'t", $21, $d5
-	charmap "'v", $21, $d6
+	charmap "'d", $21, $bb
+	charmap "'l", $21, $bc
+	charmap "'m", $21, $e5
+	charmap "'r", $21, $e4
+	charmap "'s", $21, $bd
+	charmap "'t", $21, $be
+	charmap "'v", $21, $bf
 	charmap "'", $21, $e0
 	charmap "!", $21, $e7
 	charmap ",", $21, $f4
 	; charmap ":", $01, $0b ; as "：" ; CHS: charmap.asm maps it
 	charmap " ", $7f ; ASCII space, as in pokegoldjpn (constants/charmap.asm)
-	charmap "…", $21, $df ; as in pokegoldjpn: CHSFont8's ellipsis (tile $75's glyph)
+	charmap "…", $21, $cc ; as in pokegoldjpn: CHSFont8's ellipsis (tile $75's glyph)
 	charmap "¥", $f0 ; CHS: tile $f0 of the Japanese font is ¥ (was 円), as in the English games
 	charmap "0", $f6 ; as "０" (pokeredCHS texts)
 	charmap "1", $f7 ; as "１" (pokeredCHS texts)
