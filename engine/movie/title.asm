@@ -347,15 +347,25 @@ IF DEF(_GREEN)
 	hlcoord 6, 8
 ENDC
 	ld de, VersionOnTitleScreenText
-	jp PlaceString
+	call PlaceString
+; CHS: the version's hanzi (7x7, after the version graphics) in the bottom
+; right corner, in the copyright's black
+IF DEF(_RED)
+	ld a, $6A ; 红
+ENDC
+IF DEF(_GREEN)
+	ld a, $6B ; 绿
+ENDC
+	ldcoord_a 19, 17
+	ret
 
 ; these point to special tiles specifically loaded for that purpose and are not usual text
 VersionOnTitleScreenText:
 IF DEF(_RED)
-	db $60, $61, $7F, $65, $66, $67, $68, $69, $6A, "@" ; "Red Version红" (CHS: 红 right after the n, whose tile ends blank)
+	db $60, $61, $7F, $65, $66, $67, $68, $69, "@" ; "Red Version"
 ENDC
 IF DEF(_GREEN)
-	db $62, $63, $64, $7F, $65, $66, $67, $68, $69, $6B, "@" ; "Green Version绿" (CHS: 绿 right after the n, whose tile ends blank)
+	db $62, $63, $64, $7F, $65, $66, $67, $68, $69, "@" ; "Green Version"
 ENDC
 
 DebugNewGamePlayerName:
