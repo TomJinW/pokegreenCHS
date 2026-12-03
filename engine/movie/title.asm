@@ -340,11 +340,12 @@ INCLUDE "data/pokemon/title_mons.asm"
 
 ; prints version text (red, green)
 PrintGameVersionOnTitleScreen:
+; CHS: one column left of the original (7, 8 / 6, 8): " 红" / " 绿" follows
 IF DEF(_RED)
-	hlcoord 7, 8
+	hlcoord 6, 8
 ENDC
 IF DEF(_GREEN)
-	hlcoord 6, 8
+	hlcoord 5, 8
 ENDC
 	ld de, VersionOnTitleScreenText
 	jp PlaceString
@@ -352,10 +353,10 @@ ENDC
 ; these point to special tiles specifically loaded for that purpose and are not usual text
 VersionOnTitleScreenText:
 IF DEF(_RED)
-	db $60, $61, $7F, $65, $66, $67, $68, $69, "@" ; "Red Version"
+	db $60, $61, $7F, $65, $66, $67, $68, $69, $7F, $6A, "@" ; "Red Version 红" (CHS: 红)
 ENDC
 IF DEF(_GREEN)
-	db $62, $63, $64, $7F, $65, $66, $67, $68, $69, "@" ; "Green Version"
+	db $62, $63, $64, $7F, $65, $66, $67, $68, $69, $7F, $6B, "@" ; "Green Version 绿" (CHS: 绿)
 ENDC
 
 DebugNewGamePlayerName:

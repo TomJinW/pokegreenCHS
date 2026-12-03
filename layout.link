@@ -130,7 +130,6 @@ ROMX $18
 ROMX $19
 	"Tilesets 1"
 ROMX $1A
-	"Version GFX"
 	"Tilesets 2"
 	"Battle Engine 12"
 ROMX $1B
@@ -166,6 +165,7 @@ ROMX $23
 	"Map Header Pointers"
 	"Item Names"
 	"Chinese Pokemon Names"
+	"Version GFX" ; CHS: from $1A, which its 红 and 绿 tiles overflowed
 ROMX $2F
 	"Pokedex Text"
 ROMX $30
