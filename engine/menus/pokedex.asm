@@ -164,20 +164,20 @@ HandlePokedexListMenu:
 	ld b, wPokedexSeenEnd - wPokedexSeen
 	call CountSetBits
 	ld de, wNumSetBits
-	hlcoord 15, 3 ; CHS: two tiles left of the right edge (was 16, 3)
+	hlcoord 16, 3 ; CHS: one tile left of the right edge (was 16, 3)
 	lb bc, 1, 3
 	call PrintNumber ; print number of seen pokemon
 	ld hl, wPokedexOwned
 	ld b, wPokedexOwnedEnd - wPokedexOwned
 	call CountSetBits
 	ld de, wNumSetBits
-	hlcoord 15, 6 ; CHS: two tiles left of the right edge (was 16, 6)
+	hlcoord 16, 6 ; CHS: one tile left of the right edge (was 16, 6)
 	lb bc, 1, 3
 	call PrintNumber ; print number of owned pokemon
-	hlcoord 15, 2 ; CHS (was 12, 2)
+	hlcoord 16, 2 ; CHS (was 12, 2)
 	ld de, PokedexSeenText
 	call PlaceString
-	hlcoord 15, 5 ; CHS (was 12, 5)
+	hlcoord 16, 5 ; CHS (was 12, 5)
 	ld de, PokedexOwnText
 	call PlaceString
 	hlcoord 1, 1

@@ -142,10 +142,10 @@ DFSStaticizePokedex::
 	hlcoord 1, 0 ; 目录
 	lb bc, 2, 3
 	call DFSStaticize
-	hlcoord 15, 1 ; 发现
+	hlcoord 16, 1 ; 发现
 	lb bc, 2, 3
 	call DFSStaticize
-	hlcoord 15, 4 ; 捉到
+	hlcoord 16, 4 ; 捉到
 	lb bc, 2, 3
 	call DFSStaticize
 	hlcoord 16, 9 ; 资料 叫声 分布 退出
