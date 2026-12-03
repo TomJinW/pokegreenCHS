@@ -1908,9 +1908,10 @@ DrawPlayerHUDAndHPBar:
 	hlcoord 18, 9
 	ld [hl], $73
 	ld de, wBattleMonNick
-	hlcoord 9, 8 ; CHS: a 5-hanzi name (8 tiles) and the level end at column 19 (was 10, 8)
+	hlcoord 10, 8
 	call CenterMonName
 	call PlaceString
+	call FitHUDName ; CHS
 	push bc
 	ld hl, wBattleMonSpecies
 	ld de, wLoadedMon
@@ -1968,9 +1969,10 @@ DrawEnemyHUDAndHPBar:
 	call ClearScreenArea
 	callfar PlaceEnemyHUDTiles
 	ld de, wEnemyMonNick
-	hlcoord 1, 1 ; CHS: a 5-hanzi name (8 tiles) and the level end before the pic (was 2, 1)
+	hlcoord 2, 1
 	call CenterMonName
 	call PlaceString
+	call FitHUDName ; CHS
 	ld h, b
 	ld l, c
 	push hl
@@ -2074,9 +2076,10 @@ RedrawPlayerHUDName::
 	lb bc, 2, 11
 	call ClearScreenArea
 	ld de, wBattleMonNick
-	hlcoord 9, 8
+	hlcoord 10, 8
 	call CenterMonName
 	call PlaceString
+	call FitHUDName
 	ld h, b
 	ld l, c
 	push hl
@@ -2094,9 +2097,10 @@ RedrawEnemyHUDName::
 	lb bc, 2, 11
 	call ClearScreenArea
 	ld de, wEnemyMonNick
-	hlcoord 1, 1
+	hlcoord 2, 1
 	call CenterMonName
 	call PlaceString
+	call FitHUDName
 	ld h, b
 	ld l, c
 	push hl
@@ -2119,6 +2123,45 @@ RedrawHUDNameLevel:
 	inc c
 .print
 	jp PrintLevelCommon
+
+FitHUDName:
+; CHS: hl = the name's start, bc = after it (PlaceString). The HUD names start
+; where the original ones do; a name wider than 6 tiles (5 hanzi: 8 tiles)
+; moves one tile left (both rows), so that the level still fits (column 19 on
+; the player's side, before the pic on the enemy's). Returns bc after the name.
+	ld a, c
+	sub l
+	cp 7
+	ret c
+	ld c, a ; the width
+	push hl
+	call .shiftRow
+	pop hl
+	push hl
+	ld de, -SCREEN_WIDTH
+	add hl, de
+	call .shiftRow ; the upper row
+	pop hl
+	ld b, 0
+	add hl, bc
+	dec hl
+	ld b, h
+	ld c, l
+	ret
+
+.shiftRow
+; hl = the row's start, c = the width
+	ld b, c
+.loop
+	ld a, [hl]
+	dec hl
+	ld [hli], a
+	inc hl
+	dec b
+	jr nz, .loop
+	dec hl
+	ld [hl], '　'
+	ret
 
 CenterMonName:
 	push de
