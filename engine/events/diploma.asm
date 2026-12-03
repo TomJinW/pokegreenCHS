@@ -1,14 +1,5 @@
 DEF CIRCLE_TILE_ID EQU $70
 
-MACRO diploma_line
-; CHS: \1 at column 2 of row \2, then out of the DFS cache
-	ld de, \1
-	hlcoord 2, \2
-	call PlaceString
-	ld d, \2
-	farcall DFSStaticizeDiplomaLine
-ENDM
-
 DisplayDiploma::
 	call SaveScreenTilesToBuffer2
 	call GBPalWhiteOutWithDelay3
@@ -28,7 +19,7 @@ DisplayDiploma::
 	predef Diploma_TextBoxBorder
 
 	ld hl, DiplomaTextPointersAndCoords
-	ld c, 3 ; CHS: the title and "玩家"; the rest below (was 5)
+	ld c, 6 ; CHS: 6 texts (was 5)
 .placeTextLoop
 	push bc
 	ld a, [hli]
@@ -40,32 +31,13 @@ DisplayDiploma::
 	ld h, [hl]
 	ld l, a
 	call PlaceString
+	farcall DFSStaticizeDiploma ; CHS
 	pop hl
 	inc hl
 	pop bc
 	dec c
 	jr nz, .placeTextLoop
-; CHS: the diploma has more hanzi than the DFS cache holds (54 entries): the
-; title and each line of the text move to tiles $00-$5f (DFSStaticize) once
-; placed, as many as fit (pokeredCHS); the rest, "GAME FREAK" and the name stay
-; in the cache. These are the map's tiles: hDFSPartyStaticTiles has
-; RestoreScreenTilesAndReloadTilePatterns load them again.
-	ld a, 1
-	ldh [hDFSPartyStaticTiles], a
-	ld d, 2 ; the title
-	farcall DFSStaticizeDiplomaLine
-	ld d, 4 ; "玩家"
-	farcall DFSStaticizeDiplomaLine
-	diploma_line DiplomaCongrats1, 7
-	diploma_line DiplomaCongrats2, 9
-	diploma_line DiplomaCongrats3, 11
-	diploma_line DiplomaCongrats4, 13
-	ld de, DiplomaGameFreak
-	hlcoord 8, 15 ; CHS: ending in column 17 as ゲームフリーク did (was 11, 15)
-	call PlaceString
-	call AdjustToPlayerNameLength
-	hlcoord 14, 4
-	add hl, bc
+	hlcoord 10, 4 ; CHS: after "玩家" (pokeredCHS; was AdjustToPlayerNameLength)
 	ld de, wPlayerName
 	call PlaceString
 	farcall DrawPlayerCharacter
@@ -98,10 +70,11 @@ DisplayDiploma::
 	res BIT_NO_TEXT_DELAY, [hl]
 	call GBPalWhiteOutWithDelay3
 	call RestoreScreenTilesAndReloadTilePatterns
+	call ReloadMapData ; CHS: the text took map tiles (DFSStaticizeDiploma; pokeredCHS)
 	call Delay3
 	jp GBPalNormal
 
-AdjustToPlayerNameLength:
+AdjustToPlayerNameLength: ; CHS: unused (the name is at 10, 4)
 ; Calculate the position of the player's name,
 ; so that it ends one space before "Sama" text.
 	ld hl, wPlayerName
@@ -120,10 +93,13 @@ ENDM
 
 DiplomaTextPointersAndCoords:
 	; x, y, text
-	diploma_text  6,  2, DiplomaText
+	; CHS: pokeredCHS's layout and text
+	diploma_text  5,  2, DiplomaText
 	diploma_text  3,  4, DiplomaPlayer
 	diploma_text 15,  4, DiplomaSama
-	; CHS: DiplomaCongrats1-4 and DiplomaGameFreak are placed by DisplayDiploma
+	diploma_text  2,  6, DiplomaCongrats
+	diploma_text  2, 12, DiplomaCongrats2
+	diploma_text  9, 16, DiplomaGameFreak
 
 DiplomaText:
 	db CIRCLE_TILE_ID, "　　奖状　　", CIRCLE_TILE_ID, "@"
@@ -134,14 +110,14 @@ DiplomaPlayer:
 DiplomaSama:
 	db "@" ; CHS (was さま)
 
-DiplomaCongrats1: ; CHS: one string per line (DFSStaticize after each)
-	db "您出色地完成了@"
+DiplomaCongrats:
+	db   "您出色地完成了"
+	next "#图鉴！"
+	next "为表彰您取得的@"
+
 DiplomaCongrats2:
-	db "#图鉴！@"
-DiplomaCongrats3:
-	db "为表彰您的伟大功绩，@"
-DiplomaCongrats4:
-	db "特发此状，以资鼓励！@"
+	db   "这一伟大功绩，"
+	next "特发此状，以资鼓励！@"
 
 DiplomaGameFreak:
 	db "GAME FREAK@"

@@ -17,8 +17,8 @@
 ;   next party menu loads the HP bar tiles again (PartyMenuInit)
 ; - the Trade Center's two lists (DFSStaticizeTradeList): tiles $00-$5f, the
 ;   map's, loaded again with the room (ReturnToCableClubRoom)
-; - the diploma (DFSStaticizeDiplomaLine): tiles $00-$5f, the map's, with
-;   hDFSPartyStaticTiles as below
+; - the diploma (DFSStaticizeDiploma): tiles $00-$5f, the map's; leaving it
+;   reloads the map (ReloadMapData)
 ; - the party menu: tiles $00-$5f (the map tileset, or in battle the two
 ;   pics); hDFSPartyStaticTiles makes RestoreScreenTilesAndReloadTilePatterns
 ;   or LoadHudTilePatterns reload them The save prompt needs no
@@ -188,34 +188,14 @@ DFSStaticizePartyName::
 	ldh [hDFSPartyStaticTiles], a
 	ret
 
-DFSStaticizeDiplomaLine::
-; The diploma (DisplayDiploma), after each line: d = its row; its two rows from
-; column 2 go to the tiles after the highest of $00-$5f on the screen (the
-; border, the circles and the spaces are above), as many as fit.
-	ld e, 0
-	hlcoord 0, 0
-	ld bc, SCREEN_AREA
-.scan
-	ld a, [hli]
-	cp DFS_STATIC_FIRST
-	jr nc, .next
-	cp e
-	jr c, .next
-	inc a
-	ld e, a
-.next
-	dec bc
-	ld a, b
-	or c
-	jr nz, .scan
-	ld a, d
-	dec a
-	ld hl, wTileMap + 2
-	ld bc, SCREEN_WIDTH
-	call AddNTimes
-	ld a, e
+DFSStaticizeDiploma::
+; The diploma (DisplayDiploma), after each text (as pokeredCHS): its first
+; three lines (rows 5-10, columns 2-16) go to tiles $00 on; the rest stays in
+; the cache. These are the map's tiles: leaving calls ReloadMapData.
+	xor a
 	ld e, DFS_STATIC_FIRST - 1
-	lb bc, 2, SCREEN_WIDTH - 2
+	hlcoord 2, 5
+	lb bc, 6, 15
 	jp DFSStaticize
 
 DFSStaticizeMartMenu::
