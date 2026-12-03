@@ -242,9 +242,53 @@ DFSStaticizeNamingPrompt::
 
 DFSStaticizeNamingEntry::
 ; The naming screen's entry when it is a name token (NamingScreen_OriginalName):
-; rows 2-3, columns 12-19, to tiles $1c-$2b.
+; rows 2-3, columns 12-19, to tiles $1c-$2b. Then the kana go back into the
+; cache entries it used (the upper tiles on row 2 and the lower ones below):
+; only those font tiles are copied, which is quicker than LoadFontTilePatterns
+; and leaves the ED key's tile alone.
+	hlcoord 12, 2
+	lb bc, 8, 0 ; b = columns, c = entries pushed
+.collect
+	ld a, [hli]
+	cp DFS_TILE_START
+	jr c, .next
+	cp DFS_TILE_STATIC
+	jr nc, .next
+	push af ; a = the entry's upper tile
+	inc c
+.next
+	dec b
+	jr nz, .collect
+	push bc
 	ld a, $1c
 	ld e, $2b
 	hlcoord 12, 2
 	lb bc, 2, 8
-	jp DFSStaticize
+	call DFSStaticize
+	pop bc
+.reload
+	ld a, c
+	and a
+	jp z, DFSResetKanaCache
+	pop af
+	push bc
+	sub DFS_TILE_START
+	ld l, a
+	ld h, 0
+	add hl, hl
+	add hl, hl
+	add hl, hl ; * 8: the 1bpp font
+	push hl
+	ld de, FontGraphics
+	add hl, de
+	ld d, h
+	ld e, l
+	pop hl
+	add hl, hl ; * 16: VRAM
+	ld bc, vFont
+	add hl, bc
+	lb bc, BANK(FontGraphics), 2
+	call CopyVideoDataDouble
+	pop bc
+	dec c
+	jr .reload

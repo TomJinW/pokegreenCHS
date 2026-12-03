@@ -495,13 +495,17 @@ NamingScreen_OriginalName:
 	cp MON_NAME_TOKEN
 	ret nz
 ; a token shows Chinese, up to 5 hanzi (8 tiles): below the prompt's lines, over
-; the underscores, then moved out of the DFS cache, which gets the kana back
+; the underscores, then moved out of the DFS cache, which gets the kana back;
+; the screen shows it only then
+	xor a
+	ldh [hAutoBGTransferEnabled], a
 	hlcoord 12, 3
 	ld de, wStringBuffer
 	call PlaceString
 	callfar DFSStaticizeNamingEntry
-	call LoadFontTilePatterns
-	jp LoadEDTile ; the font's tile $f0 is ₽
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
+	ret
 
 NamingScreen_ClearTokenEntry:
 ; CHS: an empty entry (a token is deleted as a whole); the next input loop
