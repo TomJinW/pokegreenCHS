@@ -122,7 +122,7 @@ SSAnne2FRoomsGentleman3Text:
 	jp TextScriptEnd
 
 .Text:
-	text_far _SSAnne2FRoomsBeautyText
+	text_far _SSAnne2FRoomsGentleman3Text
 	text_end
 
 SSAnne2FRoomsGentleman4Text:

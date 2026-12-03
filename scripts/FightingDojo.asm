@@ -265,7 +265,7 @@ FightingDojoHitmonleePokeBallText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _FightingDojoHitmonchanPokeBallText
+	text_far _FightingDojoHitmonleePokeBallText
 	text_end
 
 FightingDojoHitmonchanPokeBallText:

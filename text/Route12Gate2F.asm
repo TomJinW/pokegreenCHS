@@ -21,6 +21,11 @@ _Route12Gate2FBrunetteGirlTM39NoRoomText::
 	text "行李已满，拿不下了哟。"
 	done
 
+_Route12Gate2FLeftBinocularsText::
+	text "使用望远镜观看！"
+	para "有个叔叔在钓鱼！"
+	done
+
 _Route12Gate2FRightBinocularsText::
 	text "使用望远镜观看！"
 	para "看见了#塔！"

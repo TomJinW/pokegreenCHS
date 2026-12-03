@@ -69,6 +69,12 @@ _FuchsiaCityGymSignText::
 	cont "毒行天下！"
 	done
 
+_FuchsiaCityChanseySignText::
+	text "名字：吉利蛋"
+	para "能捉到的话"
+	line "那就是超级幸运！"
+	prompt
+
 _FuchsiaCityLaprasSignText::
 	text "名字：拉普拉斯"
 	para "又被称为“海龙”的"

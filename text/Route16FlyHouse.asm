@@ -1,3 +1,12 @@
+_Route16FlyHouseBrunetteGirlText::
+	text "哎呀呀……！"
+	line "被你发现了呢！"
+	para "能不能不要"
+	line "告诉别人我在这里呀？"
+	cont "这个送给你，"
+	cont "……拜托帮我保密吧！"
+	prompt
+
 _Route16FlyHouseBrunetteGirlHM02ExplanationText::
 	text "秘传学习器０２"
 	line "是“飞翔”！"

@@ -69,6 +69,12 @@ _FightingDojoBlackbelt4AfterBattleText::
 	cont "嘿呀！"
 	done
 
+_FightingDojoHitmonleePokeBallText::
+	text "嘿呀！"
+	line "于是你要选择"
+	cont "踢腿大师飞腿郎吗？"
+	done
+
 _FightingDojoHitmonchanPokeBallText::
 	text "嘿呀！"
 	line "于是你要选择"

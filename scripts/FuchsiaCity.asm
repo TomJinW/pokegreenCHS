@@ -77,7 +77,7 @@ FuchsiaCityChanseySignText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _FuchsiaCityLaprasSignText
+	text_far _FuchsiaCityChanseySignText
 	text_end
 
 FuchsiaCityVoltorbSignText:

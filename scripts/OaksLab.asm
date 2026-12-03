@@ -872,7 +872,7 @@ OaksLabYouWantCharmanderText:
 	ld hl, .Text
 	jr OaksLabMonChoiceMenu
 .Text:
-	text_far _OaksLabScientistText
+	text_far _OaksLabYouWantCharmanderText
 	text_end
 
 OaksLabYouWantSquirtleText:

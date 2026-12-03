@@ -1,3 +1,7 @@
+_MtMoonB2FDomeFossilYouWantText::
+	text "要选甲壳化石吗？"
+	done
+
 _MtMoonB2FHelixFossilYouWantText::
 	text "要选贝壳化石吗？"
 	done

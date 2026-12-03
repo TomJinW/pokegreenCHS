@@ -1,3 +1,12 @@
+_SSAnne2FRoomsGentleman3Text::
+	text "我虽游遍大千世界，"
+	line "在发现那个整天只会"
+	cont "睡觉的家伙时，"
+	cont "还是大跌眼镜了呢！"
+	para "没记错的话，"
+	line "它应该是这个#。"
+	prompt
+
 _SSAnne2FRoomsBeautyText::
 	text "好像有好多人"
 	line "容易晕船呢！"

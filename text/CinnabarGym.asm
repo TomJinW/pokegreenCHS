@@ -31,6 +31,23 @@ _CinnabarGymBlaineTM38NoRoomText::
 	text "行李已满了！"
 	done
 
+_CinnabarGymSuperNerd1BattleText::
+	text "你知道#喷出的火"
+	line "温度有多高吗？"
+	done
+
+_CinnabarGymSuperNerd1EndBattleText::
+	text "……好烫！"
+	line "被烧到了。"
+	prompt
+
+_CinnabarGymSuperNerd1AfterBattleText::
+	text "燃烧这个反应呢，说的就是"
+	line "空气中的氧气啊……"
+	para "这样那样……"
+	line "呜哩嘛哩。"
+	done
+
 _CinnabarGymSuperNerd7BattleText::
 	text "要说火的弱点，"
 	line "就是H2O了！"

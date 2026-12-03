@@ -23,6 +23,11 @@ _OaksLabThoseArePokeBallsText::
 	line "里面装着#哦！"
 	done
 
+_OaksLabYouWantCharmanderText::
+	text "嚯！要选择火#"
+	line "小火龙吗？"
+	done
+
 _OaksLabMonEnergeticText::
 	text "这只#"
 	line "看上去精力充沛呢！"

@@ -1,3 +1,17 @@
+_SilphCo11FSilphPresidentText::
+	text "社长：喔～！小伙子！"
+	line "谢谢你拯救了我们！"
+	para "我永远都会记得，"
+	line "在最危急的时候，"
+	cont "是你勇敢地帮助了我！"
+	para "哦！对了！"
+	line "我必须得好好谢谢你！"
+	para "我是个大方的人，"
+	line "你想要什么我都可以给你。"
+	para "比如说这个，"
+	line "你看看还满意吗？"
+	prompt
+
 _SilphCo11FSilphPresidentMasterBallDescriptionText::
 	text "社长：这个是……"
 	line "去哪里都买不到的，"

@@ -2585,12 +2585,29 @@
 	charmap "谬", $21, $46
 	charmap "揉", $21, $47
 	; charmap "　", $21, $48 ; one byte in charmap.asm
-	charmap "<PP多>", $21, $49
-	charmap "<多项>", $21, $4a
-	charmap "<全补>", $21, $60
-	charmap "<补剂>", $21, $61
-	charmap "<PP单>", $21, $62
-	charmap "<单项>", $21, $63
-	charmap "<小补>", $21, $64
+	charmap "伶", $21, $49
+	charmap "俐", $21, $4a
+	charmap "俘", $21, $60
+	charmap "吮", $21, $61
+	charmap "咙", $21, $62
+	charmap "喉", $21, $63
+	charmap "弥", $21, $64
+	charmap "惬", $21, $65
+	charmap "掠", $21, $66
+	charmap "淋", $21, $67
+	charmap "硕", $21, $68
+	charmap "磷", $21, $69
+	charmap "肢", $21, $6a
+	charmap "藻", $21, $6b
+	charmap "氧", $21, $6c
+	charmap "瞻", $21, $6d
+	charmap "跌", $21, $6e
+	charmap "<PP多>", $21, $6f
+	charmap "<多项>", $21, $70
+	charmap "<全补>", $21, $71
+	charmap "<补剂>", $21, $72
+	charmap "<PP单>", $21, $73
+	charmap "<单项>", $21, $74
+	charmap "<小补>", $21, $75
 
 	charmap "<WSP>", $21, $48 ; the full-width space as a 12x12 character

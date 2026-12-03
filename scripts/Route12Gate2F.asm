@@ -54,7 +54,7 @@ Route12Gate2FLeftBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text_far _Route12Gate2FRightBinocularsText
+	text_far _Route12Gate2FLeftBinocularsText
 	text_end
 
 Route12Gate2FRightBinocularsText:

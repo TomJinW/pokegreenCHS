@@ -15,7 +15,7 @@ Route16Gate2FLittleBoyText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _Route16Gate2FRightBinocularsText
+	text_far _Route16Gate2FLittleBoyText
 	text_end
 
 Route16Gate2FLittleGirlText:

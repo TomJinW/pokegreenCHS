@@ -20,7 +20,7 @@ Route18Gate2FLeftBinocularsText:
 	jp GateUpstairsScript_PrintIfFacingUp
 
 .Text:
-	text_far _Route18Gate2FRightBinocularsText
+	text_far _Route18Gate2FLeftBinocularsText
 	text_end
 
 Route18Gate2FRightBinocularsText:

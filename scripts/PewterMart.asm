@@ -17,7 +17,7 @@ PewterMartYoungsterText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _PewterMartSuperNerdText
+	text_far _PewterMartYoungsterText
 	text_end
 
 PewterMartSuperNerdText:

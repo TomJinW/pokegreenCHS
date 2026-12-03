@@ -184,7 +184,7 @@ Museum1FGamblerText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _Museum1FOldAmberText
+	text_far _Museum1FGamblerText
 	text_end
 
 Museum1FScientist2Text:

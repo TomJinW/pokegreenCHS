@@ -1,3 +1,14 @@
+_PokemonFanClubPikachuFanNormalText::
+	text "快看！我们家的皮卡丘，"
+	line "尾巴多可爱啊！"
+	done
+
+_PokemonFanClubPikachuFanBetterText::
+	text "别胡说！"
+	line "我们家的皮卡丘"
+	cont "比你的可爱百倍！"
+	done
+
 _PokemonFanClubSeelFanNormalText::
 	text "我可爱的小海狮呀！"
 	para "每当我抱紧它，"

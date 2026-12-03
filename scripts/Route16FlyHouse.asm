@@ -26,7 +26,7 @@ Route16FlyHouseBrunetteGirlText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _Route16FlyHouseFearowText
+	text_far _Route16FlyHouseBrunetteGirlText
 	text_end
 
 .ReceivedHM02Text:

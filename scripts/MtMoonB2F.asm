@@ -326,7 +326,7 @@ MtMoonB2FDomeFossilText:
 	jp TextScriptEnd
 
 .YouWantText:
-	text_far _MtMoonB2FHelixFossilYouWantText
+	text_far _MtMoonB2FDomeFossilYouWantText
 	text_end
 
 MtMoonB2FHelixFossilText:

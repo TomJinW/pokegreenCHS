@@ -311,7 +311,7 @@ SilphCo11FSilphPresidentText:
 	jp TextScriptEnd
 
 .Text:
-	text_far _SilphCo11FPorygonText
+	text_far _SilphCo11FSilphPresidentText
 	text_end
 
 .ReceivedMasterBallText:

@@ -289,15 +289,15 @@ CinnabarGymSuperNerd1:
 	jp TextScriptEnd
 
 .BattleText:
-	text_far _CinnabarGymSuperNerd7BattleText
+	text_far _CinnabarGymSuperNerd1BattleText
 	text_end
 
 .EndBattleText:
-	text_far _CinnabarGymSuperNerd7EndBattleText
+	text_far _CinnabarGymSuperNerd1EndBattleText
 	text_end
 
 .AfterBattleText:
-	text_far _CinnabarGymSuperNerd7AfterBattleText
+	text_far _CinnabarGymSuperNerd1AfterBattleText
 	text_end
 
 CinnabarGymSuperNerd2:

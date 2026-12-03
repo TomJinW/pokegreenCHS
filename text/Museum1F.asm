@@ -46,6 +46,12 @@ _Museum1FScientist1TakePlentyOfTimeText::
 	text "请慢慢参观！"
 	done
 
+_Museum1FGamblerText::
+	text "感动啊！太感动了！"
+	line "没想到居然可以瞻仰到"
+	cont "龙神大人的遗骨啊！"
+	done
+
 _Museum1FScientist2TakeThisToAPokemonLabText::
 	text "嘘……！"
 	line "偷偷告诉你，"
