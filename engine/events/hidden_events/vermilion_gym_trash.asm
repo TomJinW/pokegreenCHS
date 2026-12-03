@@ -47,24 +47,23 @@ GymTrashScript:
 	add hl, de
 	ld a, [hli]
 
-; Bug: This code should calculate a value in the range [0, 3],
-; but if the mask and random number don't have any 1 bits in common, then
-; the result of the AND will be 0. When 1 is subtracted from that, the value
-; will become $ff. This will result in 255 being added to hl, which will cause
-; hl to point to one of the bytes in VermilionGymTrashSuccessText3 or
-; VermilionGymTrashFailText. These are:
-; $51, $7F, $13, $DE, $CB, $50, $3E, $CD, $0F, $8E, $B6, $7F, $E7, $7F, $13.
-; In case of underflow, the 2nd lock will be in any of the cans 0, 1, 3, 6, 7,
-; 11, 13, 14 or 15, depending on where the first lock is located,
-; likely breaking the "rule" that it should be in an adjacent trash can.
+; CHS: the original code had a bug: if the mask and the random number have no
+; 1 bits in common, the AND gives 0 and subtracting 1 gives $ff, so hl points
+; 255 bytes past the entry, into VermilionGymTrashSuccessText3 or
+; VermilionGymTrashFailText. In the original that could give the nonexistent
+; can 15; in this translation those bytes are different and change with the
+; bank's contents. A zero now draws again (as pokeredCHS does), so the second
+; lock is always one of the entry's adjacent cans.
 
 	ldh [hGymTrashCanRandNumMask], a
 	push hl
+.tryAgain ; CHS
 	call Random
 	swap a
 	ld b, a
 	ldh a, [hGymTrashCanRandNumMask]
 	and b
+	jr z, .tryAgain ; CHS: no common bit (was an out-of-bounds index)
 	dec a
 	pop hl
 
@@ -109,7 +108,7 @@ GymTrashScript:
 GymTrashCans:
 ; byte 0: mask for random number
 ; bytes 1-4: indices of the trash cans that can have the second lock
-;            (but see the comment above explaining a bug regarding this)
+;            (CHS: always now, see the comment above)
 ; Note that the mask is simply the number of valid trash can indices that
 ; follow. The remaining bytes are filled with 0 to pad the length of each entry
 ; to 5 bytes.
