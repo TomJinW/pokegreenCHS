@@ -475,9 +475,9 @@ GameCornerPosterText:
 .SwitchBehindPosterText:
 	text "啊！"
 
-	para "在海报的背面"
-	line "发现了秘密开关！"
-	cont "按一下试试吧！……啪嗒！@"
+	para "在海报的后面"
+	line "发现了一个秘密按钮！"
+	cont "按下去试试看！……啪嗒！@" ; CHS (pokeredCHS)
 	text_asm
 	ld a, SFX_SWITCH
 	call PlaySound
