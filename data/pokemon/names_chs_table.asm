@@ -1,6 +1,6 @@
 ; CHS: copied from pokegoldjpn (CHS branch) by ai_misc/gen_names_chs.py: by national Pokédex number,
 ; the placeholder and #001-#151 only (Gen 2 species cannot come to Gen 1).
-	mon_name_chs "？？？？？" ; $00 placeholder
+	mon_name_chs "<?><?><?><?><?>" ; $00 placeholder
 	mon_name_chs "妙蛙种子" ; 001 BULBASAUR
 	mon_name_chs "妙蛙草" ; 002 IVYSAUR
 	mon_name_chs "妙蛙花" ; 003 VENUSAUR

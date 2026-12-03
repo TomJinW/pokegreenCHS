@@ -43,7 +43,7 @@ ItemNames::
 	li "甲壳化石"
 	li "贝壳化石"
 	li "秘密钥匙"
-	li "？？？？？" ; ITEM_2C
+	li "<?><?><?><?><?>" ; ITEM_2C (CHS: the one-byte ？ $E6, as the original)
 	li "兑换券"
 	li "命中强化"
 	li "叶之石"
