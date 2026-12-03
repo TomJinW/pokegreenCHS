@@ -454,11 +454,10 @@ AIPrintItemUse_:
 
 AIBattleUseItemText:
 	text_ram wTrainerName
-	text "对"
-	line "@"
+	text "对@" ; CHS: on one line (at most 5 + 1 + 5 hanzi)
 	text_ram wEnemyMonNick
 	text_start
-	cont "使用了@"
+	line "使用了@"
 	text_ram wBattleMenuCurrentPP
 	text "！"
 	prompt
