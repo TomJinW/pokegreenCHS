@@ -263,7 +263,7 @@ HoFPlayTimeText:
 	db "游戏时间@"
 
 HoFMoneyText:
-	db "剩下的零花钱@"
+	db "零花钱@" ; CHS (pokeredCHS; was のこった　おこづかい)
 
 DexSeenOwnedText:
 	text_far _DexSeenOwnedText
