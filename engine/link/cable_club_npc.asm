@@ -182,12 +182,14 @@ CableClubNPCLinkClosedBecauseOfInactivityText:
 IF DEF(_RED_VC) || DEF(_GREEN_VC)
 	text "欢迎您下次再来！"
 	done
-	text "接已停止。"
+	db "连接已停止。" ; CHS: filler (never shown), as the Japanese game's
 ELSE
 	text "等待的时间过长，"
 	line "连接已停止。"
 ENDC
 	vc_patch_end
+; CHS: the VC patch replaces these bytes in place: both texts must be as long
+	ASSERT @ - CableClubNPCLinkClosedBecauseOfInactivityText == 30
 
 	para "和朋友联系之后，"
 	line "请再次尝试吧！"

@@ -5,6 +5,9 @@ roms := \
 	pokegreen11.gb \
 	pokered_debug.gb \
 	pokegreen_debug.gb
+patches := \
+	pokered11.patch \
+	pokegreen11.patch
 
 rom_obj := \
 	audio.o \
@@ -24,6 +27,8 @@ pokered11_obj      := $(rom_obj:.o=_red11.o)
 pokegreen11_obj    := $(rom_obj:.o=_green11.o)
 pokered_debug_obj  := $(rom_obj:.o=_red_debug.o)
 pokegreen_debug_obj := $(rom_obj:.o=_green_debug.o)
+pokered11_vc_obj   := $(rom_obj:.o=_red11_vc.o)
+pokegreen11_vc_obj := $(rom_obj:.o=_green11_vc.o)
 
 
 ### Build tools
@@ -60,6 +65,8 @@ RGBGFXFLAGS  ?= -Weverything
 	green11 \
 	red_debug \
 	green_debug \
+	red11_vc \
+	green11_vc \
 	clean \
 	tidy \
 	tools
@@ -71,6 +78,8 @@ red11:      pokered11.gb
 green11:    pokegreen11.gb
 red_debug:   pokered_debug.gb
 green_debug: pokegreen_debug.gb
+red11_vc:   pokered11.patch
+green11_vc: pokegreen11.patch
 
 clean: tidy
 	find gfx \
@@ -89,6 +98,13 @@ tidy:
 	      $(pokegreen11_obj) \
 	      $(pokered_debug_obj) \
 	      $(pokegreen_debug_obj) \
+	      $(patches) \
+	      $(patches:.patch=_vc.gb) \
+	      $(patches:.patch=_vc.sym) \
+	      $(patches:.patch=_vc.map) \
+	      $(patches:%.patch=vc/%.constants.sym) \
+	      $(pokered11_vc_obj) \
+	      $(pokegreen11_vc_obj) \
 	      rgbdscheck.o
 	$(MAKE) clean -C tools/
 
@@ -111,6 +127,11 @@ $(pokegreen11_obj):    RGBASMFLAGS += -D _GREEN -D _REV1
 # CHS: debug builds of the latest revision (as pokeredCHS's *_debug)
 $(pokered_debug_obj):   RGBASMFLAGS += -D _RED -D _REV1 -D _DEBUG
 $(pokegreen_debug_obj): RGBASMFLAGS += -D _GREEN -D _REV1 -D _DEBUG
+$(pokered11_vc_obj):   RGBASMFLAGS += -D _RED -D _REV1 -D _RED_VC
+$(pokegreen11_vc_obj): RGBASMFLAGS += -D _GREEN -D _REV1 -D _GREEN_VC
+
+%.patch: %_vc.gb %.gb vc/%.patch.template
+	tools/make_patch $*_vc.sym $^ $@
 
 rgbdscheck.o: rgbdscheck.asm
 	$(RGBASM) -o $@ $<
@@ -137,6 +158,8 @@ $(foreach obj, $(pokered11_obj), $(eval $(call DEP,$(obj),$(obj:_red11.o=.asm)))
 $(foreach obj, $(pokegreen11_obj), $(eval $(call DEP,$(obj),$(obj:_green11.o=.asm))))
 $(foreach obj, $(pokered_debug_obj), $(eval $(call DEP,$(obj),$(obj:_red_debug.o=.asm))))
 $(foreach obj, $(pokegreen_debug_obj), $(eval $(call DEP,$(obj),$(obj:_green_debug.o=.asm))))
+$(foreach obj, $(pokered11_vc_obj), $(eval $(call DEP,$(obj),$(obj:_red11_vc.o=.asm))))
+$(foreach obj, $(pokegreen11_vc_obj), $(eval $(call DEP,$(obj),$(obj:_green11_vc.o=.asm))))
 
 endif
 
@@ -151,6 +174,8 @@ pokered11.gb:      RGBFIXFLAGS += -n 1 -t "POKEMON RED"
 pokegreen11.gb:    RGBFIXFLAGS += -n 1 -t "POKEMON GREEN"
 pokered_debug.gb:   RGBFIXFLAGS += -n 1 -t "POKEMON RED"
 pokegreen_debug.gb: RGBFIXFLAGS += -n 1 -t "POKEMON GREEN"
+pokered11_vc.gb:   RGBFIXFLAGS += -n 1 -t "POKEMON RED"
+pokegreen11_vc.gb: RGBFIXFLAGS += -n 1 -t "POKEMON GREEN"
 
 %.gb: $$(%_obj) layout.link
 	$(RGBLINK) $(RGBLINKFLAGS) -l layout.link -m $*.map -n $*.sym -o $@ $(filter %.o,$^)
