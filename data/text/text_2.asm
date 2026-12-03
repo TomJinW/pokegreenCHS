@@ -1285,8 +1285,8 @@ _WhereWouldYouLikeText::
 	done
 
 _PleaseWaitText::
-	text "好的，"
-	line "请您稍等。"
+	text "好的，请您稍等。" ; CHS: and the other game's version (pokegoldjpn) (was 好的， / 请您稍等。)
+	line "（对方为日版）"
 	done
 
 _LinkCanceledText::

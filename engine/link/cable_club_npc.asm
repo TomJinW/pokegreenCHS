@@ -57,6 +57,7 @@ ENDC
 	call Serial_SendZeroByte
 	ld c, 50
 	call DelayFrames
+	call CableClubNPC_AskOtherGameIsOverseas ; CHS
 	ld hl, CableClubNPCPleaseApplyHereHaveToSaveText
 	call PrintText
 	xor a
@@ -124,6 +125,40 @@ ENDC
 	ld [hld], a
 	ld [hl], a
 	jpfar LinkMenu
+
+CableClubNPC_AskOtherGameIsOverseas:
+; CHS: as pokegoldjpn's receptionists, once the link is up and before saving:
+; is the other game European/American (engine/link/link_overseas.asm)? 否 is
+; the default, and B is 否 too (the two-option menu would take B as its
+; second item); the link menu then says which version it is
+	ld hl, wCHSOptions
+	res CHS_OPT_LINK_OVERSEAS, [hl]
+	ld hl, CableClubNPCAskOtherGameIsOverseasText
+	call PrintText
+	xor a
+	ld [wMenuJoypadPollCount], a
+	call SaveScreenTilesToBuffer1
+	ld a, NO_YES_MENU
+	ld [wTwoOptionMenuID], a
+	hlcoord 14, 7
+	lb bc, 8, 15
+	call DisplayYesNoChoice
+	ld a, $1
+	ld [wMenuJoypadPollCount], a
+	ldh a, [hJoy5] ; the menu's last keys
+	bit B_PAD_B, a
+	ret nz
+	ld a, [wCurrentMenuItem]
+	and a ; NO_YES_MENU: 0 is 否
+	ret z
+	ld hl, wCHSOptions
+	set CHS_OPT_LINK_OVERSEAS, [hl]
+	ret
+
+CableClubNPCAskOtherGameIsOverseasText:
+	text "对面是欧美版（汉化）吗？"
+	line "（不支持和韩版联机）"
+	done
 
 CableClubNPCAreaReservedFor2FriendsLinkedByCableText:
 	text_far _CableClubNPCAreaReservedFor2FriendsLinkedByCableText

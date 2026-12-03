@@ -268,8 +268,17 @@ LinkMenu:
 	ld a, TRADE_CENTER
 .next
 	ld [wCableClubDestinationMap], a
-	call AskLinkOverseas ; CHS
+; CHS: "（对方为日版）" or "（对方为欧美版）" after 请您稍等 (pokegoldjpn); a link
+; battle with a European/American game is not supported
 	ld hl, PleaseWaitText
+	ld a, [wCHSOptions]
+	bit CHS_OPT_LINK_OVERSEAS, a
+	jr z, .gotPleaseWaitText
+	ld a, [wCableClubDestinationMap]
+	cp TRADE_CENTER
+	jr nz, .overseasBattle
+	ld hl, PleaseWaitOverseasText
+.gotPleaseWaitText
 	call PrintText
 	ld c, 50
 	call DelayFrames
@@ -287,6 +296,9 @@ LinkMenu:
 	ld [wLinkState], a
 	ld [wEnteringCableClub], a
 	jr SpecialEnterMap
+.overseasBattle
+	ld hl, LinkOverseasNoBattleText ; CHS
+	call PrintText
 .choseCancel
 	xor a
 	ld [wMenuJoypadPollCount], a
@@ -300,34 +312,6 @@ LinkMenu:
 	vc_hook Wireless_net_end
 	ret
 
-AskLinkOverseas:
-; CHS: for the Trade Center, whether the other game is European/American
-; (engine/link/link_overseas.asm; link battles with one are not supported);
-; a = the destination map
-	ld hl, wCHSOptions
-	res CHS_OPT_LINK_OVERSEAS, [hl]
-	cp TRADE_CENTER
-	ret nz
-	ld hl, LinkOverseasQuestionText
-	call PrintText
-	call SaveScreenTilesToBuffer1
-	ld a, NO_YES_MENU
-	ld [wTwoOptionMenuID], a
-	hlcoord 14, 7
-	lb bc, 8, 15
-	call DisplayYesNoChoice
-	ld a, [wCurrentMenuItem]
-	and a ; NO_YES_MENU: 0 is No
-	ret z
-	ld hl, wCHSOptions
-	set CHS_OPT_LINK_OVERSEAS, [hl]
-	ret
-
-LinkOverseasQuestionText:
-	text "对方的游戏"
-	line "是欧美版吗？"
-	done
-
 WhereWouldYouLikeText:
 	text_far _WhereWouldYouLikeText
 	text_end
@@ -335,6 +319,16 @@ WhereWouldYouLikeText:
 PleaseWaitText:
 	text_far _PleaseWaitText
 	text_end
+
+PleaseWaitOverseasText: ; CHS: pokegoldjpn's "（对方为欧美版）"
+	text "好的，请您稍等。"
+	line "（对方为欧美版）"
+	done
+
+LinkOverseasNoBattleText: ; CHS
+	text "无法和欧美版"
+	line "进行对战。"
+	prompt
 
 LinkCanceledText:
 	text_far _LinkCanceledText
