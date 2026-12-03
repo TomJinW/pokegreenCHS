@@ -606,8 +606,7 @@ _HurtByBurnText::
 
 _HurtByLeechSeedText::
 	text "寄生植物夺取了"
-	line "<USER>"
-	cont "的体力！"
+	line "<USER>的体力！"
 	prompt
 
 _EnemyMonFaintedText::
@@ -810,9 +809,8 @@ _CantMoveText::
 	prompt
 
 _MoveIsDisabledText::
-	text "<USER>"
-	line "因定身法而无法使出"
-	cont "@"
+	text "<USER>因定身法"
+	line "而无法使出@"
 	text_ram wBattleMenuCurrentPP
 	text "！"
 	prompt
@@ -896,9 +894,8 @@ _IgnoredOrdersText::
 	prompt
 
 _SubstituteTookDamageText::
-	text "替身代替"
-	line "<TARGET>"
-	cont "承受了攻击！"
+	text "替身代替<TARGET>"
+	line "承受了攻击！"
 	prompt
 
 _SubstituteBrokeText::
