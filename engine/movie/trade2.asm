@@ -12,7 +12,7 @@ Trade_PrintPlayerMonInfoText:
 	hlcoord 6, 2
 	ld de, wStringBuffer
 	call PlaceString
-	hlcoord 9, 4
+	hlcoord 10, 4 ; CHS: after "初训／" (pokegoldjpn; was 9, 4, over the ／)
 	ld de, wTradedPlayerMonOT
 	call PlaceString
 	hlcoord 9, 6
@@ -34,7 +34,7 @@ Trade_PrintEnemyMonInfoText:
 	hlcoord 6, 12
 	ld de, wNameBuffer
 	call PlaceString
-	hlcoord 9, 14
+	hlcoord 10, 14 ; CHS: after "初训／" (pokegoldjpn; was 9, 14, over the ／)
 	ld de, wTradedEnemyMonOT
 	call PlaceString
 	hlcoord 9, 16
