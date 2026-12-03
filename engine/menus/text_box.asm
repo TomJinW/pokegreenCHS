@@ -486,7 +486,7 @@ INCLUDE "data/moves/field_move_names.asm"
 
 PokemonMenuEntries:
 	db   "查看能力"
-	next "调换"
+	next "替换排序"
 	next "取消@"
 
 GetMonFieldMoves:
