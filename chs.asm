@@ -31,6 +31,11 @@ PlaceDexText::
 
 INCLUDE "data/pokemon/dex_text.asm"
 
+SECTION "Link Overseas", ROMX
+
+INCLUDE "engine/link/link_overseas.asm"
+
+
 ; The last byte of bank $7F: the ROM is 2 MB (128 banks), the most an MBC3 maps.
 SECTION "ROM Size", ROMX[$7FFF], BANK[$7F]
 	db $ff

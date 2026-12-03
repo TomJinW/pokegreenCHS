@@ -109,6 +109,11 @@ CableClub_DoBattleOrTradeAgain:
 .finishedPatchingPlayerData
 	ld a, SERIAL_PATCH_LIST_PART_TERMINATOR
 	ld [de], a ; end of part 2
+	ld a, [wCHSOptions] ; CHS: a European/American game's party data layout
+	bit CHS_OPT_LINK_OVERSEAS, a
+	jr z, .notOverseas
+	callfar LinkOverseas_PrepSendParty
+.notOverseas
 IF DEF(_REV0)
 	xor a
 ENDC
@@ -152,6 +157,13 @@ ENDC
 	ld hl, wSerialPlayerDataBlock
 	ld de, wSerialEnemyDataBlock
 	ld bc, SERIAL_PREAMBLE_LENGTH + NAME_LENGTH + 1 + PARTY_LENGTH + 1 + (PARTYMON_STRUCT_LENGTH + NAME_LENGTH * 2) * PARTY_LENGTH + 3
+	ld a, [wCHSOptions] ; CHS: a European/American game's data, in wOverworldMap
+	bit CHS_OPT_LINK_OVERSEAS, a
+	jr z, .gotPartyDataBlocks
+	ld hl, wOverworldMap
+	ld de, wOverworldMap + LINK_OVERSEAS_RECEIVE_OFFSET
+	ld bc, LINK_OVERSEAS_PARTY_DATA_LENGTH
+.gotPartyDataBlocks
 	vc_hook Wireless_ExchangeBytes_party_structs
 	call Serial_ExchangeBytes
 	ld a, SERIAL_NO_DATA_BYTE
@@ -189,6 +201,11 @@ ENDC
 	dec c
 	jr nz, .copyRandomNumberListLoop
 .skipCopyingRandomNumberList
+	ld a, [wCHSOptions] ; CHS: a European/American game's data becomes ours
+	bit CHS_OPT_LINK_OVERSEAS, a
+	jr z, .notOverseasData
+	callfar LinkOverseas_ConvertReceivedParty
+.notOverseasData
 	ld hl, wSerialEnemyDataBlock + 3
 .findStartOfEnemyNameLoop
 	ld a, [hli]

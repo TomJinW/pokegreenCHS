@@ -42,6 +42,7 @@ DEF DFS_MASK_DOUBLE EQU %00111111
 ; wCHSOptions bits (saved with the game, 0 in Japanese saves)
 	const_def
 	const CHS_OPT_MON_NAMES_JP ; 0: Pokémon names in Japanese (GetMonName tokens of $Ch)
+	const CHS_OPT_LINK_OVERSEAS ; 1: the Trade Center's other game is European/American (LinkMenu)
 
 ; wDFSFontSytle
 	const_def

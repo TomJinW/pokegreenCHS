@@ -268,6 +268,7 @@ LinkMenu:
 	ld a, TRADE_CENTER
 .next
 	ld [wCableClubDestinationMap], a
+	call AskLinkOverseas ; CHS
 	ld hl, PleaseWaitText
 	call PrintText
 	ld c, 50
@@ -298,6 +299,34 @@ LinkMenu:
 	res BIT_LINK_CONNECTED, [hl]
 	vc_hook Wireless_net_end
 	ret
+
+AskLinkOverseas:
+; CHS: for the Trade Center, whether the other game is European/American
+; (engine/link/link_overseas.asm; link battles with one are not supported);
+; a = the destination map
+	ld hl, wCHSOptions
+	res CHS_OPT_LINK_OVERSEAS, [hl]
+	cp TRADE_CENTER
+	ret nz
+	ld hl, LinkOverseasQuestionText
+	call PrintText
+	call SaveScreenTilesToBuffer1
+	ld a, NO_YES_MENU
+	ld [wTwoOptionMenuID], a
+	hlcoord 14, 7
+	lb bc, 8, 15
+	call DisplayYesNoChoice
+	ld a, [wCurrentMenuItem]
+	and a ; NO_YES_MENU: 0 is No
+	ret z
+	ld hl, wCHSOptions
+	set CHS_OPT_LINK_OVERSEAS, [hl]
+	ret
+
+LinkOverseasQuestionText:
+	text "对方的游戏"
+	line "是欧美版吗？"
+	done
 
 WhereWouldYouLikeText:
 	text_far _WhereWouldYouLikeText

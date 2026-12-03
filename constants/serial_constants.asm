@@ -15,6 +15,12 @@ DEF SERIAL_NO_DATA_BYTE  EQU $FE
 DEF SERIAL_PATCH_LIST_PART_TERMINATOR EQU $FF
 
 DEF SERIAL_PREAMBLE_LENGTH    EQU 6
+
+; CHS: trades with a European/American game (engine/link/link_overseas.asm):
+; its party data block (11-byte names), built at wOverworldMap and received
+; at wOverworldMap + LINK_OVERSEAS_RECEIVE_OFFSET
+DEF LINK_OVERSEAS_PARTY_DATA_LENGTH EQU 6 + 11 + 1 + 6 + 1 + ($2c + 11 * 2) * 6 + 3 ; 424
+DEF LINK_OVERSEAS_RECEIVE_OFFSET EQU $200
 DEF SERIAL_RN_PREAMBLE_LENGTH EQU 7
 DEF SERIAL_RNS_LENGTH         EQU 10
 
