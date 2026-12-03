@@ -100,6 +100,16 @@ DisplayTitleScreen:
 	dec b
 	jr nz, .tileScreenCopyrightTilesLoop
 
+; CHS: the version's hanzi (7x7, after the version graphics) in the bottom
+; right corner, in the copyright's black, shown with the copyright
+IF DEF(_RED)
+	ld a, $6A ; 红
+ENDC
+IF DEF(_GREEN)
+	ld a, $6B ; 绿
+ENDC
+	ldcoord_a 19, 17
+
 	call SaveScreenTilesToBuffer2
 	call PrintGameVersionOnTitleScreen
 	call SaveScreenTilesToBuffer1
@@ -347,17 +357,7 @@ IF DEF(_GREEN)
 	hlcoord 6, 8
 ENDC
 	ld de, VersionOnTitleScreenText
-	call PlaceString
-; CHS: the version's hanzi (7x7, after the version graphics) in the bottom
-; right corner, in the copyright's black
-IF DEF(_RED)
-	ld a, $6A ; 红
-ENDC
-IF DEF(_GREEN)
-	ld a, $6B ; 绿
-ENDC
-	ldcoord_a 19, 17
-	ret
+	jp PlaceString
 
 ; these point to special tiles specifically loaded for that purpose and are not usual text
 VersionOnTitleScreenText:
