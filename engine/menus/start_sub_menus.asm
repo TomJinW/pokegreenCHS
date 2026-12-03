@@ -1,10 +1,17 @@
+; CHS: the screen restored from buffer 2 shows the start menu in DFS cache
+; tiles, which the closed screen has overwritten; redraw the menu while the
+; screen is still white, then show it
+RedrawStartMenuAndLoadGBPal:
+	farcall DrawStartMenu
+	farcall PrintSafariZoneSteps
+	call Delay3 ; let the queued glyph tiles reach VRAM
+	jp LoadGBPal
+
 StartMenu_Pokedex::
 	predef ShowPokedexMenu
 	call LoadScreenTilesFromBuffer2
-	call Delay3
-	call LoadGBPal
-	call UpdateSprites
-	jp RedisplayStartMenu
+	call RedrawStartMenuAndLoadGBPal ; CHS (was Delay3, LoadGBPal)
+	jp RedisplayStartMenu_DoNotDrawStartMenu
 
 StartMenu_Pokemon::
 	ld a, [wPartyCount]
@@ -26,8 +33,8 @@ StartMenu_Pokemon::
 .exitMenu
 	call GBPalWhiteOutWithDelay3
 	call RestoreScreenTilesAndReloadTilePatterns
-	call LoadGBPal
-	jp RedisplayStartMenu
+	call RedrawStartMenuAndLoadGBPal ; CHS (was LoadGBPal)
+	jp RedisplayStartMenu_DoNotDrawStartMenu
 .chosePokemon
 	call SaveScreenTilesToBuffer1
 	ld a, FIELD_MOVE_MON_MENU
@@ -480,10 +487,10 @@ StartMenu_TrainerInfo::
 	call LoadScreenTilesFromBuffer2
 	call RunDefaultPaletteCommand
 	call ReloadMapData
-	call LoadGBPal
+	call RedrawStartMenuAndLoadGBPal ; CHS (was LoadGBPal)
 	pop af
 	ldh [hTileAnimations], a
-	jp RedisplayStartMenu
+	jp RedisplayStartMenu_DoNotDrawStartMenu
 
 ; loads tile patterns and draws everything except for gym leader faces / badges
 DrawTrainerInfo:

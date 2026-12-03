@@ -10,6 +10,7 @@ DisplayStartMenu::
 RedisplayStartMenu::
 	farcall DrawStartMenu
 	farcall PrintSafariZoneSteps ; print Safari Zone info, if in Safari Zone
+RedisplayStartMenu_DoNotDrawStartMenu:: ; CHS: for exits that draw the menu before restoring the palette
 	call UpdateSprites
 .loop
 	call HandleMenuInput
