@@ -120,18 +120,18 @@ TryingToLearn:
 	push hl
 	ld hl, WhichMoveToForgetText
 	call PrintText
-	hlcoord 10, 8
+	hlcoord 9, 8 ; CHS: one tile wider to the left for 5-hanzi names (was 10, 8)
 	ld b, 8
-	ld c, 8
+	ld c, 9 ; CHS (was 8)
 	call TextBoxBorder
-	hlcoord 12, 10
+	hlcoord 11, 10 ; CHS (was 12, 10)
 	ld d, h ; CHS: PlaceMovesString places each name (de = where)
 	ld e, l
 	callfar PlaceMovesString
 	ld hl, wTopMenuItemY
 	ld a, 10
 	ld [hli], a ; wTopMenuItemY
-	ld a, 11
+	ld a, 10 ; CHS (was 11)
 	ld [hli], a ; wTopMenuItemX
 	xor a
 	ld [hli], a ; wCurrentMenuItem

@@ -2514,14 +2514,14 @@ MoveSelectionMenu:
 	callfar FormatMovesString
 	hlcoord 0, 8
 	ld b, 8
-	ld c, 8
+	ld c, 9 ; CHS: one tile wider for 5-hanzi names (was 8)
 	ld a, [wMoveMenuType]
 	cp $2
 	jr nz, .drawbox
 ; box coords for regular or mimic menu
-	hlcoord 10, 8
+	hlcoord 9, 8 ; CHS: one tile wider to the left (was 10, 8)
 	ld b, 8
-	ld c, 8
+	ld c, 9 ; CHS (was 8)
 .drawbox
 	call TextBoxBorder
 	hlcoord 2, 10
@@ -2529,7 +2529,7 @@ MoveSelectionMenu:
 	cp $2
 	jr nz, .writemoves
 ; text coords for regular or mimic menu
-	hlcoord 12, 10
+	hlcoord 11, 10 ; CHS (was 12, 10)
 .writemoves
 	ld d, h ; CHS: PlaceMovesString places each name (de = where)
 	ld e, l
@@ -2538,7 +2538,7 @@ MoveSelectionMenu:
 	ld a, [wMoveMenuType]
 	cp $2
 	jr nz, .menuset
-	ld b, $b
+	ld b, $a ; CHS (was $b)
 
 .menuset
 	ld hl, wTopMenuItemY
@@ -2844,9 +2844,9 @@ SwapMovesInMenu:
 PrintMenuItem:
 	xor a
 	ldh [hAutoBGTransferEnabled], a
-	hlcoord 9, 12
+	hlcoord 10, 12 ; CHS: right of the wider move box (pokeredCHS; was 9, 12)
 	ld b, 4
-	ld c, 9
+	ld c, 8 ; CHS (was 9)
 	call TextBoxBorder
 	ld a, [wPlayerDisabledMove]
 	and a
@@ -2857,7 +2857,7 @@ PrintMenuItem:
 	ld a, [wCurrentMenuItem]
 	cp b
 	jr nz, .notDisabled
-	hlcoord 10, 15
+	hlcoord 11, 15 ; CHS (was 10, 15)
 	ld de, DisabledText
 	call PlaceString
 	jr .moveDisabled
@@ -2889,7 +2889,7 @@ PrintMenuItem:
 	and PP_MASK
 	ld [wBattleMenuCurrentPP], a
 ; print TYPE/<type> and <curPP>/<maxPP>
-	hlcoord 10, 15
+	hlcoord 11, 15 ; CHS (was 10, 15)
 	ld de, TypeText
 	call PlaceString
 	hlcoord 16, 13
