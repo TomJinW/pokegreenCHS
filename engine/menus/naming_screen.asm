@@ -109,10 +109,13 @@ RedrawHUDNamesAfterNaming:
 
 ; CHS: the naming screen keeps tiles $80-$ff for the kana (the keyboard and the
 ; entry write them directly). The Chinese prompt goes to tiles $00 up
-; (DFSStaticizeNamingPrompt), the front pic's tiles, which are free in battle
-; after a catch; outside battles they are the map's, which are loaded again
+; (DFSStaticizeNamingPrompt, $00-$1b) and a name token in the entry to tiles
+; $1c-$2b, the front pic's tiles ($00-$30), which are free in battle after a
+; catch; outside battles they are the map's, which are loaded again
 ; afterwards (hDFSPartyStaticTiles)
-DEF NAMINGSCREEN_KANA_LABELS EQU $2c ; after the prompt's tiles
+DEF NAMINGSCREEN_ENTRY_TILES EQU $1c ; a name token in the entry (NamingScreen_OriginalName)
+DEF NAMINGSCREEN_KANA_LABELS EQU $2c ; 平 假 名 片 原, the last one $30
+DEF NAMINGSCREEN_ORIGINAL_X EQU 7 ; the cursor column of 原名 on the bottom row
 
 DisplayNamingScreen:
 	push hl
@@ -124,7 +127,6 @@ DisplayNamingScreen:
 	ld b, SET_PAL_GENERIC
 	call RunPaletteCommand
 	call LoadHpBarAndStatusTilePatterns
-	call LoadEDTile
 	farcall LoadMonPartySpriteGfx
 	hlcoord 0, 4
 	ld b, 11
@@ -133,9 +135,10 @@ DisplayNamingScreen:
 	call PrintNamingText
 	callfar DFSStaticizeNamingPrompt ; CHS: the prompt leaves the DFS cache for tiles $00 up
 	call LoadFontTilePatterns ; CHS: $80-$ff are the kana again, as the keyboard writes them directly
-	ld de, NamingScreenKanaLabels ; CHS: 平 假 名 片 (pokegoldjpn)
+	call LoadEDTile ; CHS: after the font, whose tile $f0 is ₽ (was before it)
+	ld de, NamingScreenKanaLabels ; CHS: 平 假 名 片 原 (pokegoldjpn)
 	ld hl, vChars2 tile NAMINGSCREEN_KANA_LABELS
-	lb bc, BANK(NamingScreenKanaLabels), 4
+	lb bc, BANK(NamingScreenKanaLabels), 5
 	call CopyVideoDataDouble
 	ld a, 3
 	ld [wTopMenuItemY], a
@@ -260,6 +263,8 @@ DisplayNamingScreen:
 	ld a, [wTopMenuItemX]
 	cp $1 ; case switch column
 	jr z, .pressedA_changedCase
+	cp NAMINGSCREEN_ORIGINAL_X ; CHS: 原名
+	jp z, NamingScreen_OriginalName
 .didNotPressCaseSwitch
 	ld hl, wMenuCursorLocation
 	ld a, [hli]
@@ -298,6 +303,9 @@ DisplayNamingScreen:
 	ld a, [wNamingScreenNameLength]
 	and a
 	ret z
+	ld a, [wStringBuffer]
+	cp MON_NAME_TOKEN ; CHS: a name token goes as a whole
+	jp z, NamingScreen_ClearTokenEntry
 	call CalcStringLength
 	dec hl
 	ld [hl], '@'
@@ -305,7 +313,7 @@ DisplayNamingScreen:
 .pressedRight
 	ld a, [wCurrentMenuItem]
 	cp $7
-	ret z ; can't scroll right on bottom row
+	jr z, .bottomRowLeftRight ; CHS (was ret z: can't scroll right on bottom row)
 	ld a, [wTopMenuItemX]
 	cp $11 ; max
 	jp z, .wrapToFirstColumn
@@ -318,7 +326,7 @@ DisplayNamingScreen:
 .pressedLeft
 	ld a, [wCurrentMenuItem]
 	cp $7
-	ret z ; can't scroll right on bottom row
+	jr z, .bottomRowLeftRight ; CHS (was ret z: can't scroll left on bottom row)
 	ld a, [wTopMenuItemX]
 	dec a
 	jp z, .wrapToLastColumn
@@ -326,6 +334,14 @@ DisplayNamingScreen:
 	jr .done
 .wrapToLastColumn
 	ld a, $11 ; max
+	jr .done
+.bottomRowLeftRight
+; CHS: on the bottom row, nicknames have 原名 beside the case switch
+	ld a, [wNamingScreenType]
+	cp NAME_MON_SCREEN
+	ret nz
+	ld a, [wTopMenuItemX]
+	xor 1 ^ NAMINGSCREEN_ORIGINAL_X
 	jr .done
 .pressedUp
 	ld a, [wCurrentMenuItem]
@@ -404,6 +420,14 @@ PrintAlphabet:
 	ld [hli], a
 	inc a ; 名
 	ld [hl], a
+	ld a, [wNamingScreenType]
+	cp NAME_MON_SCREEN
+	jr nz, .noOriginalName
+	hlcoord NAMINGSCREEN_ORIGINAL_X + 1, 17 ; CHS: 原名
+	ld [hl], NAMINGSCREEN_KANA_LABELS + 4 ; 原
+	inc hl
+	ld [hl], NAMINGSCREEN_KANA_LABELS + 2 ; 名
+.noOriginalName
 	ld a, $1
 	ldh [hAutoBGTransferEnabled], a
 	jp Delay3
@@ -417,6 +441,9 @@ PrintNicknameAndUnderscores:
 	call CalcStringLength
 	ld a, c
 	ld [wNamingScreenNameLength], a
+	ld a, [wStringBuffer]
+	cp MON_NAME_TOKEN ; CHS: drawn once (NamingScreen_OriginalName): the DFS
+	jr z, .full       ; cache holds the keyboard's kana
 	hlcoord 13, 1
 	lb bc, 2, 5
 	call ClearScreenArea
@@ -435,18 +462,55 @@ PrintNicknameAndUnderscores:
 	jr nz, .placeRaisedUnderscore ; jump if empty spaces remain
 	; when all spaces are filled, force the cursor onto the ED tile,
 	; and keep the last underscore raised
+	call .full
+	ld a, NAME_LENGTH - 2
+	jr .placeRaisedUnderscore
+.full
 	call EraseMenuCursor
 	ld a, $11 ; "ED" x coord
 	ld [wTopMenuItemX], a
 	ld a, $6 ; "ED" y coord
 	ld [wCurrentMenuItem], a
-	ld a, NAME_LENGTH - 2
+	ret
 .placeRaisedUnderscore
 	hlcoord 13, 3
 	add l
 	ld l, a
 	ld [hl], $77 ; raised underscore tile id
 	ret
+
+NamingScreen_OriginalName:
+; CHS: 原名: the entry becomes the Pokémon's own name as a nickname
+; (GetMonNameForNickname: a name token, or the Japanese name with
+; CHS_OPT_MON_NAMES_JP, which is typed kana like any other entry)
+	call NamingScreen_ClearTokenEntry
+	ld a, [wCurPartySpecies]
+	ld [wNamedObjectIndex], a
+	call GetMonNameForNickname
+	ld hl, wNameBuffer
+	ld de, wStringBuffer
+	ld bc, NAME_LENGTH
+	call CopyData
+	ld a, [wStringBuffer]
+	cp MON_NAME_TOKEN
+	ret nz
+; a token shows Chinese, up to 5 hanzi (8 tiles): below the prompt's lines, over
+; the underscores, then moved out of the DFS cache, which gets the kana back
+	hlcoord 12, 3
+	ld de, wStringBuffer
+	call PlaceString
+	callfar DFSStaticizeNamingEntry
+	call LoadFontTilePatterns
+	jp LoadEDTile ; the font's tile $f0 is ₽
+
+NamingScreen_ClearTokenEntry:
+; CHS: an empty entry (a token is deleted as a whole); the next input loop
+; draws the underscores again
+	ld a, '@'
+	ld [wStringBuffer], a
+	hlcoord 12, 1
+	lb bc, 3, 8
+	jp ClearScreenArea
 
 DakutensAndHandakutens:
 	push de

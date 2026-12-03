@@ -225,11 +225,11 @@ DFSStaticizeLearnText::
 
 DFSStaticizeNamingPrompt::
 ; The naming screen (DisplayNamingScreen): the prompt (rows 0-3, columns 1-12)
-; goes to tiles $00-$2b, so that the DFS cache can hold the kana again. Outside
+; goes to tiles $00-$1b, so that the DFS cache can hold the kana again. Outside
 ; battles these are map tiles (the water and flower animations among them):
 ; hDFSPartyStaticTiles stops the animations and has them loaded again.
 	xor a
-	ld e, $2b
+	ld e, $1b ; then the entry's (DFSStaticizeNamingEntry) and the labels'
 	hlcoord 1, 0
 	lb bc, 4, 12
 	call DFSStaticize
@@ -239,3 +239,12 @@ DFSStaticizeNamingPrompt::
 	inc a
 	ldh [hDFSPartyStaticTiles], a
 	ret
+
+DFSStaticizeNamingEntry::
+; The naming screen's entry when it is a name token (NamingScreen_OriginalName):
+; rows 2-3, columns 12-19, to tiles $1c-$2b.
+	ld a, $1c
+	ld e, $2b
+	hlcoord 12, 2
+	lb bc, 2, 8
+	jp DFSStaticize
