@@ -1152,6 +1152,12 @@ ENDC
 	call GBPalWhiteOut
 	call LoadHudTilePatterns
 	call LoadScreenTilesFromBuffer1
+; CHS: the party menu's text took the DFS cache entries of the enemy's name
+; (pokeredCHS); not when it fainted too (its HUD is gone)
+	ld hl, wEnemyMonHP
+	ld a, [hli]
+	or [hl]
+	call nz, RedrawEnemyHUDName
 	call RunDefaultPaletteCommand
 	call GBPalNormal
 	call SendOutMon
@@ -2409,6 +2415,7 @@ PartyMenuOrRockOrRun:
 	call GBPalWhiteOut
 	call LoadHudTilePatterns
 	call LoadScreenTilesFromBuffer2
+	call RedrawHUDNamesAfterPartyMenu
 	call RunDefaultPaletteCommand
 	call GBPalNormal
 	jp DisplayBattleMenu
@@ -2505,6 +2512,7 @@ ENDC
 	call ClearSprites
 	call LoadHudTilePatterns
 	call LoadScreenTilesFromBuffer1
+	call RedrawHUDNamesAfterPartyMenu
 	call RunDefaultPaletteCommand
 	call GBPalNormal
 ; fall through to SwitchPlayerMon
@@ -2531,6 +2539,12 @@ SwitchPlayerMon:
 	ld [wCurrentMenuItem], a
 	and a
 	ret
+
+RedrawHUDNamesAfterPartyMenu:
+; CHS: the party menu's (and the status screen's) text took the DFS cache
+; entries of both names (pokeredCHS redraws both HUDs before RetreatMon)
+	call RedrawPlayerHUDName
+	jp RedrawEnemyHUDName
 
 AlreadyOutText:
 	text_far _AlreadyOutText
@@ -7041,11 +7055,18 @@ ReloadBattleMonPics:
 	and a
 	ld hl, AnimationMinimizeMon
 	jr nz, .playerAnimation
+; the species out (transformed or not), not wBattleMonSpecies2: the party
+; menu put the species of the mon chosen in it there (HandlePartyMenuInput)
 	ld a, [wBattleMonSpecies2]
+	push af
+	ld a, [wBattleMonSpecies]
+	ld [wBattleMonSpecies2], a
 	ld [wCurPartySpecies], a
 	ld [wCurSpecies], a
 	call GetMonHeader
 	call LoadMonBackPic
+	pop af
+	ld [wBattleMonSpecies2], a
 	jr .enemy
 .playerAnimation
 	ld b, BANK(AnimationSubstitute) ; BANK(AnimationMinimizeMon)
