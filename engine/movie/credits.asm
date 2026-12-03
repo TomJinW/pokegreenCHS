@@ -4,6 +4,7 @@ HallOfFamePC:
 	ld c, 100
 	call DelayFrames
 	call DisableLCD
+	call LoadFontTilePatterns ; CHS: the Hall of Fame's text put hanzi in the DFS tiles (pokeredCHS)
 	ld hl, vFont
 	ld bc, ($80 tiles) / 2
 	call ShiftFontColorIndex
