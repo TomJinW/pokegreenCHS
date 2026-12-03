@@ -123,7 +123,7 @@ StatusScreen:
 	hlcoord 19, 9
 	lb bc, 8, 6
 	call DrawLineBox ; Draws the box around types, ID No. and OT
-	hlcoord 10, 10
+	hlcoord 9, 10 ; CHS: one tile left (was 10, 10)
 	ld de, TypesIDNoOTText
 	call PlaceString
 	hlcoord 11, 3
@@ -143,7 +143,7 @@ StatusScreen:
 	hlcoord 10, 6
 	ld de, StatusText
 	call PlaceString
-	hlcoord 16, 1
+	hlcoord 16, 2 ; CHS: below the name, which takes up to 8 tiles (was 16, 1)
 	call PrintLevel
 	ld a, [wMonHIndex]
 	ld [wPokedexNum], a
@@ -153,7 +153,7 @@ StatusScreen:
 	ld de, wPokedexNum
 	lb bc, LEADING_ZEROES | 1, 3
 	call PrintNumber ; Pokémon no.
-	hlcoord 15, 10
+	hlcoord 14, 10 ; CHS (was 15, 10)
 	predef PrintMonType
 	ld hl, NamePointers2
 	call .GetStringPointer
@@ -165,9 +165,9 @@ StatusScreen:
 	call .GetStringPointer
 	ld d, h
 	ld e, l
-	hlcoord 14, 16
+	hlcoord 13, 16 ; CHS (was 14, 16)
 	call PlaceString ; OT
-	hlcoord 14, 14
+	hlcoord 13, 14 ; CHS (was 14, 14)
 	ld de, wLoadedMonOTID
 	lb bc, LEADING_ZEROES | 2, 5
 	call PrintNumber ; ID Number
@@ -251,10 +251,10 @@ PrintStatsBox:
 	jr nz, .LevelUpStatsBox ; battle or Rare Candy
 	hlcoord 0, 8
 	ld b, 8
-	ld c, 8
+	ld c, 7 ; CHS: one tile narrower (was 8)
 	call TextBoxBorder
 	hlcoord 1, 10
-	ld bc, 5 ; 5 columns right
+	ld bc, 4 ; 4 columns right ; CHS (was 5)
 	jr .PrintStats
 .LevelUpStatsBox
 	hlcoord 9, 2
@@ -400,15 +400,15 @@ StatusScreen2:
 	inc a
 	ld [wLoadedMonLevel], a ; Increase temporarily if not 100
 .Level100
-	hlcoord 14, 5
-	ld [hl], '゛'
-	hlcoord 14, 6
-	ld [hl], 'て'
-	inc hl
-	inc hl
+	hlcoord 14, 6 ; CHS: "到" (was the kana で: ゛ at 14, 5 over て)
+	ld de, StatusScreenToText
+	call PlaceString
+	hlcoord 16, 6
 	call PrintLevel
 	pop af
 	ld [wLoadedMonLevel], a
+	hlcoord 16, 2 ; CHS: the level again, below the name (the area was cleared)
+	call PrintLevel
 	ld de, wLoadedMonExp
 	hlcoord 12, 4
 	lb bc, 3, 7
@@ -470,8 +470,11 @@ StatusScreenExpText:
 	db   "经验值／"
 	next "还有@"
 
+StatusScreenToText:
+	db "到@" ; CHS
+
 StatusScreen_ClearName:
-	ld bc, NAME_LENGTH - 1
+	ld bc, 8 ; CHS: 5 hanzi take 8 tiles (was NAME_LENGTH - 1)
 	ld a, '　'
 	jp FillMemory
 

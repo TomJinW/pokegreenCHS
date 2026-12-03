@@ -451,7 +451,7 @@ PrintListMenuEntries::
 	ld [wLoadedMonLevel], a
 .skipCopyingLevel
 	pop hl
-	ld bc, 6 ; 6 columns right
+	ld bc, 9 ; 9 columns right ; CHS: after 5 hanzi (8 tiles) (was 6)
 	add hl, bc
 	call PrintLevel
 	pop af
