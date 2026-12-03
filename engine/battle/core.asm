@@ -2413,6 +2413,10 @@ PartyMenuOrRockOrRun:
 	call GBPalNormal
 	jp DisplayBattleMenu
 .partyMonDeselected
+	hlcoord 11, 10 ; CHS: the box's top row, one row up for two-row hanzi (pokeredCHS)
+	ld bc, 9
+	ld a, '　'
+	call FillMemory
 	hlcoord 11, 11
 	ld bc, 6 * SCREEN_WIDTH + 9
 	ld a, '　'
