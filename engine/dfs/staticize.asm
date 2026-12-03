@@ -12,6 +12,9 @@
 ;   (LoadHpBarAndStatusTilePatterns), so they are not restored (pokeredCHS)
 ; - the player's PC menu beside the item lists: the text box tiles $60-$78;
 ;   ExitPlayerPC reloads them (LoadTextBoxTilePatterns)
+; - the TM/HM party menu's other learnability result ("能学习！" or "不能学",
+;   whichever differs from the first mon's): tiles $60-$6c ($6e is :L); the
+;   next party menu loads the HP bar tiles again (PartyMenuInit)
 ; - the party menu: tiles $00-$5f (the map tileset, or in battle the two
 ;   pics); hDFSPartyStaticTiles makes RestoreScreenTilesAndReloadTilePatterns
 ;   or LoadHudTilePatterns reload them The save prompt needs no
@@ -207,4 +210,15 @@ DFSStaticizePlayerPCMenu::
 	call DFSStaticize
 	hlcoord 4, 1
 	lb bc, 1, 6
+	jp DFSStaticize
+
+DFSStaticizeLearnText::
+; The TM/HM party menu (RedrawPartyMenu_): de = the learnability text's start
+; (its lower row). Every line with this result has the same glyphs, so each
+; one is moved to the same tiles.
+	ld hl, -SCREEN_WIDTH
+	add hl, de
+	ld a, DFS_STATIC_FIRST
+	ld e, $6c
+	lb bc, 2, 6
 	jp DFSStaticize

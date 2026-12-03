@@ -112,7 +112,19 @@ RedrawPartyMenu_::
 	push hl
 	ld bc, 11 ; 11 columns to the right ; CHS: after the level (was 9)
 	add hl, bc
+	push hl
 	call PlaceString
+	pop de
+; CHS (pokeredCHS's learn mark): the forget-move box (LearnMove) covers the
+; lower lines, so a result that is only there would lose its DFS cache entries
+; to the move names. The first mon's line stays visible: a line that starts
+; with another tile than it is the other result, which leaves the cache.
+	ld a, [de]
+	ld hl, wTileMap + SCREEN_WIDTH + 14 ; the first mon's result
+	cp [hl]
+	jr z, .sameAsFirstResult
+	callfar DFSStaticizeLearnText
+.sameAsFirstResult
 	pop hl
 .printLevel
 	ld bc, 7 ; 7 columns to the right ; CHS: after a 5-hanzi name (was 5)
