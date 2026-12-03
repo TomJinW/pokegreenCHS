@@ -552,13 +552,13 @@ DrawTrainerInfo:
 	call TrainerInfo_DrawVerticalLine
 	hlcoord 19, 10
 	call TrainerInfo_DrawVerticalLine
-	hlcoord 6, 9
+	hlcoord 5, 9 ; CHS: "●宝可梦徽章●" (pokeredCHS; was 6, 9)
 	ld de, TrainerInfo_BadgesText
 	call PlaceString
 	hlcoord 2, 2
 	ld de, TrainerInfo_NameMoneyTimeText
 	call PlaceString
-	hlcoord 6, 2
+	hlcoord 8, 2 ; CHS: after "主人公／" (pokeredCHS; was 6, 2)
 	ld de, wPlayerName
 	call PlaceString
 	hlcoord 8, 4
@@ -580,13 +580,13 @@ TrainerInfo_FarCopyData:
 	jp FarCopyData2
 
 TrainerInfo_NameMoneyTimeText:
-	db   "名字／"
+	db   "主人公／" ; CHS (pokeredCHS)
 	next "零花钱／"
 	next "游戏时间／@"
 
 ; $76 is a circle tile
-TrainerInfo_BadgesText:
-	db $76, $70, $71, $72, $73, $74, $75, $76, "@" ; small font °ポケモン　バッヅ°
+TrainerInfo_BadgesText: ; CHS: in hanzi between the circle tiles (pokeredCHS; was the small-font tiles $70-$75)
+	db "ぁ宝可梦徽章ぁ@" ; ぁ is tile $76, the circle
 
 ; draws a text box on the trainer info screen
 ; height is always 6
