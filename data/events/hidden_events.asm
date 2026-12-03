@@ -152,7 +152,7 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for VIRIDIAN_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
@@ -184,13 +184,13 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for PEWTER_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
 
 	hidden_events_for CERULEAN_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
@@ -204,13 +204,13 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for LAVENDER_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
 
 	hidden_events_for VERMILION_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_UP
 	db -1 ; end
@@ -242,7 +242,7 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for CELADON_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
@@ -310,7 +310,7 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for FUCHSIA_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_UP
 	db -1 ; end
@@ -332,7 +332,7 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for CINNABAR_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_UP
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
@@ -342,13 +342,13 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for MT_MOON_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
 
 	hidden_events_for ROCK_TUNNEL_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_LEFT
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
@@ -405,7 +405,7 @@ DEF ANY_FACING EQU $d0
 	db -1 ; end
 
 	hidden_events_for SAFFRON_POKECENTER
-	hidden_event  5,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
+	hidden_event 10,  2, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	hidden_event  0,  4, PrintBenchGuyText, SPRITE_FACING_UP
 	hidden_event 13,  3, OpenPokemonCenterPC, SPRITE_FACING_UP
 	db -1 ; end
