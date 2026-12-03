@@ -466,6 +466,7 @@ DisplayOptionMenu:
 	hlcoord 2, 16
 	ld de, OptionMenuCancelText
 	call PlaceString
+	call PlaceMonNamesOptionText ; CHS
 	xor a
 	ld [wCurrentMenuItem], a
 	ld [wLastMenuItem], a
@@ -519,7 +520,7 @@ DisplayOptionMenu:
 	cp 13 ; cursor in Battle Style section?
 	jr z, .cursorInBattleStyle
 	cp 16 ; cursor on Cancel?
-	jr z, .loop
+	jr z, .cursorOnCancel ; CHS (was jr z, .loop)
 ; cursor in Text Speed
 	bit B_PAD_LEFT, b
 	jp nz, .pressedLeftInTextSpeed
@@ -584,6 +585,16 @@ DisplayOptionMenu:
 	xor 1 ^ 10 ; toggle between 1 and 10
 	ld [wOptionsBattleStyleCursorX], a
 	jp .eraseOldMenuCursor
+.cursorOnCancel
+; CHS: left/right beside Cancel switch the Pokémon names between Chinese and
+; the original Japanese (pokeredCHS's 宝可梦名称 English/Chinese switch, as
+; pokegoldjpn's MON_NAMES_JP)
+	ld hl, wCHSOptions
+	ld a, [hl]
+	xor 1 << CHS_OPT_MON_NAMES_JP
+	ld [hl], a
+	call PlaceMonNamesOptionText
+	jp .loop
 
 TextSpeedOptionText:
 	db   "语速"
@@ -599,6 +610,26 @@ BattleStyleOptionText:
 
 OptionMenuCancelText:
 	db "结束@"
+
+PlaceMonNamesOptionText:
+; CHS: "◀▶宝可梦名称：中文" or "…原文" beside Cancel (pokeredCHS)
+	hlcoord 6, 15
+	lb bc, 2, 14
+	call ClearScreenArea
+	ld de, MonNamesChineseText
+	ld a, [wCHSOptions]
+	bit CHS_OPT_MON_NAMES_JP, a
+	jr z, .place
+	ld de, MonNamesJapaneseText
+.place
+	hlcoord 6, 16
+	jp PlaceString
+
+; $21, $c4: CHS8's ◀ (charmap CHS8 would also make the hanzi 8x8)
+MonNamesChineseText:
+	db $21, $c4, "▶宝可梦名称：中文@"
+MonNamesJapaneseText:
+	db $21, $c4, "▶宝可梦名称：原文@"
 
 ; sets the options variable according to the current placement of the menu cursors in the options menu
 SetOptionsFromCursorPositions:

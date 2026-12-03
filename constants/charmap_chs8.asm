@@ -79,7 +79,6 @@ NEWCHARMAP CHS8, main
 	charmap "ぁ", $21, $c1
 	charmap "ぃ", $21, $c2
 	charmap "ぉ", $21, $c3
-	charmap "ö", $21, $c4
 	charmap "ü", $21, $c5
 	charmap "宝", $21, $c6
 	charmap "可", $21, $c7
@@ -139,3 +138,4 @@ NEWCHARMAP CHS8, main
 	charmap "币", $21, $dd ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
 	charmap "盒", $21, $de ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
 	charmap "子", $21, $e4 ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
+	charmap "◀", $21, $c4 ; CHS: pokeredCHS glyph (ai_misc/font8_redchs.py)
