@@ -450,7 +450,10 @@ FishingAnim:
 	ld hl, wMovementFlags
 	res BIT_LEDGE_OR_FISHING, [hl]
 	call LoadPlayerSpriteGraphics
-	call LoadFontTilePatterns
+; CHS: no LoadFontTilePatterns (pokeredCHS): it would put kana over the DFS
+; tiles of the text still shown, through the battle transition after a bite.
+; The battle (SlidePlayerAndEnemySilhouettesOnScreen) and the next text
+; (DisplayTextIDInit) load the font again.
 	ret
 
 .ShakePlayerSprite
