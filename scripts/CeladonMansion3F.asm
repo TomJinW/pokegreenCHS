@@ -49,7 +49,7 @@ CeladonMansion3FGameDesignerText:
 	line "看来你已经把#图鉴"
 	cont "全部集齐了啊！"
 	cont "祝贺你啊！"
-	cont "<⋯><⋯>@"
+	cont "…………@" ; CHS: the two-byte ellipsis (was <⋯><⋯>, the one-byte ⋯ tile)
 	text_promptbutton
 	text_asm
 	callfar DisplayDiploma
