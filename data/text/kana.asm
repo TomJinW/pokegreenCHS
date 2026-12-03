@@ -5,7 +5,7 @@ HiraganaCharacters:
 	db "えけせてねへめわれ"
 	db "おこそとのほもんろ"
 	db "ゃゅょっ゛゜ー　<ED>"
-	db "カナ@"
+	db "@" ; CHS: 片假名 placed by PrintAlphabet (was カナ)
 
 KatakanaCharacters:
 	db "アカサタナハマヤラ"
@@ -14,7 +14,4 @@ KatakanaCharacters:
 	db "エケセテネヘメワレ"
 	db "オコソトノホモンロ"
 	db "ャュョッ゛゜ー　<ED>"
-	db "かな@"
-
-KanaInputText:
-	db "にゅうりょく@"
+	db "@" ; CHS: 平假名 placed by PrintAlphabet (was かな)

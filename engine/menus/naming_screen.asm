@@ -33,6 +33,9 @@ AskName:
 	ld a, [wIsInBattle]
 	and a
 	jr nz, .inBattle
+	ldh a, [hDFSPartyStaticTiles] ; CHS: the prompt used map tiles $00 up
+	and a
+	call nz, ReloadTilesetTilePatternsLCDOff ; ReloadMapSpriteTilePatterns turns the LCD on
 	call ReloadMapSpriteTilePatterns
 .inBattle
 	call LoadScreenTilesFromBuffer1
@@ -104,6 +107,13 @@ RedrawHUDNamesAfterNaming:
 	ld [wTempByteValue], a
 	ret
 
+; CHS: the naming screen keeps tiles $80-$ff for the kana (the keyboard and the
+; entry write them directly). The Chinese prompt goes to tiles $00 up
+; (DFSStaticizeNamingPrompt), the front pic's tiles, which are free in battle
+; after a catch; outside battles they are the map's, which are loaded again
+; afterwards (hDFSPartyStaticTiles)
+DEF NAMINGSCREEN_KANA_LABELS EQU $2c ; after the prompt's tiles
+
 DisplayNamingScreen:
 	push hl
 	ld hl, wStatusFlags5
@@ -120,7 +130,14 @@ DisplayNamingScreen:
 	ld b, 11
 	ld c, 18
 	call TextBoxBorder
-	ld a, 3 ; CHS: PrintNamingText moved to PrintAlphabetAndNamingText
+	call PrintNamingText
+	callfar DFSStaticizeNamingPrompt ; CHS: the prompt leaves the DFS cache for tiles $00 up
+	call LoadFontTilePatterns ; CHS: $80-$ff are the kana again, as the keyboard writes them directly
+	ld de, NamingScreenKanaLabels ; CHS: 平 假 名 片 (pokegoldjpn)
+	ld hl, vChars2 tile NAMINGSCREEN_KANA_LABELS
+	lb bc, BANK(NamingScreenKanaLabels), 4
+	call CopyVideoDataDouble
+	ld a, 3
 	ld [wTopMenuItemY], a
 	ld a, 1
 	ld [wTopMenuItemX], a
@@ -138,7 +155,7 @@ DisplayNamingScreen:
 	ld [hli], a
 	ld [wAnimCounter], a
 .selectReturnPoint
-	call PrintAlphabetAndNamingText ; CHS (was PrintAlphabet)
+	call PrintAlphabet
 	call GBPalNormal
 .ABStartReturnPoint
 	ld a, [wNamingScreenSubmitName]
@@ -349,19 +366,6 @@ ED_Tile:
 	INCBIN "gfx/font/ED.1bpp"
 ED_TileEnd:
 
-PrintAlphabetAndNamingText:
-; CHS: the keyboard writes kana tiles directly, but the Chinese prompt takes
-; DFS cache entries, which hold the kana (DFSResetKanaCache): the DFS keeps
-; only entries whose tiles are on screen, so the prompt is printed after the
-; keyboard (and the name typed so far), and a case switch clears it and loads
-; the kana again before the other keyboard
-	hlcoord 1, 0
-	lb bc, 4, 12
-	call ClearScreenArea
-	call LoadFontTilePatterns
-	call PrintAlphabet
-	jp PrintNamingText
-
 PrintAlphabet:
 	xor a
 	ldh [hAutoBGTransferEnabled], a
@@ -387,15 +391,27 @@ PrintAlphabet:
 	pop bc
 	dec b
 	jr nz, .outerLoop
-	call PlaceString
-	hlcoord 5, 17
-	ld de, KanaInputText
-	call PlaceString
+; CHS: "平假名" or "片假名" (the other keyboard) in tiles from pokegoldjpn
+; (was かな or カナ, then にゅうりょく at 5, 17)
+	ld a, [wAlphabetCase]
+	and a
+	ld a, NAMINGSCREEN_KANA_LABELS + 3 ; 片 (on the hiragana keyboard)
+	jr nz, .label
+	ld a, NAMINGSCREEN_KANA_LABELS ; 平
+.label
+	ld [hli], a
+	ld a, NAMINGSCREEN_KANA_LABELS + 1 ; 假
+	ld [hli], a
+	inc a ; 名
+	ld [hl], a
 	ld a, $1
 	ldh [hAutoBGTransferEnabled], a
 	jp Delay3
 
 INCLUDE "data/text/kana.asm"
+
+NamingScreenKanaLabels: ; CHS: 平 假 名 片
+INCBIN "gfx/naming_screen/kana_labels.1bpp"
 
 PrintNicknameAndUnderscores:
 	call CalcStringLength
@@ -488,10 +504,13 @@ PrintNamingText:
 .NoText:
 	db "的@"
 .notNickname
-	call PlaceString
+	call IncreaseDFSStack ; CHS: one DFS string, so that 的名字 follows 你's
+	call PlaceString      ; half tile (was a half-tile gap)
 	ld l, c
 	ld h, b
 	ld de, NameTextString
+	call PlaceString
+	jp DecreaseDFSStack
 .placeString
 	jp PlaceString
 
