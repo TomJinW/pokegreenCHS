@@ -543,6 +543,7 @@ DEF ANY_FACING EQU $d0
 
 	hidden_events_for INDIGO_PLATEAU_LOBBY
 	hidden_event 15,  7, OpenPokemonCenterPC, SPRITE_FACING_UP
+	hidden_event 12,  6, PrintOverseasLinkSignText, SPRITE_FACING_UP ; CHS: overseas link panel
 	db -1 ; end
 
 	hidden_events_for CINNABAR_LAB_FOSSIL_ROOM

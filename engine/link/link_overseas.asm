@@ -291,7 +291,8 @@ LinkOverseas_ConvertReceivedParty::
 
 PrintOverseasLinkSignText::
 ; CHS: the panel on the counter beside the link receptionist of every Pokémon
-; Center (hidden event at 10, 2), as pokegoldjpn's on its Pokémon Center 2F pillar.
+; Center (hidden event at 10, 2) and of the Indigo Plateau Lobby (12, 6), as
+; pokegoldjpn's on its Pokémon Center 2F pillar.
 ; The text is in this bank: predef texts are read from the caller's.
 	ld a, [wSpritePlayerStateData1FacingDirection]
 	cp SPRITE_FACING_UP
