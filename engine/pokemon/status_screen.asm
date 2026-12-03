@@ -341,9 +341,15 @@ StatusScreen2:
 	ld a, b
 	and a
 	jr z, .InitPP
-	ld c, a
-	ld a, 'ー'
-	call StatusScreen_PrintPP ; Fill the rest with ーー
+.blankPP ; CHS: ーー through the DFS (a raw 'ー' would be a DFS cache tile)
+	push af
+	ld de, StatusScreenNoPPText
+	call PlaceString ; hl is kept
+	ld de, SCREEN_WIDTH * 2
+	add hl, de
+	pop af
+	dec a
+	jr nz, .blankPP
 .InitPP
 	ld hl, wLoadedMonMoves
 	decoord 14, 10
@@ -483,6 +489,9 @@ StatusScreen_ClearName:
 	ld bc, 8 ; CHS: 5 hanzi take 8 tiles (was NAME_LENGTH - 1)
 	ld a, '　'
 	jp FillMemory
+
+StatusScreenNoPPText:
+	db "ーー@" ; CHS: the PP of a blank move slot
 
 StatusScreen_PrintPP:
 ; print PP or ーー c times, going down two rows each time
