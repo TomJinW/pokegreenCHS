@@ -467,7 +467,7 @@ DisplayOptionMenu:
 	ld de, OptionMenuCancelText
 	call PlaceString
 	call PlaceMonNamesOptionText ; CHS
-	hlcoord 15, 1 ; CHS: the translation's version (pokegoldjpn's options show it too)
+	hlcoord 15, 0 ; CHS: the translation's version on the top border (pokegoldjpn's options show it too)
 	ld de, ChsVersionText
 	call PlaceString
 	xor a
