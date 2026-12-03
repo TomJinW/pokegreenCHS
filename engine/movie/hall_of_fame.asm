@@ -159,7 +159,7 @@ HoFDisplayAndRecordMonInfo:
 HoFDisplayMonInfo:
 	hlcoord 0, 3
 	ld b, 8
-	ld c, 9
+	ld c, 10 ; CHS: one tile wider for 属性2／超能力 (was 9)
 	call TextBoxBorder
 	hlcoord 1, 7
 	ld de, HoFMonInfoText

@@ -101,19 +101,25 @@ LeaguePCShowMon:
 	call GBPalNormal
 	hlcoord 2, 13
 	ld b, 2
-	ld c, 14
+	ld c, 15 ; CHS: one tile wider (was 14)
 	call TextBoxBorder
 	hlcoord 3, 15
 	ld de, HallOfFameNoText
 	call PlaceString
+; CHS: "第<n>次登入名人堂", the number left-aligned and the text right after it
 	hlcoord 5, 15
 	ld de, wHoFTeamNo
-	lb bc, 1, 3
+	lb bc, LEFT_ALIGN | 1, 3
 	call PrintNumber
+	ld de, HallOfFameNoText2
+	call PlaceString
 	farjp HoFDisplayMonInfo
 
 HallOfFameNoText:
-	db "第　　　次入名人堂@"
+	db "第@" ; CHS (was "第　　　次入名人堂")
+
+HallOfFameNoText2:
+	db "次登入名人堂@" ; CHS
 
 AccessedHoFPCText:
 	text_far _AccessedHoFPCText
