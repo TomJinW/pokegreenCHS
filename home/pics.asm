@@ -57,6 +57,9 @@ LoadMonFrontSprite::
 ; a,c:  sprite dimensions (in tiles of 8x8 each)
 LoadUncompressedSpriteData::
 	push de
+	ld a, c ; CHS: within the 7x7 buffers whatever the header says (けつばん's is $00)
+	call ClampSpriteDim
+	ld c, a
 	and $f
 	ldh [hSpriteWidth], a ; each byte contains 8 pixels (in 1bpp), so tiles=bytes for width
 	ld b, a
@@ -189,3 +192,32 @@ InterlaceMergeSpriteBuffers::
 	ldh a, [hLoadedROMBank]
 	ld b, a
 	jp CopyVideoData
+
+ClampSpriteDim::
+; CHS: a = sprite dimensions, a nybble each (width and height in tiles): each
+; one 1-7, 0 and 8-15 becoming 7. The glitch mons (けつばん) have a header
+; size of $00 and point their pics at ROM0 $0001, whose bytes decode to
+; sizes past the 7x7 sprite buffers: the decoder and the centering wrote all
+; of SRAM bank 0 from $a000 on (the Hall of Fame and the DFS cache) and on.
+	push bc
+	ld b, a
+	and $f
+	call .clamp
+	ld c, a
+	ld a, b
+	swap a
+	and $f
+	call .clamp
+	swap a
+	or c
+	pop bc
+	ret
+
+.clamp
+	and a
+	jr z, .seven
+	cp PIC_WIDTH + 1
+	ret c
+.seven
+	ld a, PIC_WIDTH
+	ret

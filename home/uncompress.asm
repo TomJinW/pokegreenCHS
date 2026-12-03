@@ -38,6 +38,7 @@ _UncompressSpriteData::
 	ld [wSpriteCurPosY], a
 	ld [wSpriteLoadFlags], a
 	call ReadNextInputByte    ; first byte of input determines sprite width (high nybble) and height (low nybble) in tiles (8x8 pixels)
+	call ClampSpriteDim ; CHS: a glitch mon's (けつばん) data never runs past the sprite buffers
 	ld b, a
 	and $f
 	add a
