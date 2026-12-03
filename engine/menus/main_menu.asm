@@ -35,7 +35,7 @@ MainMenu:
 ; there's a save file
 	hlcoord 0, 0
 	ld b, 6
-	ld c, 13
+	ld c, 9 ; CHS: as pokeredCHS (was 13)
 	call TextBoxBorder
 	hlcoord 2, 2
 	ld de, ContinueText
@@ -44,7 +44,7 @@ MainMenu:
 .noSaveFile
 	hlcoord 0, 0
 	ld b, 4
-	ld c, 13
+	ld c, 9 ; CHS: as pokeredCHS (was 13)
 	call TextBoxBorder
 	hlcoord 2, 2
 	ld de, NewGameText
