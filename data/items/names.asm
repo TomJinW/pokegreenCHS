@@ -6,7 +6,7 @@ ItemNames::
 	li "精灵球"
 	li "城镇地图"
 	li "自行车"
-	li "？？？？？" ; SURFBOARD
+	li "冲浪板" ; SURFBOARD (CHS: own name; unobtainable, was ？？？？？)
 	li "狩猎球"
 	li "#图鉴"
 	li "月之石"
