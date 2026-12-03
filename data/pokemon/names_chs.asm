@@ -366,6 +366,7 @@ INCLUDE "data/pokemon/jp_name_tokens.asm"
 	jp_name_token "おじい", "老爷爷" ; the old man (wPlayerName, NAME_LENGTH)
 	jp_name_token "マチス", "马志士" ; Lt. Surge (wGymLeaderName, NAME_LENGTH)
 	jp_name_token "ゆうれ", "幽灵" ; the ghost (wEnemyMonNick)
+	jp_name_token "けつばん", "缺号" ; the glitch species (GetMonName)
 	; in-game trade nicknames: the trades give the Japanese names as they are
 	; (data/events/trades.asm); these tokens, which an older build gave,
 	; show the same Japanese names

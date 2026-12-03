@@ -25,6 +25,8 @@ GetMonName::
 	add hl, de
 	ld a, BANK(PokedexOrder)
 	call DFSGetFarByte
+	and a
+	jr z, .glitch
 	ld b, a ; national Pokédex number
 	ld hl, wNameBuffer
 	ld a, MON_NAME_TOKEN
@@ -46,6 +48,28 @@ GetMonName::
 	pop hl
 	pop bc
 	ret
+
+.glitch
+; CHS: a glitch species (no Pokédex number: けつばん): its Japanese name with
+; the original names, else the name token ぇけつばん (缺号)
+	pop hl
+	pop bc
+	ld a, [wCHSOptions]
+	bit CHS_OPT_MON_NAMES_JP, a
+	jr nz, GetMonNameJP
+	push hl
+	push bc
+	ld hl, KetsubanNameToken
+	ld de, wNameBuffer
+	ld bc, NAME_LENGTH
+	call CopyData
+	ld de, wNameBuffer
+	pop bc
+	pop hl
+	ret
+
+KetsubanNameToken:
+	db "ぇけつばん@"
 
 GetMonNameJP::
 ; CHS: the Japanese name (the original GetMonName)
