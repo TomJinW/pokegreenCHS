@@ -106,11 +106,11 @@ LeaguePCShowMon:
 	hlcoord 3, 15
 	ld de, HallOfFameNoText
 	call PlaceString
-; CHS: "第<n>次登入名人堂", the number left-aligned and the text right after it
+; CHS: "第<n>次登入名人堂", the number right-aligned in 3 tiles (up to 255)
 	hlcoord 5, 15
 	ld de, wHoFTeamNo
-	lb bc, LEFT_ALIGN | 1, 3
-	call PrintNumber
+	lb bc, 1, 3
+	call PrintNumber ; hl: after the 3 tiles
 	ld de, HallOfFameNoText2
 	call PlaceString
 	farjp HoFDisplayMonInfo
