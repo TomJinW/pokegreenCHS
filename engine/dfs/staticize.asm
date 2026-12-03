@@ -224,7 +224,17 @@ DFSStaticizePlayerPCMenu::
 	call DFSStaticize
 	hlcoord 4, 1
 	lb bc, 1, 6
-	jp DFSStaticize
+	call DFSStaticize
+; Then the list's empty box is shown before DisplayListMenuID draws the entries
+; with auto transfer off: the DFS reuses the cache entries that the tilemap
+; buffer no longer holds (under the box, or moved to static tiles), which the
+; screen would still show (关机 became 关之 for a moment).
+	ld a, LIST_MENU_BOX
+	ld [wTextBoxID], a
+	call DisplayTextBoxID
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
+	jp Delay3
 
 DFSStaticizeLearnText::
 ; The TM/HM party menu (RedrawPartyMenu_): de = the learnability text's start

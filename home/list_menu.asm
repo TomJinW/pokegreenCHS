@@ -52,27 +52,19 @@ DisplayListMenuID::
 	ld [wTopMenuItemX], a
 	ld a, PAD_A | PAD_B | PAD_SELECT
 	ld [wMenuWatchedKeys], a
-; CHS: show the empty box before the entries, then draw them during the
-; original 10-frame wait. The DFS reuses cache entries that the tilemap buffer
-; no longer holds (under the box, or moved to static tiles) while the screen,
-; without auto transfer, still showed them (the PC menu beside the list
-; flickered); and the entries take the DFS several frames, which came on top
-; of the wait.
+; CHS: the entries are drawn during the original 10-frame wait (the DFS
+; takes several frames, which came on top of it); the list then appears at
+; once, as in the original. (The player's PC shows the box first:
+; DFSStaticizePlayerPCMenu.)
 	ld a, 10
 	ldh [hFrameCounter], a ; counted down by VBlank
-	ld a, 1
-	ldh [hAutoBGTransferEnabled], a
-	call Delay3
-	xor a
-	ldh [hAutoBGTransferEnabled], a
 	call PrintListMenuEntries
-	ld a, 1
-	ldh [hAutoBGTransferEnabled], a
-	call Delay3 ; the whole tilemap, before the loop prints the entries again
 .waitRestOfDelay
 	ldh a, [hFrameCounter]
 	and a
-	jr z, .doneDelay
+	jr z, DisplayListMenuIDLoop.entriesPrinted
+	call DelayFrame
+	jr .waitRestOfDelay
 	call DelayFrame
 	jr .waitRestOfDelay
 .doneDelay
@@ -81,6 +73,7 @@ DisplayListMenuIDLoop::
 	xor a
 	ldh [hAutoBGTransferEnabled], a ; disable transfer
 	call PrintListMenuEntries
+.entriesPrinted
 	ld a, 1
 	ldh [hAutoBGTransferEnabled], a ; enable transfer
 	call Delay3
