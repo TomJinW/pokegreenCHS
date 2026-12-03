@@ -84,3 +84,17 @@ ENDC
 	ld [wSerialSyncAndExchangeNybbleReceiveData], a
 	vc_hook Wireless_WaitLinkTransfer_ret
 	ret
+
+LinkOverseas_IsActive::
+; CHS: nz if this link is with a European/American game (engine/link/
+; link_overseas.asm): the receptionist's answer, or on the Virtual Console the
+; room code.ips opened (wLinkOverseasVCRoom: a Japanese room without it)
+	vc_patch Link_overseas_active
+IF DEF(_RED_VC) || DEF(_GREEN_VC)
+	ld a, [wLinkOverseasVCRoom]
+ELSE
+	ld a, [wCHSOptions]
+ENDC
+	vc_patch_end
+	and 1 << CHS_OPT_LINK_OVERSEAS
+	ret

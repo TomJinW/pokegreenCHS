@@ -884,7 +884,11 @@ wDFSFontSytle:: db
 wDFSStack:: db ; nesting depth of PlaceString / PrintText
 wDFSCode:: ds 4 ; the character being placed and the 3 bytes after it
 wDFSCombineCode:: ds 2 ; the hanzi whose right strip the next one may share
-wLinkOtherGameIsOverseas:: db ; CHS: reserved for linking with English games
+; CHS: Virtual Console only: code.ips (tools/make_vc_code_ips.py) copies the
+; receptionist's answer (CHS_OPT_LINK_OVERSEAS of wCHSOptions) here when it picks
+; the wireless room, so it stays 0 without code.ips (the VC then only finds
+; Japanese games); LinkOverseas_IsActive reads it there. Not saved.
+wLinkOverseasVCRoom:: db
 
 ; This has overlapping related uses.
 ; When the player tries to use an item or use certain field moves, 0 is stored

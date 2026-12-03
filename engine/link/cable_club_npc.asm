@@ -133,6 +133,8 @@ CableClubNPC_AskOtherGameIsOverseas:
 ; second item); the link menu then says which version it is
 	ld hl, wCHSOptions
 	res CHS_OPT_LINK_OVERSEAS, [hl]
+	xor a
+	ld [wLinkOverseasVCRoom], a
 	ld hl, CableClubNPCAskOtherGameIsOverseasText
 	call PrintText
 	xor a

@@ -13,8 +13,12 @@ patches := \
 # lumavcpatch/luma to the SD card root. The Japanese VC titles (Red
 # 0004000000170C00 [RCLA], Green 0004000000170D00 [RCMA]) run Rev A; their romfs
 # keeps the ROM as rom/<name> and the patch as <name>.patch.
-LUMA_RED   := lumavcpatch/luma/titles/0004000000170C00/romfs
-LUMA_GREEN := lumavcpatch/luma/titles/0004000000170D00/romfs
+LUMA_RED_TITLE   := lumavcpatch/luma/titles/0004000000170C00
+LUMA_GREEN_TITLE := lumavcpatch/luma/titles/0004000000170D00
+LUMA_RED   := $(LUMA_RED_TITLE)/romfs
+LUMA_GREEN := $(LUMA_GREEN_TITLE)/romfs
+# code.ips (tools/make_vc_code_ips.py) lets the receptionists open the European/
+# American wireless room; it needs Luma3DS game patching.
 LUMA_RED_ROM   := DMGAPAJ1.B90
 LUMA_GREEN_ROM := DMGAPBJ1.B91
 
@@ -87,8 +91,8 @@ red11:      pokered11.gb
 green11:    pokegreen11.gb
 red_debug:   pokered_debug.gb
 green_debug: pokegreen_debug.gb
-red11_vc:   pokered11.patch $(LUMA_RED)/rom/$(LUMA_RED_ROM) $(LUMA_RED)/$(LUMA_RED_ROM).patch
-green11_vc: pokegreen11.patch $(LUMA_GREEN)/rom/$(LUMA_GREEN_ROM) $(LUMA_GREEN)/$(LUMA_GREEN_ROM).patch
+red11_vc:   pokered11.patch $(LUMA_RED)/rom/$(LUMA_RED_ROM) $(LUMA_RED)/$(LUMA_RED_ROM).patch $(LUMA_RED_TITLE)/code.ips
+green11_vc: pokegreen11.patch $(LUMA_GREEN)/rom/$(LUMA_GREEN_ROM) $(LUMA_GREEN)/$(LUMA_GREEN_ROM).patch $(LUMA_GREEN_TITLE)/code.ips
 
 $(LUMA_RED)/rom/$(LUMA_RED_ROM): pokered11.gb
 	mkdir -p $(@D) && cp $< $@
@@ -98,6 +102,11 @@ $(LUMA_GREEN)/rom/$(LUMA_GREEN_ROM): pokegreen11.gb
 	mkdir -p $(@D) && cp $< $@
 $(LUMA_GREEN)/$(LUMA_GREEN_ROM).patch: pokegreen11.patch
 	mkdir -p $(@D) && cp $< $@
+# The VC runs pokered11.gb/pokegreen11.gb, so their .sym gives the WRAM addresses.
+$(LUMA_RED_TITLE)/code.ips: pokered11.gb tools/make_vc_code_ips.py
+	mkdir -p $(@D) && python3 tools/make_vc_code_ips.py pokered11.sym $@
+$(LUMA_GREEN_TITLE)/code.ips: pokegreen11.gb tools/make_vc_code_ips.py
+	mkdir -p $(@D) && python3 tools/make_vc_code_ips.py pokegreen11.sym $@
 
 clean: tidy
 	find gfx \

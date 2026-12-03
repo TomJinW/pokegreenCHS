@@ -271,8 +271,7 @@ LinkMenu:
 ; CHS: "（对方为日版）" or "（对方为欧美版）" after 请您稍等 (pokegoldjpn); a link
 ; battle with a European/American game is not supported
 	ld hl, PleaseWaitText
-	ld a, [wCHSOptions]
-	bit CHS_OPT_LINK_OVERSEAS, a
+	call LinkOverseas_IsActive
 	jr z, .gotPleaseWaitText
 	ld a, [wCableClubDestinationMap]
 	cp TRADE_CENTER

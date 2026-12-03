@@ -154,6 +154,11 @@ Mode = 2
 Address = {HEX @}
 Type = 20
 
+[Link_overseas_active@Link_overseas_active]
+Mode = 1
+Address = {HEX @+1}
+Fixcode = {PATCH_ +1 2}
+
 [Change_MSG@Change_link_closed_inactivity_message]
 Mode = 1
 Address = {HEX @+1}

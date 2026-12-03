@@ -190,6 +190,11 @@ Type = 20
 
 ;E5 1A FE 50
 ;put_msg:find next code after 1st C9
+[Link_overseas_active@Link_overseas_active]
+Mode = 1
+Address = {HEX @+1}
+Fixcode = {PATCH_ +1 2}
+
 [Change_MSG@Change_link_closed_inactivity_message]
 Mode = 1
 Address = {HEX @+1}
