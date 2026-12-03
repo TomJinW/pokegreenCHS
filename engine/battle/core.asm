@@ -2026,6 +2026,62 @@ GetBattleHealthBarColor:
 ; if the name is 5 chars long, print at the leftmost position
 ; if the name is 3 or 4 chars long, print 1 space to the right
 ; if the name is 1 or 2 chars long, print 2 spaces to the right
+RedrawPlayerHUDName::
+; CHS: the name line of DrawPlayerHUDAndHPBar only (name, then the status or
+; the level), for screens restored from a buffer after the bag (whose list
+; covered the HUD, so its name's DFS cache entries were taken). Unlike
+; DrawPlayerHUDAndHPBar it leaves wLoadedMon and wCurPartySpecies (= wCurItem)
+; alone; PrintLevelCommon still uses wTempByteValue.
+	hlcoord 9, 7
+	lb bc, 2, 11
+	call ClearScreenArea
+	ld de, wBattleMonNick
+	hlcoord 9, 8
+	call CenterMonName
+	call PlaceString
+	ld h, b
+	ld l, c
+	push hl
+	inc hl
+	ld de, wBattleMonStatus
+	call PrintStatusConditionNotFainted
+	pop hl
+	ret nz
+	ld a, [wBattleMonLevel]
+	jr RedrawHUDNameLevel
+
+RedrawEnemyHUDName::
+; CHS: the same for the enemy's HUD (DrawEnemyHUDAndHPBar's name line)
+	hlcoord 1, 0
+	lb bc, 2, 11
+	call ClearScreenArea
+	ld de, wEnemyMonNick
+	hlcoord 1, 1
+	call CenterMonName
+	call PlaceString
+	ld h, b
+	ld l, c
+	push hl
+	inc hl
+	ld de, wEnemyMonStatus
+	call PrintStatusConditionNotFainted
+	pop hl
+	ret nz
+	ld a, [wEnemyMonLevel]
+RedrawHUDNameLevel:
+; a = level, hl = where; as PrintLevel
+	ld b, a
+	ld a, '<LV>'
+	ld [hli], a
+	ld c, 2 ; number of digits
+	ld a, b
+	cp 100
+	jr c, .print
+	dec hl
+	inc c
+.print
+	jp PrintLevelCommon
+
 CenterMonName:
 	push de
 	inc hl

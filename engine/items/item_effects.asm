@@ -101,6 +101,24 @@ ItemUsePtrTable:
 	dw ItemUsePPRestore  ; ELIXER
 	dw ItemUsePPRestore  ; MAX_ELIXER
 
+RedrawPlayerHUDAfterBag:
+; CHS: the bag's list covered the player's HUD, so other text took its name's
+; DFS cache entries; the battle screen restored from a buffer shows other
+; glyphs there (pokeredCHS: ReloadPKMNName). Old man and Safari Zone battles
+; have no player HUD.
+	ld a, [wIsInBattle]
+	and a
+	ret z
+	ld a, [wBattleType]
+	and a
+	ret nz
+	ld a, [wPokeBallAnimData] ; ItemUseBall has set it; PrintLevelCommon
+	push af                   ; uses the same byte (wTempByteValue)
+	callfar RedrawPlayerHUDName
+	pop af
+	ld [wPokeBallAnimData], a
+	ret
+
 ItemUseBall:
 
 ; Balls can't be used out of battle.
@@ -138,6 +156,7 @@ ItemUseBall:
 	ld [wPokeBallAnimData], a
 
 	call LoadScreenTilesFromBuffer1
+	call RedrawPlayerHUDAfterBag ; CHS
 	ld hl, ItemUseText00
 	call PrintText
 
@@ -1635,6 +1654,7 @@ ItemUseXStat:
 	ld a, XSTATITEM_ANIM ; X stat item animation ID
 	ld [wPlayerMoveNum], a
 	call LoadScreenTilesFromBuffer1 ; restore saved screen
+	call RedrawPlayerHUDAfterBag ; CHS
 	call Delay3
 	xor a
 	ldh [hWhoseTurn], a ; set turn to player's turn
@@ -1703,6 +1723,7 @@ ItemUsePokeFlute:
 	and b ; remove Sleep status
 	ld [hl], a
 	call LoadScreenTilesFromBuffer2 ; restore saved screen
+	call RedrawPlayerHUDAfterBag ; CHS
 	ld a, [wWereAnyMonsAsleep]
 	and a ; were any pokemon asleep before playing the flute?
 	ld hl, PlayedFluteNoEffectText
@@ -2269,6 +2290,7 @@ ItemUseNotYoursToUse:
 ThrowBallAtTrainerMon:
 	call RunDefaultPaletteCommand
 	call LoadScreenTilesFromBuffer1 ; restore saved screen
+	call RedrawPlayerHUDAfterBag ; CHS
 	call Delay3
 	ld a, TOSS_ANIM
 	ld [wAnimationID], a
