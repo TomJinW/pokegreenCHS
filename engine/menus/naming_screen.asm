@@ -36,6 +36,7 @@ AskName:
 	call ReloadMapSpriteTilePatterns
 .inBattle
 	call LoadScreenTilesFromBuffer1
+	call RedrawHUDNamesAfterNaming ; CHS
 	pop hl
 	pop af
 	ld [wUpdateSpritesEnabled], a
@@ -81,13 +82,34 @@ DisplayNameRaterScreen::
 	scf
 	ret
 
+RedrawHUDNamesAfterNaming:
+; CHS: the naming screen loaded the kana into the whole DFS cache, so the
+; battle screen restored from buffer 1 shows other glyphs in the HUD names
+; and the text box
+	ld a, [wIsInBattle]
+	and a
+	ret z
+	hlcoord 1, 13 ; and the old question in the text box
+	lb bc, 4, 18
+	call ClearScreenArea
+	ld a, [wTempByteValue] ; PrintLevelCommon uses it (it is wNamedObjectIndex too)
+	push af
+	callfar RedrawEnemyHUDName
+	ld a, [wBattleType]
+	and a ; old man and Safari Zone battles have no player HUD
+	jr nz, .done
+	callfar RedrawPlayerHUDName
+.done
+	pop af
+	ld [wTempByteValue], a
+	ret
+
 DisplayNamingScreen:
 	push hl
 	ld hl, wStatusFlags5
 	set BIT_NO_TEXT_DELAY, [hl]
 	call GBPalWhiteOutWithDelay3
 	call ClearScreen
-	call LoadFontTilePatterns ; CHS: the keyboard writes kana tiles directly; the DFS may have reused them
 	call UpdateSprites
 	ld b, SET_PAL_GENERIC
 	call RunPaletteCommand
@@ -98,8 +120,7 @@ DisplayNamingScreen:
 	ld b, 11
 	ld c, 18
 	call TextBoxBorder
-	call PrintNamingText
-	ld a, 3
+	ld a, 3 ; CHS: PrintNamingText moved to PrintAlphabetAndNamingText
 	ld [wTopMenuItemY], a
 	ld a, 1
 	ld [wTopMenuItemX], a
@@ -117,7 +138,7 @@ DisplayNamingScreen:
 	ld [hli], a
 	ld [wAnimCounter], a
 .selectReturnPoint
-	call PrintAlphabet
+	call PrintAlphabetAndNamingText ; CHS (was PrintAlphabet)
 	call GBPalNormal
 .ABStartReturnPoint
 	ld a, [wNamingScreenSubmitName]
@@ -327,6 +348,19 @@ LoadEDTile:
 ED_Tile:
 	INCBIN "gfx/font/ED.1bpp"
 ED_TileEnd:
+
+PrintAlphabetAndNamingText:
+; CHS: the keyboard writes kana tiles directly, but the Chinese prompt takes
+; DFS cache entries, which hold the kana (DFSResetKanaCache): the DFS keeps
+; only entries whose tiles are on screen, so the prompt is printed after the
+; keyboard (and the name typed so far), and a case switch clears it and loads
+; the kana again before the other keyboard
+	hlcoord 1, 0
+	lb bc, 4, 12
+	call ClearScreenArea
+	call LoadFontTilePatterns
+	call PrintAlphabet
+	jp PrintNamingText
 
 PrintAlphabet:
 	xor a
