@@ -410,7 +410,7 @@ TradeCenter_SelectMon:
 	ld [wMaxMenuItem], a
 	ld a, 3
 	ld [wTopMenuItemY], a
-	ld a, $c
+	ld a, $b ; CHS: before the names in column 12 (was $c)
 	ld [wTopMenuItemX], a
 .enemyMonMenu_HandleInput
 	call HandleMenuInput
@@ -460,7 +460,7 @@ TradeCenter_SelectMon:
 	ld [wMaxMenuItem], a
 	ld a, 3
 	ld [wTopMenuItemY], a
-	ld a, 2
+	ld a, 1 ; CHS: before the names in column 2 (was 2)
 	ld [wTopMenuItemX], a
 .playerMonMenu_HandleInput
 	call HandleMenuInput
@@ -563,9 +563,8 @@ TradeCenter_SelectMon:
 	ld a, INIT_PLAYEROT_LIST
 	ld [wInitListType], a
 	callfar InitList ; the list isn't used
-	call TradeCenter_DisplayStats
-	call LoadScreenTilesFromBuffer1
-	jp .playerMonMenu
+	call TradeCenter_DisplayStats ; CHS: it draws the lists again, so not the old
+	jp .playerMonMenu            ; tilemap, whose glyph tiles were reused (pokegoldjpn)
 .choseTrade
 	call PlaceUnfilledArrowMenuCursor
 	pop af
@@ -662,7 +661,7 @@ CancelTextString:
 
 TradeCenter_PlaceSelectedEnemyMonMenuCursor:
 	ld a, [wSerialSyncAndExchangeNybbleReceiveData]
-	hlcoord 12, 3
+	hlcoord 11, 3 ; CHS: the cursor column (was 12, 3)
 	ld bc, 2 * SCREEN_WIDTH
 	call AddNTimes
 	ld [hl], '▷' ; cursor
@@ -687,18 +686,27 @@ TradeCenter_DrawPartyLists:
 	ld b, 12
 	ld c, 8
 	call CableClub_TextBoxBorder
+; CHS (as pokegoldjpn): the species names from columns 2 and 12 (were 3 and
+; 13), each list moved out of the DFS cache to tiles $00 up once printed
+; (DFSStaticizeTradeList) so that both fit; then the trainer names
+	hlcoord 2, 3
+	ld de, wPartySpecies
+	call TradeCenter_PrintPartyListNames
+	lb de, 2, 0 ; column, first tile
+	callfar DFSStaticizeTradeList
+	push de ; e: the next tile
+	hlcoord 12, 3
+	ld de, wEnemyPartySpecies
+	call TradeCenter_PrintPartyListNames
+	pop de
+	ld d, 12
+	callfar DFSStaticizeTradeList
 	hlcoord 3, 1
 	ld de, wPlayerName
 	call PlaceString
 	hlcoord 13, 1
 	ld de, wLinkEnemyTrainerName
-	call PlaceString
-	hlcoord 3, 3
-	ld de, wPartySpecies
-	call TradeCenter_PrintPartyListNames
-	hlcoord 13, 3
-	ld de, wEnemyPartySpecies
-	; fall through
+	jp PlaceString
 
 TradeCenter_PrintPartyListNames:
 	ld c, $0

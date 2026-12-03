@@ -15,6 +15,8 @@
 ; - the TM/HM party menu's other learnability result ("能学习！" or "不能学",
 ;   whichever differs from the first mon's): tiles $60-$6c ($6e is :L); the
 ;   next party menu loads the HP bar tiles again (PartyMenuInit)
+; - the Trade Center's two lists (DFSStaticizeTradeList): tiles $00-$5f, the
+;   map's, loaded again with the room (ReturnToCableClubRoom)
 ; - the party menu: tiles $00-$5f (the map tileset, or in battle the two
 ;   pics); hDFSPartyStaticTiles makes RestoreScreenTilesAndReloadTilePatterns
 ;   or LoadHudTilePatterns reload them The save prompt needs no
@@ -292,3 +294,22 @@ DFSStaticizeNamingEntry::
 	pop bc
 	dec c
 	jr .reload
+
+DFSStaticizeTradeList::
+; The Trade Center's party list from column d (2 or 12): its names (rows 2-13,
+; 8 columns) to tiles from e up to $5f, as pokegoldjpn's
+; TradeMenu_StaticizeNames; what does not fit stays in the cache. Returns
+; e = the next free tile (e is kept by callfar).
+	ld a, d
+	ld hl, wTileMap + 2 * SCREEN_WIDTH
+	add l
+	ld l, a
+	jr nc, .noCarry
+	inc h
+.noCarry
+	ld a, e
+	ld e, $5f
+	lb bc, 2 * PARTY_LENGTH, 8
+	call DFSStaticize
+	ld e, a
+	ret
