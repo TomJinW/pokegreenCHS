@@ -70,6 +70,11 @@ DrawBadges:
 	ld a, [wBadgeNameTile]
 	jr nz, .SkipName
 	call .PlaceTiles
+	cp $66 ; CHS: after 马志 ($64-$65), its third hanzi 士 ($70) in the next
+	jr nz, .PlaceBadge ; column, left empty before the next badge's number
+	inc hl
+	ld [hl], $70
+	dec hl
 	jr .PlaceBadge
 
 .SkipName
