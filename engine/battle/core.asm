@@ -1437,6 +1437,7 @@ EnemySendOut:
 	call GBPalWhiteOut
 	call LoadHudTilePatterns
 	call LoadScreenTilesFromBuffer1
+	call DrawPlayerHUDAndHPBar ; CHS: the party menu's text took the DFS cache entries of its name (pokeredCHS)
 .next4
 	call ClearSprites
 	hlcoord 1, 0
@@ -2893,7 +2894,7 @@ PrintMenuItem:
 	call PlaceString
 	hlcoord 16, 13
 	ld [hl], '／'
-	hlcoord 14, 16
+	hlcoord 13, 16 ; CHS: one tile left, as the type (was 14, 16)
 	ld [hl], '／'
 	hlcoord 14, 13
 	ld de, wBattleMenuCurrentPP
@@ -2904,8 +2905,8 @@ PrintMenuItem:
 	lb bc, 1, 2
 	call PrintNumber
 	call GetCurrentMove
-	hlcoord 15, 16
-	predef PrintMoveType
+	hlcoord 14, 16 ; CHS: a 3-hanzi type ends before the border; its upper row
+	predef PrintMoveType ; stays clear of 属性 (pokeredCHS) (was 15, 16)
 .moveDisabled
 	ld a, $1
 	ldh [hAutoBGTransferEnabled], a
@@ -2915,7 +2916,7 @@ DisabledText:
 	db "被封住了！@"
 
 TypeText:
-	db "招式属性@"
+	db "属性@" ; CHS (pokeredCHS; 招式属性 met the type's upper row)
 
 SelectEnemyMove:
 	ld a, [wLinkState]
@@ -7034,4 +7035,6 @@ ReloadBattleMonPics:
 	ld [wCurPartySpecies], a
 	pop af
 	ldh [hWhoseTurn], a
-	ret
+; the header is the enemy's now: load the caller's again (SendOutMon's
+; LoadMonBackPic uses it after ChooseNextMon)
+	jp GetMonHeader
