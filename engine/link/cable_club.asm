@@ -383,6 +383,13 @@ CallCurrentTradeCenterFunction:
 
 TradeCenter_SelectMon:
 	call ClearScreen
+; CHS: no overworld sprites here. They hide only over tiles from $60 (text and
+; box tiles), but the lists' names are now in tiles $00-$5f
+; (DFSStaticizeTradeList), and UpdateSprites (e.g. the trade/cancel menu) drew
+; the player over them; LoadMapData enables them again with the room
+	call ClearSprites
+	ld a, $ff
+	ld [wUpdateSpritesEnabled], a
 	call LoadTrainerInfoTextBoxTiles
 	call TradeCenter_DrawPartyLists
 	call TradeCenter_DrawCancelBox
