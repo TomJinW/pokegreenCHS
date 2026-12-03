@@ -289,4 +289,37 @@ LinkOverseas_ConvertReceivedParty::
 	jr nz, .skip
 	ret
 
+PrintOverseasLinkSignText::
+; CHS: the panel on the pillar between the counters of every Pokémon Center
+; (hidden event at 5, 2), as pokegoldjpn's on its Pokémon Center 2F pillar.
+; The text is in this bank: predef texts are read from the caller's.
+	ld a, [wSpritePlayerStateData1FacingDirection]
+	cp SPRITE_FACING_UP
+	ret nz
+	call EnableAutoTextBoxDrawing
+	tx_pre_jump OverseasLinkSignText
+
+OverseasLinkSignText::
+	text "本汉化版为日版汉化"
+	line "和欧美版（汉化）联机事项"
+
+	para "跨语言交换时，宝可梦"
+	line "昵称将会被重置成原名"
+
+	para "传给欧美版（汉化）时，"
+	line "初训家名称将会完整保留"
+
+	para "欧美版（汉化）传给日版时"
+	line "过长的初训家名会永久截断"
+
+	para "游戏设置里可以选择中文"
+	line "模式，或者是原文模式"
+
+	para "根据设置，重设的宝可梦名"
+	line "会自动变成中文英文或日文"
+
+	para "不支持和欧美版（汉化）"
+	line "进行对战"
+	done
+
 INCLUDE "data/pokemon/overseas_names.asm"
