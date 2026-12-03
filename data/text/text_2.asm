@@ -1294,11 +1294,28 @@ _LinkCanceledText::
 	done
 
 _OakSpeechText1::
+IF DEF(_DEBUG)
+; CHS: the debug builds' notice instead (pokeredCHS)
+DEF DEBUG_BUILD_DATE EQUS STRRPL(STRSLICE(__ISO_8601_LOCAL__, 0, 10), "-", "/")
+	text "build: {DEBUG_BUILD_DATE}"
+	line "debug"
+	para "本版本为Debug测试版，"
+	line "请勿外传！！！"
+	para "在标题画面按SELECT"
+	line "可以打开测试菜单"
+	para "在地图上按B移动"
+	line "可跳过包括遇怪战斗等事件"
+	para "以及玩家可以在任何地方"
+	line "使用飞翔切换地图"
+	para "战斗中按住上键"
+	line "可以让对方立刻倒下"
+ELSE
 	text "你好！很高兴见到你！"
 	line "欢迎来到"
 	cont "精灵#的世界！"
 	para "我叫大木，大家都"
 	line "亲切地称我为#博士。"
+ENDC
 	prompt
 
 _IntroducePlayerText::

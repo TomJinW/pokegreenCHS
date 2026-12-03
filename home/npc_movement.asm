@@ -51,4 +51,24 @@ EndNPCMovementScript::
 	farjp _EndNPCMovementScript
 
 DebugPressedOrHeldB:: ; dummy debug leftover
+IF DEF(_DEBUG)
+; CHS (pokeredCHS): nz if B is held or was just pressed. Also turns debug mode
+; on, so that B held avoids wild battles too (DetermineWildOpponent).
+	ld hl, wStatusFlags6
+	set BIT_DEBUG_MODE, [hl]
+	ldh a, [hJoyHeld]
+	bit B_PAD_B, a
+	ret nz
+	ldh a, [hJoyPressed]
+	bit B_PAD_B, a
+	ret
+
+DebugPressedOrHeldUP::
+; CHS (pokeredCHS): nz if Up is held or was just pressed
+	ldh a, [hJoyHeld]
+	bit B_PAD_UP, a
+	ret nz
+	ldh a, [hJoyPressed]
+	bit B_PAD_UP, a
+ENDC
 	ret

@@ -280,12 +280,32 @@ EnemyRanText:
 	text_far _EnemyRanText
 	text_end
 
+IF DEF(_DEBUG)
+InstantDie:
+; CHS (pokeredCHS): Up held, the enemy's mon faints
+	push af
+	push hl
+	call DebugPressedOrHeldUP
+	jr z, .skipDying
+	ld hl, wEnemyMonHP
+	xor a
+	ld [hli], a
+	ld [hl], a
+.skipDying
+	pop hl
+	pop af
+	ret
+ENDC
+
 MainInBattleLoop:
 	call ReadPlayerMonCurHPAndStatus
 	ld hl, wBattleMonHP
 	ld a, [hli]
 	or [hl] ; is battle mon HP 0?
 	jp z, HandlePlayerMonFainted  ; if battle mon HP is 0, jump
+IF DEF(_DEBUG)
+	call InstantDie
+ENDC
 	ld hl, wEnemyMonHP
 	ld a, [hli]
 	or [hl] ; is enemy mon HP 0?
@@ -451,8 +471,14 @@ ENDC
 	and a
 	jp z, HandlePlayerMonFainted
 .AIActionUsedEnemyFirst
+IF DEF(_DEBUG)
+	call InstantDie
+ENDC
 	call HandlePoisonBurnLeechSeed
 	jp z, HandleEnemyMonFainted
+IF DEF(_DEBUG)
+	call InstantDie
+ENDC
 	call DrawHUDsAndHPBars
 	call ExecutePlayerMove
 	ld a, [wEscapedFromBattle]
@@ -467,6 +493,9 @@ ENDC
 	call CheckNumAttacksLeft
 	jp MainInBattleLoop
 .playerMovesFirst
+IF DEF(_DEBUG)
+	call InstantDie
+ENDC
 	call ExecutePlayerMove
 	ld a, [wEscapedFromBattle]
 	and a ; was Teleport, Roar, or Whirlwind used to escape from battle?
@@ -489,6 +518,9 @@ ENDC
 	and a
 	jp z, HandlePlayerMonFainted
 .AIActionUsedPlayerFirst
+IF DEF(_DEBUG)
+	call InstantDie
+ENDC
 	call HandlePoisonBurnLeechSeed
 	jp z, HandleEnemyMonFainted
 	call DrawHUDsAndHPBars

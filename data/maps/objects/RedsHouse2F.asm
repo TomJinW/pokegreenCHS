@@ -3,6 +3,9 @@ RedsHouse2F_Object:
 
 	def_warp_events
 	warp_event  7,  1, REDS_HOUSE_1F, 3
+IF DEF(_DEBUG)
+	warp_event  7,  6, HALL_OF_FAME, 1 ; CHS (pokeredCHS)
+ENDC
 
 	def_bg_events
 

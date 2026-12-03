@@ -9,6 +9,17 @@ DisplayTextIDInit::
 	and a
 	jr nz, .notStartMenu
 ; if text ID is 0 (i.e. the start menu)
+IF DEF(_DEBUG)
+; CHS: B held, the simulated joypad states (scripted moves) end (pokeredCHS)
+	push af
+	call DebugPressedOrHeldB
+	jr z, .bIsNotPressed
+	ld a, [wSimulatedJoypadStatesIndex]
+	xor $ff
+	ld [wSimulatedJoypadStatesIndex], a
+.bIsNotPressed
+	pop af
+ENDC
 ; Note that the start menu text border is also drawn in the function directly
 ; below this (DrawStartMenu), so this seems unnecessary.
 	CheckEvent EVENT_GOT_POKEDEX

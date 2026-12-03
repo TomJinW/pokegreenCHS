@@ -1,5 +1,71 @@
 DebugMenu:
+IF DEF(_DEBUG)
+; CHS (pokeredCHS, from English pokered): SELECT on the title screen
+	call ClearScreen
+
+	; These debug names are used for TestBattle.
+	; StartNewGameDebug uses the debug names from PrepareOakSpeech.
+	ld hl, DebugNewGamePlayerName
+	ld de, wPlayerName
+	ld bc, NAME_LENGTH
+	call CopyData
+
+	ld hl, DebugNewGameRivalName
+	ld de, wRivalName
+	ld bc, NAME_LENGTH
+	call CopyData
+
+	call LoadFontTilePatterns
+	call LoadHpBarAndStatusTilePatterns
+	call ClearSprites
+	call RunDefaultPaletteCommand
+
+	hlcoord 5, 6
+	ld b, 4 ; CHS: one row taller, the options one row down for two-row glyphs
+	ld c, 9
+	call TextBoxBorder
+
+	hlcoord 7, 8
+	ld de, DebugMenuOptions
+	call PlaceString
+
+	ld a, TEXT_DELAY_MEDIUM
+	ld [wOptions], a
+
+	ld a, PAD_A | PAD_B | PAD_START
+	ld [wMenuWatchedKeys], a
+	xor a
+	ld [wMenuJoypadPollCount], a
+	inc a
+	ld [wMaxMenuItem], a
+	ld a, 8
+	ld [wTopMenuItemY], a
+	ld a, 6
+	ld [wTopMenuItemX], a
+	xor a
+	ld [wCurrentMenuItem], a
+	ld [wLastMenuItem], a
+	ld [wMenuWatchMovingOutOfBounds], a
+
+	call HandleMenuInput
+	bit B_PAD_B, a
+	jp nz, DisplayTitleScreen
+
+	ld a, [wCurrentMenuItem]
+	and a ; FIGHT?
+	jp z, TestBattle
+
+	; DEBUG
+	ld hl, wStatusFlags6
+	set BIT_DEBUG_MODE, [hl]
+	jp StartNewGameDebug
+
+DebugMenuOptions:
+	db   "FIGHT"
+	next "DEBUG@"
+ELSE
 	ret
+ENDC
 
 TestBattle: ; unreferenced debug leftover
 	call GBPalNormal
