@@ -830,8 +830,8 @@ FaintEnemyPokemon:
 	hlcoord 12, 5
 	decoord 12, 6
 	call SlideDownFaintedMonPic
-	hlcoord 1, 0
-	lb bc, 4, 10
+	hlcoord 0, 0 ; CHS: column 0 too, where a 5-hanzi enemy name starts (was 1, 0)
+	lb bc, 4, 11 ; CHS (was 4, 10)
 	call ClearScreenArea
 	ld a, [wIsInBattle]
 	dec a
@@ -1478,8 +1478,8 @@ EnemySendOut:
 	call DrawPlayerHUDAndHPBar ; CHS: the party menu's text took the DFS cache entries of its name (pokeredCHS)
 .next4
 	call ClearSprites
-	hlcoord 1, 0
-	lb bc, 4, 10
+	hlcoord 0, 0 ; CHS: column 0 too, where a 5-hanzi enemy name starts (was 1, 0)
+	lb bc, 4, 11 ; CHS (was 4, 10)
 	call ClearScreenArea
 	ld b, SET_PAL_BATTLE
 	call RunPaletteCommand
@@ -1964,15 +1964,15 @@ DrawPlayerHUDAndHPBar:
 DrawEnemyHUDAndHPBar:
 	xor a
 	ldh [hAutoBGTransferEnabled], a
-	hlcoord 1, 0
-	lb bc, 4, 11
+	hlcoord 0, 0 ; CHS: from column 0, where a 5-hanzi name starts (was 1, 0)
+	lb bc, 4, 12 ; CHS (was 4, 11)
 	call ClearScreenArea
 	callfar PlaceEnemyHUDTiles
 	ld de, wEnemyMonNick
 	hlcoord 2, 1
 	call CenterMonName
 	call PlaceString
-	call FitHUDName ; CHS
+	call FitEnemyHUDName ; CHS
 	ld h, b
 	ld l, c
 	push hl
@@ -2093,14 +2093,14 @@ RedrawPlayerHUDName::
 
 RedrawEnemyHUDName::
 ; CHS: the same for the enemy's HUD (DrawEnemyHUDAndHPBar's name line)
-	hlcoord 1, 0
-	lb bc, 2, 11
+	hlcoord 0, 0
+	lb bc, 2, 12
 	call ClearScreenArea
 	ld de, wEnemyMonNick
 	hlcoord 2, 1
 	call CenterMonName
 	call PlaceString
-	call FitHUDName
+	call FitEnemyHUDName
 	ld h, b
 	ld l, c
 	push hl
@@ -2123,6 +2123,18 @@ RedrawHUDNameLevel:
 	inc c
 .print
 	jp PrintLevelCommon
+
+FitEnemyHUDName:
+; CHS: the enemy's name moves two tiles left (to column 0) if wider than 6
+; tiles, so that its level ends by column 10: column 11 (rows 0-6) is where
+; SlideTrainerPicOffScreen's slide to the right copies from, and a level digit
+; there was copied across the trainer pic's place ("111111111")
+	push hl
+	call FitHUDName
+	pop hl
+	ret c ; not moved
+	dec hl
+	; fall through: one more tile left
 
 FitHUDName:
 ; CHS: hl = the name's start, bc = after it (PlaceString). The HUD names start
@@ -6950,8 +6962,8 @@ _InitBattleCommon:
 	hlcoord 9, 7
 	lb bc, 5, 10
 	call ClearScreenArea
-	hlcoord 1, 0
-	lb bc, 4, 10
+	hlcoord 0, 0 ; CHS: column 0 too, where a 5-hanzi enemy name starts (was 1, 0)
+	lb bc, 4, 11 ; CHS (was 4, 10)
 	call ClearScreenArea
 	call ClearSprites
 	ld a, [wIsInBattle]
