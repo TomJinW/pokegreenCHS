@@ -47,8 +47,8 @@ CeladonMart3FClerkText:
 	text_end
 
 .ReceivedTM18Text:
-	text "<PLAYER>从店员"
-	line "那里得到了@"
+	text "<PLAYER>从店员那里"
+	line "得到了@"
 	text_ram wStringBuffer
 	text "！@"
 	sound_get_item_1
