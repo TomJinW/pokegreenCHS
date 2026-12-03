@@ -52,8 +52,8 @@ FuchsiaGoodRodHouseFishingGuruText:
 	text_end
 
 .UnusedText:
-	para "钓鱼才是"
-	line "男人的浪漫！"
+	para "钓鱼就是"
+	line "属于大人的浪漫！"
 
 	para "破旧钓竿只能"
 	line "钓到鲤鱼王，"

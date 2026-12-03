@@ -207,10 +207,10 @@ StartBattle:
 	jr EnemyRan ; if b was greater than the random value, the enemy runs
 
 .outOfSafariBallsText
-	text "广播：『叮咚！"
+	text "广播：叮咚～"
 
-	para "狩猎球"
-	line "已经全部用完了！』"
+	para "你的狩猎球"
+	line "全部都用完了！"
 	prompt
 
 .playerSendOutFirstMon

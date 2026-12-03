@@ -148,8 +148,8 @@ FuchsiaGymKogaSoulBadgeInfoText:
 	text_end
 
 FuchsiaGymKogaReceivedTM06Text:
-	text "<PLAYER>从阿桔"
-	line "那里得到了@"
+	text "<PLAYER>从阿桔那里"
+	line "得到了@"
 	text_ram wStringBuffer
 	text "！@"
 	sound_get_key_item

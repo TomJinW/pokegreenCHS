@@ -239,16 +239,14 @@ StartMenu_Pokemon::
 	line "#中心。"
 	done
 .cannotUseTeleportNowText
-	text "这里无法使用@"
 	text_ram wNameBuffer
-	text "的"
-	line "瞬间移动！"
+	text_start
+	line "不能在这里使用瞬间移动！"
 	prompt
 .cannotFlyHereText
-	text "这里无法使用@"
 	text_ram wNameBuffer
-	text "的"
-	line "飞翔！"
+	text_start
+	line "不能在这里飞翔！"
 	prompt
 .softboiled
 	ld hl, wPartyMon1MaxHP

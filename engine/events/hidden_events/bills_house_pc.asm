@@ -49,8 +49,8 @@ BillsHouseMonitorText::
 	text_end
 
 BillsHouseInitiatedText::
-	text "<PLAYER>启动了传送装置的"
-	line "分离程序！@"
+	text "<PLAYER>启动了"
+	line "传送机器的分离程序！@"
 	text_promptbutton
 	text_asm
 	ld a, SFX_STOP_ALL_MUSIC
