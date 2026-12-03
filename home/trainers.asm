@@ -372,7 +372,7 @@ GetSavedEndBattleTextPointer::
 
 TrainerEndBattleText::
 	text_ram wNameBuffer
-	text "『@"
+	text "：@" ; CHS (was 『): the Chinese lines have no 』 to close it
 	text_asm
 	call GetSavedEndBattleTextPointer
 	call TextCommandProcessor
