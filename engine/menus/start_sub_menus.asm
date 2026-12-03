@@ -453,6 +453,7 @@ StartMenu_Item::
 	jp z, .partyMenuNotDisplayed
 	call GBPalWhiteOutWithDelay3
 	call RestoreScreenTilesAndReloadTilePatterns
+	farcall PrintSafariZoneSteps ; CHS: the party menu took its 球's DFS cache entry (pokeredCHS)
 	pop af
 	ld [wUpdateSpritesEnabled], a
 	jp StartMenu_Item
