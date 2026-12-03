@@ -24,7 +24,7 @@ PlayerPCMenu:
 	call LoadScreenTilesFromBuffer2
 	hlcoord 0, 0
 	ld b, $8
-	ld c, $a
+	ld c, $9 ; CHS: one column narrower, right after the 4-hanzi entries (was $a)
 	call TextBoxBorder
 	call UpdateSprites
 	hlcoord 2, 2
