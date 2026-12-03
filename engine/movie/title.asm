@@ -340,22 +340,26 @@ INCLUDE "data/pokemon/title_mons.asm"
 
 ; prints version text (red, green)
 PrintGameVersionOnTitleScreen:
-IF DEF(_RED)
-	hlcoord 7, 8
-ENDC
-IF DEF(_GREEN)
-	hlcoord 6, 8
-ENDC
+; CHS: one 16x16 hanzi, 红 or 绿, centered (gfx/title/rg_version.png;
+; ai_misc/gen_title_version_g1.py), instead of "Red/Green Version" at 7/6, 8
+	hlcoord 9, 8
 	ld de, VersionOnTitleScreenText
+	call PlaceString
+	hlcoord 9, 9
+	ld de, VersionOnTitleScreenText2
 	jp PlaceString
 
 ; these point to special tiles specifically loaded for that purpose and are not usual text
 VersionOnTitleScreenText:
 IF DEF(_RED)
-	db $60, $61, $7F, $65, $66, $67, $68, $69, "@" ; "Red Version"
+	db $60, $61, "@" ; 红, upper half
+VersionOnTitleScreenText2:
+	db $64, $65, "@" ; 红, lower half
 ENDC
 IF DEF(_GREEN)
-	db $62, $63, $64, $7F, $65, $66, $67, $68, $69, "@" ; "Green Version"
+	db $62, $63, "@" ; 绿, upper half
+VersionOnTitleScreenText2:
+	db $66, $67, "@" ; 绿, lower half
 ENDC
 
 DebugNewGamePlayerName:
