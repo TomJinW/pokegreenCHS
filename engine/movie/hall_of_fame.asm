@@ -248,16 +248,9 @@ HoFDisplayPlayerStats:
 HoFPrintTextAndDelay:
 	call PrintText
 	ld c, 120
-	call DelayFrames ; BUG: it should be jp
-; On return from DelayFrames, falls through and starts reading HoFPlayTimeText
-; as code. The resulting sequence is 8 bytes long:
-;		ld b, d
-;		and a
-;		add c
-;		inc l
-;		or [hl]
-;		sbc $50
-;		ret
+	jp DelayFrames ; CHS: was call (BUG), which fell through into
+; HoFPlayTimeText and ran it as code: the Japanese bytes happened to end with a
+; ret, the Chinese ones start with jr $6c and skip the credits
 
 HoFPlayTimeText:
 	db "游戏时间@"

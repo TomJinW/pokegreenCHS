@@ -40,16 +40,11 @@ DisplayDexRating:
 	ldh a, [hDexRatingNumMonsOwned]
 	ld [de], a
 	inc de
-.copyRatingTextLoop
-	ld a, [hli]
-	cp '<DONE>'
-	jr z, .doneCopying
-	ld [de], a
-	inc de
-	jr .copyRatingTextLoop
-.doneCopying
-	ld [de], a
-	ret
+; CHS: the rating texts are text_far stubs now: copy one (the Japanese ones
+; were inline, and this copied them up to their done; on a stub it copied ROM up
+; to a random $57, over wJoyIgnore, which then ignored A after the credits)
+	ld bc, DexRatingText_Own10To19 - DexRatingText_Own0To9
+	jp CopyData
 
 DexCompletionText:
 	text_far _DexCompletionText
@@ -78,6 +73,7 @@ DexRatingText_Own0To9:
 	text_end
 
 DexRatingText_Own10To19:
+	ASSERT DexRatingText_Own10To19 - DexRatingText_Own0To9 == 5 ; text_far, text_end
 	text_far _DexRatingText_Own10To19
 	text_end
 
