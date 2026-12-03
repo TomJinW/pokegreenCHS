@@ -325,6 +325,10 @@ StartMenu_Item::
 	call PrintText
 	jr .exitMenu
 .notInCableClubRoom
+; CHS (pokeredCHS): erase the start menu text left outside the item list box,
+; so that its glyphs leave the DFS cache
+	ld b, 1
+	call .clearStartMenuText
 	ld bc, wNumBagItems
 	ld hl, wListPointer
 	ld a, c
@@ -341,10 +345,27 @@ StartMenu_Item::
 	ld [wBagSavedMenuItem], a
 	jr nc, .choseItem
 .exitMenu
-	call LoadScreenTilesFromBuffer2
+; CHS: the start menu restored from buffer 2 may show glyphs the item list
+; has replaced in the DFS cache: blank its text until it is redrawn
+	call LoadScreenTilesFromBuffer2DisableBGTransfer
+	ld b, 12
+	call .clearStartMenuText
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
 	call LoadTextBoxTilePatterns
 	call UpdateSprites
 	jp RedisplayStartMenu
+.clearStartMenuText
+; CHS: blank columns 13-18 of b rows from row 1, and rows 13-14 too if the
+; start menu has the Pokédex (they are below the item list box)
+	hlcoord 13, 1
+	ld c, 6
+	call ClearScreenArea
+	CheckEvent EVENT_GOT_POKEDEX
+	ret z
+	hlcoord 13, 13
+	lb bc, 2, 6
+	jp ClearScreenArea
 .choseItem
 ; erase menu cursor (blank each tile in front of an item name)
 	ld a, '　'
