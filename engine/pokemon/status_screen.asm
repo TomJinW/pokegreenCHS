@@ -289,7 +289,13 @@ PrintStatsBox:
 	add hl, de
 	ret
 
-.StatsText:
+PlaceLevelUpStatsBoxLabels::
+; CHS: for LearnMove_RestoreScreen
+	hlcoord 11, 4
+	ld de, PrintStatsBox.StatsText
+	jp PlaceString
+
+PrintStatsBox.StatsText:
 	db   "攻击"
 	next "防御"
 	next "速度"

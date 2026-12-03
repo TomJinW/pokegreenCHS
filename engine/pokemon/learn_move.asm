@@ -143,7 +143,7 @@ TryingToLearn:
 	ld [hl], 0 ; wLastMenuItem
 	call HandleMenuInput
 	push af
-	call LoadScreenTilesFromBuffer1
+	call LearnMove_RestoreScreen ; CHS (was LoadScreenTilesFromBuffer1)
 	pop af
 	pop hl
 	bit B_PAD_B, a
@@ -172,6 +172,31 @@ TryingToLearn:
 	jr .loop
 .cancel
 	scf
+	ret
+
+LearnMove_RestoreScreen:
+; CHS: the question and the move names took DFS cache entries that the saved
+; screen still shows: restore it with the BG transfer off, clear the text box's
+; old text, and print the level-up stats box's labels again if it is there
+	xor a
+	ldh [hAutoBGTransferEnabled], a
+	ld hl, wTileMapBackup
+	decoord 0, 0
+	ld bc, SCREEN_AREA
+	call CopyData
+	hlcoord 1, 13
+	lb bc, 4, 18
+	call ClearScreenArea
+	ld a, [wTileMap + 2 * SCREEN_WIDTH + 9]
+	cp '┌' ; PrintStatsBox's LEVEL_UP_STATS_BOX at 9, 2?
+	jr nz, .done
+	ld a, [wTileMap + 2 * SCREEN_WIDTH + 19]
+	cp '┐'
+	jr nz, .done
+	farcall PlaceLevelUpStatsBoxLabels
+.done
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
 	ret
 
 LearnedMove1Text:
