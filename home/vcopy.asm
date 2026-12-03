@@ -383,6 +383,9 @@ UpdateMovingBgTiles::
 	ldh a, [hTileAnimations]
 	and a
 	ret z
+	ldh a, [hDFSPartyStaticTiles] ; CHS: the party menu's names are in the
+	and a                         ; map tiles, $03 and $14 among them
+	ret nz
 
 	ldh a, [hMovingBGTilesCounter1]
 	inc a

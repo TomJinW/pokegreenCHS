@@ -867,6 +867,8 @@ INCLUDE "data/tilesets/bike_riding_tilesets.asm"
 
 ; load the tile pattern data of the current tileset into VRAM
 LoadTilesetTilePatternData::
+	xor a ; CHS: the party menu's names (DFSStaticizePartyName) are gone
+	ldh [hDFSPartyStaticTiles], a
 	ld a, [wTilesetGfxPtr]
 	ld l, a
 	ld a, [wTilesetGfxPtr + 1]
