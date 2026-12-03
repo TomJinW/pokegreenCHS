@@ -146,15 +146,15 @@ BillsPCMenu:
 	ld [wPlayerMonNumber], a
 	ld hl, WhatText
 	call PrintText
-	hlcoord 9, 14
+	hlcoord 13, 14 ; CHS: "盒子 N" in a smaller box (pokeredCHS; was 9, 14)
 	ld b, 2
-	ld c, 9
+	ld c, 5 ; CHS (was 9)
 	call TextBoxBorder
 	ld a, [wCurrentBoxNum]
 	and BOX_NUM_MASK
 	add '１'
 	ldcoord_a 18, 16
-	hlcoord 10, 16
+	hlcoord 14, 16 ; CHS (was 10, 16)
 	ld de, BoxNoPCText
 	call PlaceString
 	ld a, 1
@@ -314,6 +314,21 @@ DisplayMonListMenu:
 	ld [wNameListType], a
 	ld a, [wPartyAndBillsPCSavedMenuItem]
 	ld [wCurrentMenuItem], a
+; CHS: clear the text of Bill's menu (the list box covers the rest of it) and
+; of the text box, so that their glyphs leave the DFS cache (pokeredCHS)
+	hlcoord 1, 1
+	lb bc, 10, 12
+	call ClearScreenArea
+	hlcoord 1, 13
+	lb bc, 4, 11
+	call ClearScreenArea
+	ld a, [wTileMap + 14 * SCREEN_WIDTH + 13]
+	cp '┌' ; the box number box (from BillsPCMenu)?
+	jr z, .clearedTextBox
+	hlcoord 12, 13 ; no: the rest of the text (BillsPCRelease's question)
+	lb bc, 4, 7
+	call ClearScreenArea
+.clearedTextBox
 	call DisplayListMenuID
 	ld a, [wCurrentMenuItem]
 	ld [wPartyAndBillsPCSavedMenuItem], a
@@ -327,7 +342,7 @@ BillsPCMenuText:
 	next "再见@"
 
 BoxNoPCText:
-	db "当前盒子@"
+	db "盒子@" ; CHS (pokeredCHS; was "当前盒子")
 
 KnowsHMMove::
 ; returns whether mon with party index [wWhichPokemon] knows an HM move
@@ -360,6 +375,10 @@ HMMoveArray:
 INCLUDE "data/moves/hm_moves.asm"
 
 DisplayDepositWithdrawMenu:
+	call PlaceDepositWithdrawMenu ; CHS: also redrawn after the stats
+	jr DisplayDepositWithdrawMenu_SetMenu
+
+PlaceDepositWithdrawMenu:
 	hlcoord 11, 10
 	ld b, 6
 	ld c, 7
@@ -374,7 +393,9 @@ DisplayDepositWithdrawMenu:
 	call PlaceString
 	hlcoord 13, 14
 	ld de, StatsCancelPCText
-	call PlaceString
+	jp PlaceString
+
+DisplayDepositWithdrawMenu_SetMenu:
 	ld hl, wTopMenuItemY
 	ld a, 12
 	ld [hli], a ; wTopMenuItemY
@@ -417,13 +438,61 @@ DisplayDepositWithdrawMenu:
 	ld a, BOX_DATA
 .next2
 	ld [wMonDataLocation], a
+	ld hl, wListPointer ; CHS: the status screen changes the list (its moves)
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	push hl
 	predef StatusScreen
 	predef StatusScreen2
-	call LoadScreenTilesFromBuffer1
+	pop hl
+	ld a, l
+	ld [wListPointer], a
+	ld a, h
+	ld [wListPointer + 1], a
+	call RedrawMonListAndDepositWithdrawMenu ; CHS (was LoadScreenTilesFromBuffer1)
 	call ReloadTilesetTilePatterns
 	call RunDefaultPaletteCommand
 	call LoadGBPal
 	jr .loop
+
+RedrawMonListAndDepositWithdrawMenu:
+; CHS: the status screen has replaced the DFS cache, so the screen saved in
+; buffer 1 shows wrong glyphs: restore it with the screen white and the BG
+; transfer off, and print its Chinese again (the list and the submenu; Bill's
+; menu and the text box were cleared when the list opened)
+	call GBPalWhiteOut
+	xor a
+	ldh [hAutoBGTransferEnabled], a
+	ld hl, wTileMapBackup
+	decoord 0, 0
+	ld bc, SCREEN_AREA
+	call CopyData
+	hlcoord 12, 11 ; the submenu's text, before the list takes cache entries
+	lb bc, 6, 7
+	call ClearScreenArea
+	xor a ; PCPOKEMONLISTMENU (the status screen changes it)
+	ld [wListMenuID], a
+	ld a, [wChosenMenuItem] ; the list's scroll offset: the chosen mon - its row
+	ld b, a
+	ld a, [wWhichPokemon] ; (PrintListMenuEntries uses it)
+	push af
+	sub b
+	ld [wListScrollOffset], a
+	call PrintListMenuEntries
+	xor a ; as DisplayDepositWithdrawMenu left it
+	ld [wListScrollOffset], a
+	pop af
+	ld [wWhichPokemon], a
+	ld a, [wChosenMenuItem] ; the list's cursor, which PrintListMenuEntries cleared
+	hlcoord 5, 4
+	ld bc, 2 * SCREEN_WIDTH
+	call AddNTimes
+	ld [hl], '▷'
+	call PlaceDepositWithdrawMenu ; PrintListMenuEntries cleared its top too
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
+	jp Delay3
 
 DepositPCText:  db "寄放@"
 WithdrawPCText: db "取出@"
