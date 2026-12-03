@@ -1020,7 +1020,7 @@ GeodudeDexEntry:
 	dw _GeodudeDexEntry ; CHS: the text is far (PlaceDexText)
 
 PorygonDexEntry:
-	db "虚拟@"
+	db "CG@" ; CHS: Red/Green シージー (pokeredCHS ＣＧ; Blue has 虚拟); DFS letters, as tiles $60-$78 are the Pokédex's
 	db 8
 	dw 365
 	dw _PorygonDexEntry ; CHS: the text is far (PlaceDexText)
