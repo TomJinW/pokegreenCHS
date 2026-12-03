@@ -11,8 +11,8 @@
 ;   the original names the English name; the received names become our own
 ;   name of each species (GetMonNameForNickname). Nicknames are not kept.
 ; - Nothing sent holds $14-$16 or $fd-$ff, which the other game's link code or
-;   pokeredCHS's text treat specially: the name tables have none, and OT name
-;   bytes among them become spaces.
+;   pokeredCHS's text treat specially: the name tables have none, OT names go
+;   only up to their '@', and LinkOverseas_SafeByte guards their bytes.
 ; The European/American party data is built and received in wOverworldMap,
 ; which ReturnToCableClubRoom loads again (LoadMapData).
 
@@ -38,25 +38,35 @@ LinkOverseas_PrepSendParty::
 	ld hl, wPartyCount
 	ld bc, 1 + PARTY_LENGTH + 1 + PARTY_LENGTH * PARTYMON_STRUCT_LENGTH
 	call CopyData
-; OT names as they are, '@'-padded to 11 bytes
+; OT names as they are up to their '@', then '@' up to 11 bytes (what follows
+; the '@' in our 6 bytes is never sent)
 	ld hl, wPartyMonOT
 	ld b, PARTY_LENGTH
 .ot
-	ld c, NAME_LENGTH
+	push hl
+	ld c, OVERSEAS_NAME_LENGTH
 .otByte
 	ld a, [hli]
+	cp '@'
+	jr z, .otPad
 	call LinkOverseas_SafeByte
 	ld [de], a
 	inc de
 	dec c
-	jr nz, .otByte
+	ld a, c
+	cp OVERSEAS_NAME_LENGTH - (NAME_LENGTH - 1)
+	jr nz, .otByte ; at most NAME_LENGTH - 1 characters
 	ld a, '@'
-	ld c, OVERSEAS_NAME_LENGTH - NAME_LENGTH
 .otPad
 	ld [de], a
 	inc de
 	dec c
 	jr nz, .otPad
+	pop hl
+	ld a, b
+	ld bc, NAME_LENGTH
+	add hl, bc
+	ld b, a
 	dec b
 	jr nz, .ot
 ; Pokémon names
@@ -90,7 +100,9 @@ LinkOverseas_PrepSendParty::
 	ret
 
 LinkOverseas_SafeByte:
-; a = a byte the other game can take: $14-$16 and $fd-$ff become a space
+; a = a byte the other game can take: $14-$16 and $fd-$ff become a space.
+; Real characters never are: the Japanese charmap leaves $14-$18 unused (ド is
+; $13, バ $19) and $fd-$ff are digits, which names cannot have.
 	cp $14
 	ret c
 	cp $17
