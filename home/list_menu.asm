@@ -471,7 +471,7 @@ PrintListMenuEntries::
 	and a ; is the item unsellable?
 	jr nz, .skipPrintingItemQuantity ; if so, don't print the quantity
 	push hl
-	ld bc, 9 ; 9 columns right
+	ld bc, 10 ; 10 columns right ; CHS: after 6 hanzi-wide names (PP多项全补剂) (was 9)
 	add hl, bc
 	ld a, '×'
 	ld [hli], a
