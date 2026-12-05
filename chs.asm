@@ -36,6 +36,6 @@ SECTION "Link Overseas", ROMX
 INCLUDE "engine/link/link_overseas.asm"
 
 
-; The last byte of bank $7F: the ROM is 2 MB (128 banks), the most an MBC3 maps.
-SECTION "ROM Size", ROMX[$7FFF], BANK[$7F]
+; The last byte of bank $3F: the ROM is 1 MB (64 banks).
+SECTION "ROM Size", ROMX[$7FFF], BANK[$3F]
 	db $ff

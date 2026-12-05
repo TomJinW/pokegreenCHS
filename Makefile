@@ -194,7 +194,7 @@ endif
 
 RGBLINKFLAGS += -d -p 0
 
-# CHS: MBC3 (no RTC) and 2 MB (the "ROM Size" section in chs.asm), 32 KB SRAM as in the original
+# CHS: MBC3 (no RTC) and 1 MB (the "ROM Size" section in chs.asm), 32 KB SRAM as in the original
 RGBFIXFLAGS += -sv -k 01 -l 0x33 -m MBC3+RAM+BATTERY -r 03 -p 0
 pokered.gb:        RGBFIXFLAGS += -n 0 -t "POKEMON RED"
 pokegreen.gb:      RGBFIXFLAGS += -n 0 -t "POKEMON GREEN"
