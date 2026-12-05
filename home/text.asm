@@ -187,6 +187,7 @@ PlaceNameToken:
 NullChar::
 	ld b, h
 	ld c, l
+	call DecreaseDFSStack ; CHS: this leaves PlaceString without its "@"
 	pop hl
 	; A "<NULL>" character in a printed string
 	; displays an error message with the current value
