@@ -641,8 +641,8 @@ FontAB:
 ; glyphs of each lead byte: second bytes $00-$7f, then $80-$ff
 ; (lead bytes that are not used point to DFS_C_01)
 	fontab 01, 01, 02, 03, 04, 01, 01, 01, 01, 01, 01, 01, 01, 01, 01, 01 ; $00-$0f
-	fontab 01, 01, 01, 01, 14, 15, 16, 17, 18, 01, 01, 01, 01, 01, 01, 01 ; $10-$1f
-	fontab 20, 21, 22 ; $20-$22 ($21: second bytes below $80 only)
+	fontab 01, 01, 01, 01, 01, 01, 01, 17, 18, 01, 01, 01, 01, 1D, 01, 01 ; $10-$1f
+	fontab 20, 21, 22, 01, 24, 25 ; $20-$25 ($21: second bytes below $80 only)
 
 Send4RawFontTo8FontLeft:
 	ld hl, sDFS8Font

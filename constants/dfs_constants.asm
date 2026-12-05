@@ -1,7 +1,7 @@
 ; CHS: dynamic font (DFS) constants, as in pokegoldjpn (CHS branch), which
 ; follows pokegoldCHS (dfs/dfs.asm).
 
-; Lead bytes of the two-byte Chinese codes: $01-$04, $14-$18, $20, $22
+; Lead bytes of the two-byte Chinese codes: $01-$04, $17, $18, $1d, $20, $22, $24, $25
 ; (IsDFSLeadByte), codes the Japanese charmap leaves unused; glyphs in
 ; gfx/chs_font. Their second bytes are $01-$4A and $60-$FC, but never $14-$16
 ; or $FD-$FF.
