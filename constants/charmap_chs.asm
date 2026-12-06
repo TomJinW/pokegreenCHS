@@ -2,7 +2,7 @@
 ; plus the hanzi only Gen 1 texts use); characters charmap.asm already maps are commented out.
 ; CHS: two-byte codes of the dynamic-font (DFS) characters, in the default
 ; charmap. Generated with gfx/chs_font/*.bin (same code table): lead bytes
-; $01-$04, $17, $18, $1d, $20, $22, $24, $25; second bytes $01-$4A and $60-$FF; lead byte $21 with
+; $01-$04, $17, $18, $1d, $1f, $20, $22, $24, $25; second bytes $01-$4A and $60-$FF; lead byte $21 with
 ; second bytes $01-$4A and $60-$7F ($21 $80-$FF is the 8x8 font, charmap CHS8).
 ; Characters charmap.asm already maps to one byte keep that byte; their
 ; two-byte codes are only in the comments below. The Japanese ？！。 are
@@ -2617,5 +2617,91 @@
 	charmap "<PP单>", $21, $7b
 	charmap "<单项>", $21, $7c
 	charmap "<小补>", $21, $7d
+	; lead byte $1F: characters added since 2026-12-05 (pokegoldjpn chs_tools extra_1f.tsv)
+	charmap "妍", $1f, $01
+	charmap "玲", $1f, $02
+	charmap "孟", $1f, $03
+	charmap "轲", $1f, $04
+	charmap "艾", $1f, $05
+	charmap "岚", $1f, $06
+	charmap "裁", $1f, $07
+	charmap "丧", $1f, $08
+	charmap "骋", $1f, $09
+	charmap "坠", $1f, $0a
+	charmap "瀚", $1f, $0b
+	charmap "庞", $1f, $0c
+	charmap "综", $1f, $0d
+	charmap "衰", $1f, $0e
+	charmap "陡", $1f, $0f
+	charmap "侣", $1f, $10
+	charmap "纷", $1f, $11
+	charmap "企", $1f, $12
+	charmap "黎", $1f, $13
+	charmap "怡", $1f, $17
+	charmap "噼", $1f, $18
+	charmap "亿", $1f, $19
+	charmap "缭", $1f, $1a
+	charmap "官", $1f, $1b
+	charmap "脾", $1f, $1c
+	charmap "糙", $1f, $1d
+	charmap "祖", $1f, $1e
+	charmap "嫩", $1f, $1f
+	charmap "凿", $1f, $20
+	charmap "荫", $1f, $21
+	charmap "狡", $1f, $22
+	charmap "腐", $1f, $23
+	charmap "艳", $1f, $24
+	charmap "熬", $1f, $25
+	charmap "痨", $1f, $26
+	charmap "棚", $1f, $27
+	charmap "腔", $1f, $28
+	charmap "痴", $1f, $29
+	charmap "症", $1f, $2a
+	charmap "眯", $1f, $2b
+	charmap "皆", $1f, $2c
+	charmap "挚", $1f, $2d
+	charmap "摧", $1f, $2e
+	charmap "蹭", $1f, $2f
+	charmap "纠", $1f, $30
+	charmap "钦", $1f, $31
+	charmap "犊", $1f, $32
+	charmap "沮", $1f, $33
+	charmap "愣", $1f, $34
+	charmap "唐", $1f, $35
+	charmap "勾", $1f, $36
+	charmap "渊", $1f, $37
+	charmap "匆", $1f, $38
+	charmap "瞥", $1f, $39
+	charmap "飒", $1f, $3a
+	charmap "梭", $1f, $3b
+	charmap "挪", $1f, $3c
+	charmap "溅", $1f, $3d
+	charmap "拢", $1f, $3e
+	charmap "骄", $1f, $3f
+	charmap "咖", $1f, $40
+	charmap "啡", $1f, $41
+	charmap "夕", $1f, $42
+	charmap "串", $1f, $43
+	charmap "拨", $1f, $44
+	charmap "瓶", $1f, $45
+	charmap "召", $1f, $46
+	charmap "盼", $1f, $47
+	charmap "县", $1f, $48
+	charmap "辑", $1f, $49
+	charmap "址", $1f, $4a
+	charmap "川", $1f, $60
+	charmap "冈", $1f, $61
+	charmap "府", $1f, $62
+	charmap "崎", $1f, $63
+	charmap "袖", $1f, $64
+	charmap "茨", $1f, $65
+	charmap "媛", $1f, $66
+	charmap "阪", $1f, $67
+	charmap "岐", $1f, $68
+	charmap "阜", $1f, $69
+	charmap "埼", $1f, $6a
+	charmap "佐", $1f, $6b
+	charmap "栃", $1f, $6c
+	charmap "潟", $1f, $6d
 
 	charmap "<WSP>", $21, $44 ; the full-width space as a 12x12 character

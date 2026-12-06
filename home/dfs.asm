@@ -3,7 +3,7 @@
 
 IsDFSLeadByte::
 ; Return carry if a is a lead byte of the two-byte Chinese codes
-; ($01-$04, $17, $18, $1d, $20, $22, $24, $25, and $21: 12x12 below second byte
+; ($01-$04, $17, $18, $1d, $1f, $20, $22, $24, $25, and $21: 12x12 below second byte
 ; $80, the 8x8 font from $80). a is preserved.
 ; ($1d, $24, $25 were $14-$16, the Japanese Crystal's <PLAY_G>, <MOBILE>, <CR>.)
 	assert DFS_FONT8_LEAD == $21
@@ -18,6 +18,8 @@ IsDFSLeadByte::
 	jr .yes ; $20-$22
 .below_20
 	cp $1d
+	jr z, .yes
+	cp $1f ; CHS: since 2026-12-05 (pokegoldjpn)
 	jr z, .yes
 	cp $19
 	ret nc

@@ -1,7 +1,7 @@
 ; CHS: dynamic-font (DFS) glyphs, 12x12 1bpp, 18 bytes each (format as in
 ; pokegoldCHS). DFS_C_<lead>_L holds second bytes $00-$7F of that lead byte,
 ; DFS_C_<lead>_H second bytes $80-$FF; glyph = label + (second & $7F) * 18.
-; Lead bytes $01-$04, $17, $18, $1d, $20, $22, $24, $25; second bytes $01-$4A and $60-$FC,
+; Lead bytes $01-$04, $17, $18, $1d, $1f, $20, $22, $24, $25; second bytes $01-$4A and $60-$FC,
 ; except $14-$16.
 ; Lead byte $21: second bytes $01-$4A (except $14-$16) and $60-$7E only (its $80-$FF are the
 ; 8x8 font CHSFont8), so DFS_C_21_H is DFS_C_21_L.
@@ -72,3 +72,10 @@ INCBIN "gfx/chs_font/ChineseFonts_22_H.bin"
 DFS_C_21_L::
 DFS_C_21_H:: ; unused: $21 $80-$FF is the 8x8 font
 INCBIN "gfx/chs_font/ChineseFonts_21_L.bin"
+
+; CHS: lead byte $1F (2026-12-05); the banks above are full (layout.link)
+SECTION "Chinese Fonts 5", ROMX
+DFS_C_1F_L::
+INCBIN "gfx/chs_font/ChineseFonts_1F_L.bin"
+DFS_C_1F_H::
+INCBIN "gfx/chs_font/ChineseFonts_1F_H.bin"
