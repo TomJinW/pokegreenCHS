@@ -367,17 +367,4 @@ INCLUDE "data/pokemon/jp_name_tokens.asm"
 	jp_name_token "マチス", "马志士" ; Lt. Surge (wGymLeaderName, NAME_LENGTH)
 	jp_name_token "ゆうれ", "幽灵" ; the ghost (wEnemyMonNick)
 	jp_name_token "けつばん", "缺号" ; the glitch species (GetMonName)
-	; in-game trade nicknames: the trades give the Japanese names as they are
-	; (data/events/trades.asm); these tokens, which an older build gave,
-	; show the same Japanese names
-	jp_name_token "テリー", "テリー"
-	jp_name_token "バリバリ", "バリバリ"
-	jp_name_token "ピピん", "ピピん"
-	jp_name_token "パウーン", "パウーン"
-	jp_name_token "おしょう", "おしょう"
-	jp_name_token "なめぞう", "なめぞう"
-	jp_name_token "まさこ", "まさこ"
-	jp_name_token "おマル", "おマル"
-	jp_name_token "リンダ", "リンダ"
-	jp_name_token "チャッピ", "チャッピー"
 	db -1 ; end
