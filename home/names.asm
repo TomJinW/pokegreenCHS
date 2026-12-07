@@ -17,33 +17,8 @@ GetMonName::
 	ld c, $c0
 .token
 	push hl
-	ld a, [wNamedObjectIndex] ; internal index
-	dec a
-	ld e, a
-	ld d, 0
-	ld hl, PokedexOrder
-	add hl, de
-	ld a, BANK(PokedexOrder)
-	call DFSGetFarByte
-	and a
-	jr z, .glitch
-	ld b, a ; national Pokédex number
-	ld hl, wNameBuffer
-	ld a, MON_NAME_TOKEN
-	ld [hli], a
-	ld a, b
-	swap a
-	and $0f
-	or c
-	ld [hli], a
-	ld a, b
-	and $0f
-	or $80
-	ld [hli], a
-	ld a, $80
-	ld [hli], a
-	ld [hli], a
-	ld [hl], '@'
+	homecall_sf MakeMonNameToken ; CHS: in the Chinese names' bank (ROM0 is full)
+	jr c, .glitch
 	ld de, wNameBuffer
 	pop hl
 	pop bc

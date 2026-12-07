@@ -9,6 +9,8 @@
 ; JP_NAME_TOKEN (ぇ) and a Japanese name (up to NAME_TOKEN_JP_LENGTH
 ; characters) show its Chinese name from JPNameTokens (preset names).
 ; A save keeps only these Japanese bytes, so the Japanese games read it as is.
+; The low nibble byte is $9l instead of $8l for #092, #126 and #185, whose
+; $8l tokens read as unwanted words in the Japanese games (GetMonName).
 
 DEF MON_NAME_CHS_LENGTH EQU 11 ; up to 5 hanzi (10 bytes) and "@"
 
@@ -230,6 +232,51 @@ ParseMonNameToken::
 
 .not_token
 	scf
+	ret
+
+MakeMonNameToken::
+; CHS (GetMonName): the name token of species [wNamedObjectIndex] (internal
+; index) in wNameBuffer, c = $80 or $C0 for its high nibble byte; carry if the
+; species has no Pokédex number (a glitch species).
+	ld a, [wNamedObjectIndex] ; internal index
+	dec a
+	ld e, a
+	ld d, 0
+	ld hl, PokedexOrder
+	add hl, de
+	ld a, BANK(PokedexOrder)
+	call DFSGetFarByte
+	and a
+	scf
+	ret z ; a glitch species
+	ld b, a ; national Pokédex number
+	ld hl, wNameBuffer
+	ld a, MON_NAME_TOKEN
+	ld [hli], a
+	ld a, b
+	swap a
+	and $0f
+	or c
+	ld [hli], a
+; the low nibble byte is $8l, or $9l for the species whose $8l reads as an
+; unwanted Japanese word in the Japanese games (ParseMonNameToken takes both)
+	ld c, $80
+	ld a, b
+	cp DEX_GASTLY ; ぉカスアア
+	jr z, .avoid_word
+	cp DEX_MAGMAR ; ぉクソアア
+	jr nz, .low_nibble
+.avoid_word
+	ld c, $90
+.low_nibble
+	and $0f
+	or c
+	ld [hli], a
+	ld a, $80
+	ld [hli], a
+	ld [hli], a
+	ld [hl], '@'
+	and a ; nc
 	ret
 
 IsDefaultMonNickname::
