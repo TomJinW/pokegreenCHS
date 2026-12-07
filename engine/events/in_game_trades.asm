@@ -112,7 +112,11 @@ InGameTrade_DoTrade:
 	ld a, [wCurPartySpecies]
 	cp b
 	ld a, TRADETEXT_WRONG_MON
+IF DEF(_DEBUG) ; CHS: the debug build trades any species but the requested one (as pokegoldjpn)
+	jr z, .tradeFailed
+ELSE
 	jr nz, .tradeFailed ; jump if the selected mon's species is not the required one
+ENDC
 	ld a, [wWhichPokemon]
 	ld hl, wPartyMon1Level
 	ld bc, PARTYMON_STRUCT_LENGTH
