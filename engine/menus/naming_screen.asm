@@ -46,6 +46,11 @@ AskName:
 	ld a, [wStringBuffer]
 	cp '@'
 	ret nz
+; CHS: an empty name: the default again, as the naming screen's prompt
+; (GetMonName) replaced it in wNameBuffer with a token that follows the option
+	ld a, [wCurPartySpecies]
+	ld [wNamedObjectIndex], a
+	call GetMonNameForNickname ; keeps hl
 .declinedNickname
 	ld d, h
 	ld e, l
