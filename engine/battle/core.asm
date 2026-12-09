@@ -7174,12 +7174,10 @@ ReloadBattleMonPics:
 	ld [wCurPartySpecies], a
 	ld [wCurSpecies], a
 	call GetMonHeader
-	ld a, [wCurOpponent]
-	cp RESTLESS_SOUL
-	jr z, .ghost
+; CHS: not InitWildBattle's RESTLESS_SOUL case: once the Silph Scope has
+; unveiled Marowak (MarowakAnim), its own pic stays
 	call IsGhostBattle
 	jr nz, .loadFrontPic
-.ghost
 	ld hl, wMonHSpriteDim
 	ld a, $66
 	ld [hli], a
