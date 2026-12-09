@@ -242,7 +242,7 @@ LoadTownMap_Fly::
 	ld [hl], a
 	ret
 .pressedUp
-	decoord 9, 1
+	decoord 10, 1 ; CHS: the arrows' column (was 9, 1)
 	inc hl
 	ld a, [hl]
 	cp $ff
@@ -254,7 +254,7 @@ LoadTownMap_Fly::
 	ld hl, wFlyLocationsList
 	jp .townMapFlyLoop
 .pressedDown
-	decoord 9, 0
+	decoord 10, 0 ; CHS: the arrows' column (was 9, 0)
 	dec hl
 	ld a, [hl]
 	cp $ff
