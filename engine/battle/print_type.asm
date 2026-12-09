@@ -55,6 +55,7 @@ EraseType2Text:
 	call FillMemory
 	ld bc, SCREEN_WIDTH - 5
 	add hl, bc ; the text
+	ld a, '　' ; FillMemory leaves a = 0
 	ld bc, 5
 	jp FillMemory
 
