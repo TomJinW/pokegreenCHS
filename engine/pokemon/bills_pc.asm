@@ -475,6 +475,8 @@ RedrawMonListAndDepositWithdrawMenu:
 	ld [wListMenuID], a
 	ld a, [wChosenMenuItem] ; the list's scroll offset: the chosen mon - its row
 	ld b, a
+	ld a, [wCurPartySpecies] ; the chosen mon, which MoveMon stores
+	push af ; (PrintListMenuEntries loads every row's mon data)
 	ld a, [wWhichPokemon] ; (PrintListMenuEntries uses it)
 	push af
 	sub b
@@ -484,6 +486,8 @@ RedrawMonListAndDepositWithdrawMenu:
 	ld [wListScrollOffset], a
 	pop af
 	ld [wWhichPokemon], a
+	pop af
+	ld [wCurPartySpecies], a
 	ld a, [wChosenMenuItem] ; the list's cursor, which PrintListMenuEntries cleared
 	hlcoord 5, 4
 	ld bc, 2 * SCREEN_WIDTH
