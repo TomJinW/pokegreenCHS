@@ -223,6 +223,15 @@ LinkOverseas_ConvertReceivedParty::
 	inc de
 	dec c
 	jr nz, .otByte
+	push hl
+	push bc
+	ld h, d
+	ld l, e
+	ld bc, -(NAME_LENGTH - 1)
+	add hl, bc
+	call LinkOverseas_FixCutName
+	pop bc
+	pop hl
 	ld a, '@'
 	ld [de], a
 	inc de
@@ -287,6 +296,29 @@ LinkOverseas_ConvertReceivedParty::
 	jr z, .skip
 	dec c
 	jr nz, .skip
+	ret
+
+LinkOverseas_FixCutName:
+; CHS: hl = an OT name cut to NAME_LENGTH - 1 bytes. Read as our codes, a lead
+; byte left alone at the end (a two-byte code of the other game's Chinese
+; translation cut in two) would take the '@' after it as its second byte and
+; print on into the next name: it becomes '@'.
+	ld c, NAME_LENGTH - 1
+.loop
+	ld a, [hli]
+	call IsDFSLeadByte
+	jr nc, .next
+	dec c
+	jr z, .lone
+	inc hl ; its second byte
+.next
+	dec c
+	jr nz, .loop
+	ret
+
+.lone
+	dec hl
+	ld [hl], '@'
 	ret
 
 PrintOverseasLinkSignText::
