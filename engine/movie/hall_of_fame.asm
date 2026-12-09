@@ -164,6 +164,20 @@ HoFDisplayMonInfo:
 	hlcoord 1, 7
 	ld de, HoFMonInfoText
 	call PlaceString
+; CHS: print "属性2／" only for two types; printing hanzi takes frames, so
+; the text EraseType2Text erases would flash on screen
+	ld a, [wHoFMonSpecies]
+	ld [wCurSpecies], a
+	call GetMonHeader
+	ld a, [wMonHType1]
+	ld b, a
+	ld a, [wMonHType2]
+	cp b
+	jr z, .one_type
+	hlcoord 1, 11
+	ld de, HoFType2Text
+	call PlaceString
+.one_type
 	hlcoord 2, 5
 	ld de, wNameBuffer
 	call PlaceString
@@ -179,8 +193,10 @@ HoFDisplayMonInfo:
 
 HoFMonInfoText:
 	db   "　等级／"
-	next "属性1／"
-	next "属性2／@"
+	next "属性1／@"
+
+HoFType2Text:
+	db "属性2／@"
 
 HoFLoadPlayerPics:
 	ld de, RedPicFront
