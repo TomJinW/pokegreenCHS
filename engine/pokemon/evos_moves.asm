@@ -283,6 +283,7 @@ RenameEvolvedMon:
 	call GetMonNameForNickname ; CHS
 	ld hl, wNameBuffer
 	pop de
+	ld bc, NAME_LENGTH ; CHS: GetMonNameJP (Japanese names option) leaves bc = 0
 	jp CopyData
 
 CancelledEvolution:
