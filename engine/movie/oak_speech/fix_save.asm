@@ -13,6 +13,30 @@ DoFixSaveDialogue:
 	call LoadFontTilePatterns
 	call LoadTextBoxTilePatterns
 	ld hl, FixSaveConfirmText
+	call FixSave_NoYes
+	jp z, Init
+	call FixSave_Check
+	jr c, .result
+	and a
+	jr nz, .fix
+	ld hl, FixSaveNoHoFTeamText
+	call FixSave_NoYes
+	jp z, Init
+.fix
+	call FixSave
+	ld hl, FixSaveSuccessText
+.result
+	call PrintText
+.wait ; not a prompt: its arrow would cover the last hanzi of a full line
+	call DelayFrame
+	call JoypadLowSensitivity
+	ldh a, [hJoy5]
+	and PAD_A | PAD_B
+	jr z, .wait
+	jp Init
+
+FixSave_NoYes:
+; Print the text at hl and ask. Return z for No.
 	call PrintText
 	ld a, PAD_B
 	ld [wJoyIgnore], a
@@ -27,38 +51,51 @@ DoFixSaveDialogue:
 	ld [wJoyIgnore], a
 	ld a, [wCurrentMenuItem]
 	and a
-	jp z, Init
-	call FixSave
-	call PrintText
-.wait ; not a prompt: its arrow would cover the last hanzi of a full line
-	call DelayFrame
-	call JoypadLowSensitivity
-	ldh a, [hJoy5]
-	and PAD_A | PAD_B
-	jr z, .wait
-	jp Init
+	ret
 
-FixSave:
-; Fix the save if there is one and the player can be moved.
-; Return in hl the text that tells what happened.
+FixSave_OpenSave:
 	ld a, RAMG_SRAM_ENABLE
 	ld [rRAMG], a
 	ld a, BMODE_ADVANCED
 	ld [rBMODE], a
 	ld a, BANK("Save Data")
 	ld [rRAMB], a
+	ret
+
+FixSave_Check:
+; Return carry and the reason in hl if the save cannot be fixed,
+; else the number of Hall of Fame teams in a.
+	call FixSave_OpenSave
 	call FixSave_CalcCheckSum
 	ld hl, sMainDataCheckSum
 	cp [hl]
 	ld hl, FixSaveNoSaveText
-	jr nz, .done
+	jr nz, .no
 
 ; The Safari Zone steps would go on counting down after the warp.
 	ld a, [sFixSaveMain wEventFlags + EVENT_IN_SAFARI_ZONE / 8]
 	bit EVENT_IN_SAFARI_ZONE % 8, a
 	ld hl, FixSaveSafariZoneText
-	jr nz, .done
+	jr nz, .no
 
+	ld a, [sFixSaveMain wNumHoFTeams]
+	ld b, a
+	and a ; no carry
+	jr FixSave_CloseSave
+.no
+	scf
+	; fallthrough
+FixSave_CloseSave:
+; keeps the flags, b and hl; a = b
+	ld a, BMODE_SIMPLE
+	ld [rBMODE], a
+	ASSERT RAMG_SRAM_DISABLE == BMODE_SIMPLE
+	ld [rRAMG], a
+	ld a, b
+	ret
+
+FixSave:
+	call FixSave_OpenSave
 ; stop surfing or cycling, as HandleFlyWarpOrDungeonWarp
 	xor a
 	ld [sFixSaveMain wWalkBikeSurfState], a
@@ -78,13 +115,7 @@ FixSave:
 	ld [sFixSaveMain wCurMap], a
 	call FixSave_CalcCheckSum
 	ld [sMainDataCheckSum], a
-	ld hl, FixSaveSuccessText
-.done
-	xor a
-	ld [rBMODE], a
-	ASSERT RAMG_SRAM_DISABLE == 0
-	ld [rRAMG], a
-	ret
+	jr FixSave_CloseSave
 
 FixSave_CalcCheckSum:
 ; as CalcCheckSum on the game data
@@ -168,6 +199,15 @@ FixSave_RecordHoFTeam:
 FixSaveConfirmText:
 	text "要修复串档死机吗？这将会"
 	line "把主角传送到真新镇！"
+	done
+
+FixSaveNoHoFTeamText:
+	text "当前游戏还未通关，继续"
+	line "修复将会写入名人堂队伍。"
+
+	para "游戏不会被视作通关，"
+	line "但会提前出现名人堂菜单。"
+	cont "确定要修复吗？"
 	done
 
 FixSaveNoSaveText:
