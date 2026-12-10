@@ -36,11 +36,11 @@ _SilphCo9FRocket2BattleText::
 	done
 
 _SilphCo9FRocket2EndBattleText::
-	text "哥哥，"
-	line "我输了。"
+	text "呜！"
+	line "我输了，弟弟！"
 	prompt
 
 _SilphCo9FRocket2AfterBattleText::
 	text "算了。"
-	line "我会让哥哥会替我报仇的。"
+	line "弟弟会替我报仇的。"
 	done
