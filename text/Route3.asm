@@ -36,7 +36,7 @@ _Route3Youngster2EndBattleText::
 _Route3Youngster2AfterBattleText::
 	text "你在用电脑寄放#吗？"
 	line "一个盒子只能寄放"
-	cont "２０只#。"
+	cont "３０只#。"
 	done
 
 _Route3CooltrainerF1BattleText::
