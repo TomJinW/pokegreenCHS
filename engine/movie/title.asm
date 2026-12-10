@@ -194,6 +194,10 @@ ENDC
 	and PAD_UP | PAD_SELECT | PAD_B
 	cp PAD_UP | PAD_SELECT | PAD_B
 	jp z, .doClearSaveDialogue
+	ld a, b
+	and PAD_DOWN | PAD_SELECT | PAD_B
+	cp PAD_DOWN | PAD_SELECT | PAD_B
+	jr z, .doFixSaveDialogue ; CHS
 IF DEF(_DEBUG)
 	ld a, b
 	bit B_PAD_SELECT, a ; CHS: SELECT opens the debug menu (pokeredCHS)
@@ -203,6 +207,9 @@ ENDC
 
 .doClearSaveDialogue
 	farjp DoClearSaveDialogue
+
+.doFixSaveDialogue
+	farjp DoFixSaveDialogue
 
 TitleScreenPickNewMon:
 	ld a, HIGH(vBGMap0)
