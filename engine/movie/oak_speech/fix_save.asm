@@ -78,6 +78,12 @@ FixSave_Check:
 	ld hl, FixSaveSafariZoneText
 	jr nz, .no
 
+; The Hall of Fame team would be empty.
+	ld a, [sFixSaveParty wPartyCount]
+	and a
+	ld hl, FixSaveNoMonText
+	jr z, .no
+
 	ld a, [sFixSaveMain wNumHoFTeams]
 	ld b, a
 	and a ; no carry
@@ -218,6 +224,11 @@ FixSaveNoSaveText:
 FixSaveSafariZoneText:
 	text "无法修复，因为"
 	line "当前位于狩猎地带！"
+	done
+
+FixSaveNoMonText:
+	text "无法修复，因为"
+	line "当前没有宝可梦！"
 	done
 
 FixSaveSuccessText:
