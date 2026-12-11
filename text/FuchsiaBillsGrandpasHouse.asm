@@ -1,7 +1,7 @@
 _FuchsiaBillsGrandpasHouseMiddleAgedWomanText::
 	text "别看狩猎地带的园长"
 	line "一把年纪了，"
-	cont "他呀可是精神的很了！"
+	cont "他呀可是精神得很呢！"
 	para "只不过……"
 	line "他的牙好像都是假牙来着。"
 	done

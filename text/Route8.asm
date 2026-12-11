@@ -104,7 +104,7 @@ _Route8CooltrainerF3EndBattleText::
 
 _Route8CooltrainerF3AfterBattleText::
 	text "金黄市的门卫不让我过去。"
-	line "虽然他很克忠职守……"
+	line "虽然他很尽忠职守……"
 	cont "但心眼却很坏！"
 	done
 

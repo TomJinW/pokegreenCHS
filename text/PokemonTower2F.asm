@@ -29,7 +29,7 @@ _PokemonTower2FRivalHowsYourDexText::
 	line "你的#图鉴怎样了？"
 	para "我的话，"
 	line "找到卡拉卡拉了呢！"
-	para "但是长大后的嘎啦嘎拉"
+	para "但是长大后的嘎啦嘎啦"
 	line "我找不到啊！"
 	cont "到底在哪呢——？"
 	para "啊啊——"

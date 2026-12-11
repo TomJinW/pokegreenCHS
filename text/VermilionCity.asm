@@ -86,7 +86,7 @@ _VermilionCityNoticeSignText::
 	line "瞌睡#"
 	cont "可能会导致行人无法通行！"
 	para "如遇此事，"
-	line "请要前往紫苑市的行人"
+	line "请要前往紫苑镇的行人"
 	cont "从岩山隧道绕行！"
 	para "……枯叶市警署留"
 	done

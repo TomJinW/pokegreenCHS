@@ -350,7 +350,7 @@ CinnabarGymSuperNerd3:
 
 .BattleText:
 	text "你赢不了对#"
-	line "彻底研究过的我的！"
+	line "彻底研究过的我！"
 	done
 
 .EndBattleText:

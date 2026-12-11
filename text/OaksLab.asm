@@ -70,7 +70,7 @@ _OaksLabOak1ComeSeeMeSometimesText::
 	done
 
 _OaksLabOak1HowIsYourPokedexComingText::
-	text "你来的正好！"
+	text "你来得正好！"
 	line "#图鉴收集得如何了？"
 	cont "来来来……"
 	cont "让我帮你瞅瞅！"

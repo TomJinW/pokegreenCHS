@@ -8,5 +8,5 @@ _LavenderPokecenterLittleGirlText::
 	text "我也看到卡拉卡拉的妈妈"
 	line "从火箭队那里逃跑……"
 	cont "它在逃跑的途中，"
-	cont "被残忍的杀害了。"
+	cont "被残忍地杀害了。"
 	done

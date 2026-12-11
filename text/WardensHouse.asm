@@ -30,7 +30,7 @@ _WardensHouseWardenHM04ExplanationText::
 	text "园长：秘传学习器０４"
 	line "里面包含的是“怪力”！"
 	para "#会"
-	line "会变得十分大力，"
+	line "变得十分大力，"
 	cont "在战斗以外的时候"
 	cont "变得能够推动岩石！"
 	para "另外……对了！"

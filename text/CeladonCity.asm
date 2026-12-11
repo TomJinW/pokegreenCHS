@@ -8,7 +8,7 @@ _CeladonCityLittleGirlText::
 
 _CeladonCityGramps1Text::
 	text "嘿嘿嘿！"
-	line "这个道馆好的很哇！"
+	line "这个道馆好得很哇！"
 	cont "道馆里头美女多哇！"
 	done
 

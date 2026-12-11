@@ -24,7 +24,7 @@ _PokemonMansion3FScientistEndBattleText::
 _PokemonMansion3FScientistAfterBattleText::
 	text "无法去自己想去的地方，"
 	line "是不是令你很困扰呢……"
-	cont "从那边大胆的跳下去吧！"
+	cont "从那边大胆地跳下去吧！"
 	done
 
 _PokemonMansion3FDiaryText::

@@ -1,6 +1,6 @@
 _SaffronMartSuperNerdText::
 	text "如果你用了黄金喷雾，"
-	line "弱小的的#"
+	line "弱小的#"
 	cont "就不会接近你了。"
 	cont "据说效果比白银喷雾要好。"
 	done

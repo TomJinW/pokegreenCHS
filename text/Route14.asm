@@ -52,7 +52,7 @@ _Route14CooltrainerM3AfterBattleText::
 
 _Route14CooltrainerM4BattleText::
 	text "你的鸟#"
-	line "学会能让你乘着在天空"
+	line "学会能让你乘着它在天空"
 	cont "飞翔的招式了吗？"
 	done
 

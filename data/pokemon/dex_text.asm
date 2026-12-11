@@ -22,7 +22,7 @@ _ClefairyDexEntry::
 	next "不过并不容易找到就是了。@"
 
 _SpearowDexEntry::
-	db   "总显的很忙碌的样子，来回"
+	db   "总显得很忙碌的样子，来回"
 	next "飞来飞去，体力虽然很弱，"
 	next "但若反击时会非常可怕。@"
 
@@ -89,7 +89,7 @@ _CuboneDexEntry::
 _RhyhornDexEntry::
 	db   "虽然头脑很差但力气很大，"
 	next "可以用撞击把高楼大厦"
-	next "撞得粉粹。@"
+	next "撞得粉碎。@"
 
 _LaprasDexEntry::
 	db   "有着可以理解"
@@ -169,7 +169,7 @@ _FearowDexEntry::
 _PidgeyDexEntry::
 	db   "不喜欢战斗，"
 	next "经常藏身在草丛中，"
-	next "抓取小虫做为食物。@"
+	next "抓取小虫作为食物。@"
 
 _SlowpokeDexEntry::
 	db   "总是在发呆，"
