@@ -170,6 +170,7 @@ ROMX $2F
 	"Pokedex Text"
 ROMX $30
 	"Link Overseas"
+	"Japanese Save"
 	"Chinese Fonts 5" ; CHS: lead byte $1F, added after the other fonts' banks were full
 ; CHS: the far texts (text.asm), one bank each as in pokered
 ROMX $24

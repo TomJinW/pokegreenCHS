@@ -160,7 +160,7 @@ CopyVideoDataDouble::
 	jr .loop
 
 CheckForUserInterruption::
-; Return carry if Up+Select+B, Down+Select+B, Start or A are pressed in c frames.
+; Return carry if Up+Select+B, Start or A are pressed in c frames.
 ; Used only in the intro and title screen.
 	call DelayFrame
 
@@ -171,8 +171,8 @@ CheckForUserInterruption::
 	ldh a, [hJoyHeld]
 	cp PAD_UP + PAD_SELECT + PAD_B
 	jr z, .input
-	cp PAD_DOWN + PAD_SELECT + PAD_B ; CHS: DoFixSaveDialogue
-	jr z, .input
+;	cp PAD_DOWN + PAD_SELECT + PAD_B ; CHS: DoFixSaveDialogue (off, see title.asm)
+;	jr z, .input
 
 	ldh a, [hJoy5]
 IF DEF(_DEBUG)

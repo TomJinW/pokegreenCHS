@@ -35,6 +35,10 @@ SECTION "Link Overseas", ROMX
 
 INCLUDE "engine/link/link_overseas.asm"
 
+SECTION "Japanese Save", ROMX
+
+INCLUDE "engine/menus/japanese_save.asm"
+
 
 ; The last byte of bank $3F: the ROM is 1 MB (64 banks).
 SECTION "ROM Size", ROMX[$7FFF], BANK[$3F]

@@ -212,6 +212,7 @@ SaveMainData:
 	ld de, sMainData
 	ld bc, wMainDataEnd - wMainDataStart
 	call CopyData
+	farcall WriteJapaneseMapPointers ; CHS
 	ld hl, wSpriteDataStart
 	ld de, sSpriteData
 	ld bc, wSpriteDataEnd - wSpriteDataStart

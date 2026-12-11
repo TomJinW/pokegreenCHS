@@ -131,6 +131,7 @@ SECTION "Clear Save", ROMX
 
 INCLUDE "engine/movie/oak_speech/clear_save.asm"
 INCLUDE "engine/movie/oak_speech/fix_save.asm"
+INCLUDE "engine/menus/refresh_saved_map.asm"
 INCLUDE "engine/events/elevator.asm"
 
 
