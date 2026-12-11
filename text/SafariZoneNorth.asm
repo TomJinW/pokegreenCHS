@@ -9,7 +9,7 @@ _SafariZoneNorthTrainerTips1Text::
 	done
 
 _SafariZoneNorthSignText::
-	text "区域２"
+	text "这里是第２区"
 	done
 
 _SafariZoneNorthTrainerTips2Text::
