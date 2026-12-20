@@ -15,18 +15,18 @@ HiddenItemCoords:
 	hidden_item ROUTE_10,                       9,  17
 	hidden_item ROUTE_10,                      16,  53
 	hidden_item ROCKET_HIDEOUT_B1F,            21,  15
-	hidden_item ROCKET_HIDEOUT_B3F,            22,  23
+	hidden_item ROCKET_HIDEOUT_B3F,            27,  17 ; CHS: was 22, 23
 	hidden_item ROCKET_HIDEOUT_B4F,            25,   1
 	hidden_item POKEMON_TOWER_5F,               4,  12
 	hidden_item ROUTE_13,                       1,  14
-	hidden_item ROUTE_13,                      48,   8
+	hidden_item ROUTE_13,                      16,  13 ; CHS: was 48, 8
 	hidden_item SAFARI_ZONE_GATE,              10,   1 ; inaccessible
 	hidden_item SAFARI_ZONE_WEST,               6,   5
 	hidden_item SILPH_CO_5F,                   11,   3
 	hidden_item SILPH_CO_9F,                    2,  15
-	hidden_item COPYCATS_HOUSE_2F,              0,   1
-	hidden_item CERULEAN_CAVE_1F,              15,  11
-	hidden_item CERULEAN_CAVE_B1F,             29,  22
+	hidden_item COPYCATS_HOUSE_2F,              0,   6 ; CHS: was 0, 1 (Blue moves the item to 1, 1)
+	hidden_item CERULEAN_CAVE_1F,              14,  11 ; CHS: was 15, 11
+	hidden_item CERULEAN_CAVE_B1F,             27,   3 ; CHS: was 29, 22
 	hidden_item POWER_PLANT,                   17,  16
 	hidden_item POWER_PLANT,                   12,   1
 	hidden_item SEAFOAM_ISLANDS_B2F,           15,  15
@@ -58,5 +58,7 @@ HiddenItemCoords:
 	hidden_item VERMILION_CITY,                14,  11
 	hidden_item CERULEAN_CITY,                 15,   8
 	hidden_item ROUTE_4,                       40,   3
+	; CHS: Blue puts this one after Route 13's; here it goes last, so the flags above stay those of the Japanese saves
+	hidden_item POKEMON_MANSION_B1F,            1,   9
 	assert_max_table_length MAX_HIDDEN_ITEMS
 	db -1 ; end
