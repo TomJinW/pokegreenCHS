@@ -247,14 +247,15 @@ Route23YouDontHaveTheBadgeYetText:
 	jp TextScriptEnd
 
 Route23OhThatIsTheBadgeText:
-	text "前方只有携带@"
-	text_ram wBattleMenuCurrentPP
-	text "的人"
-	line "才能通行！"
+	text "前方只有携带"
+	line "@"
+	text_ram wNameBuffer
+	text "徽章的人"
+	cont "才能通行！"
 	para "那那……！"
 	line "那是@"
-	text_ram wBattleMenuCurrentPP
-	text "没错！@"
+	text_ram wNameBuffer
+	text "徽章没错！@"
 	sound_get_item_1
 	text_start
 	para "我明白了……"
