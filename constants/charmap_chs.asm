@@ -2703,5 +2703,6 @@
 	charmap "佐", $1f, $6b
 	charmap "栃", $1f, $6c
 	charmap "潟", $1f, $6d
+	charmap "墩", $1f, $6e
 
 	charmap "<WSP>", $21, $44 ; the full-width space as a 12x12 character

@@ -38,6 +38,23 @@
 	; the Shuckle from Cianwood (engine/events/shuckle.asm)
 	jp_name_token "ネッシー", "尼斯"
 	jp_name_token "マニア", "狂热迷"
+	; the NPC trades of Gold, Silver and Crystal (data/events/npc_trades.asm):
+	; nicknames, then original trainers (キヨミ is above)
+	jp_name_token "きんにく", "筋肉"
+	jp_name_token "ブルブル", "晃晃"
+	jp_name_token "ビリー", "哔哩"
+	jp_name_token "プッチー", "翼仔"
+	jp_name_token "ドンドコ", "咚哆子"
+	jp_name_token "カケアシ", "驱足"
+	jp_name_token "ドリス", "嘟利丝"
+	jp_name_token "ポール", "佩罗"
+	jp_name_token "てつまる", "铁墩"
+	jp_name_token "ナオキ", "直树"
+	jp_name_token "コンタ", "昆太"
+	jp_name_token "ゲン", "源"
+	jp_name_token "ミサコ", "美佐子"
+	jp_name_token "デンジ", "电磁"
+	jp_name_token "モリオ", "森尾"
 	; trainer classes longer than the 10-byte class name buffer (data/trainers/class_names.asm)
 	jp_name_token "ポケトレ", "宝可梦训练家"
 	jp_name_token "ジプシー", "流浪杂耍艺人"
