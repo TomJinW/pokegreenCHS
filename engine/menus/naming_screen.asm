@@ -565,12 +565,14 @@ PrintNamingText:
 	pop af
 	ld [wNamedObjectIndex], a
 	call GetMonName
-	hlcoord 4, 1
+	call IncreaseDFSStack ; CHS: one DFS string, so that 的 joins the name's last hanzi: the prompt
+	hlcoord 4, 1          ; stays in the 12 columns of DFSStaticizeNamingPrompt with five hanzi
 	call PlaceString
 	ld h, b ; CHS: 的 right after the name (was の one tile after it)
 	ld l, c
 	ld de, .NoText
 	call PlaceString
+	call DecreaseDFSStack
 	hlcoord 4, 3
 	ld de, NicknameTextString
 	jr .placeString
