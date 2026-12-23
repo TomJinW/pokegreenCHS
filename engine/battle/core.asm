@@ -2853,7 +2853,7 @@ MoveDisabledText:
 
 WhichTechniqueString:
 	db   "要模仿"
-	next "哪个招式？@"
+	next "哪个招式@" ; CHS: no "？": with the longest names the DFS cache is full
 
 SelectMenuItem_CursorUp:
 	ld a, [wCurrentMenuItem]
