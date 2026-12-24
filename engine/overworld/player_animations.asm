@@ -449,7 +449,16 @@ FishingAnim:
 	call PrintText
 	ld hl, wMovementFlags
 	res BIT_LEDGE_OR_FISHING, [hl]
-	call LoadPlayerSpriteGraphics
+; CHS: what LoadPlayerSpriteGraphics did here, without its copies. On foot
+; (wWalkBikeSurfState is 0: RodResponse) it loaded RedSprite, whose standing
+; frames FishingAnim loaded at its start, and whose walking frames go in tiles
+; $80-$8b: DFS cache tiles, with glyphs of the text still shown.
+; CloseTextDisplay, or the map reload after the battle, loads them.
+	ldh a, [hTileAnimations]
+	and a
+	jr nz, .keep_state_copy
+	ld [wWalkBikeSurfStateCopy], a ; LoadPlayerSpriteGraphics.startWalking
+.keep_state_copy
 ; CHS: no LoadFontTilePatterns (pokeredCHS): it would put kana over the DFS
 ; tiles of the text still shown, through the battle transition after a bite.
 ; The battle (SlidePlayerAndEnemySilhouettesOnScreen) and the next text
