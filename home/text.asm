@@ -115,7 +115,18 @@ PlaceNextChar::
 .KanaCharacter
 ; CHS: two-byte Chinese characters (and the 8x8 font's codes)
 	call IsDFSLeadByte
-	jr c, .RegularKana
+	jr nc, .not_lead
+; CHS: a lead byte with the string's "@" right after it (a name from another
+; game, cut or damaged) ends the string, in place of taking the "@" as its
+; second byte and printing on
+	inc de
+	ld a, [de]
+	cp '@'
+	jp z, PlaceNextChar
+	dec de
+	ld a, [de]
+	jr .RegularKana
+.not_lead
 	cp FIRST_REGULAR_TEXT_CHAR
 	jr nc, .RegularKana
 ; dakuten or handakuten
