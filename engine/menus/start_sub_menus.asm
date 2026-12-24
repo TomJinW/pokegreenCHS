@@ -494,7 +494,7 @@ INCLUDE "data/items/use_overworld.asm"
 
 StartMenu_TrainerInfo::
 	call GBPalWhiteOut
-	call ClearScreen
+	call DFSClearCacheAndScreen ; CHS (was ClearScreen)
 	call UpdateSprites
 	ldh a, [hTileAnimations]
 	push af

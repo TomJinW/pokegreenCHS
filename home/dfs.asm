@@ -134,6 +134,17 @@ DFSPlaceDiacritic::
 ; (the rest goes in the space left after the "Home" section)
 SECTION "DFS Home 2", ROM0
 
+DFSClearCacheAndScreen::
+; CHS: the trainer card starts from an empty cache (as pokeredCHS's
+; DrawTrainerInfo): its badge numbers go in tiles $e8-$ef, and $e8-$eb are
+; the last two cache entries, which the card's text took when earlier screens
+; (e.g. the bag) had left the entries before them in use. A home routine in
+; place of the caller's ClearScreen, as that bank has no room for a farcall.
+	ld b, BANK(dfsClearCache)
+	ld hl, dfsClearCache
+	call Bankswitch
+	jp ClearScreen
+
 DFSResetKanaCache::
 ; The Japanese font was just loaded over the DFS tiles: the cache holds kana again.
 	ld b, BANK(DFSSetKanaCache)
