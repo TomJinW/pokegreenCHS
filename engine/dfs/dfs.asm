@@ -628,6 +628,12 @@ ENDM
 IsDFS12x12AtHL::
 ; Return carry if [hl] starts a 12x12 character: a lead byte, but lead $21 only
 ; with a second byte below $80 (from $80 it is the 8x8 font). hl is preserved.
+; A lead byte right before the "@" does not count: it ends the string (PlaceNextChar).
+	inc hl
+	ld a, [hl]
+	dec hl
+	cp '@'
+	ret z
 	ld a, [hl]
 	cp DFS_FONT8_LEAD
 	jp nz, IsDFSLeadByte
