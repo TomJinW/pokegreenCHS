@@ -4,9 +4,9 @@ AskName:
 	push hl
 	ld a, [wIsInBattle]
 	dec a
-	hlcoord 1, 0
+	hlcoord 0, 0 ; CHS: column 0 too, where a 5-hanzi enemy name starts (was 1, 0)
 	ld b, 4
-	ld c, 10
+	ld c, 11 ; CHS (was 10)
 	call z, ClearScreenArea ; only if in wild battle
 	ld a, [wCurPartySpecies]
 	ld [wNamedObjectIndex], a

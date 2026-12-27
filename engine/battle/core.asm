@@ -2268,7 +2268,7 @@ DisplayBattleMenu::
 .safariLeftColumn
 	ldcoord_a 12, 14
 	ldcoord_a 12, 16
-	hlcoord 10, 14
+	hlcoord 8, 14 ; CHS: right after 狩猎球× (was 10, 14)
 	ld de, wNumSafariBalls
 	lb bc, 1, 2
 	call PrintNumber
@@ -2301,7 +2301,7 @@ DisplayBattleMenu::
 .safariRightColumn
 	ldcoord_a 1, 14 ; clear upper cursor position in left column
 	ldcoord_a 1, 16 ; clear lower cursor position in left column
-	hlcoord 10, 14
+	hlcoord 8, 14 ; CHS: right after 狩猎球× (was 10, 14)
 	ld de, wNumSafariBalls
 	lb bc, 1, 2
 	call PrintNumber
