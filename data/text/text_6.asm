@@ -63,8 +63,8 @@ _ItemfinderFoundNothingText::
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "增加哪个"
-	line "招式的点数？"
+	text "增加哪个招"
+	line "式的点数？"
 	done
 
 _RestorePPWhichTechniqueText::
