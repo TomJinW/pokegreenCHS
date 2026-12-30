@@ -1,15 +1,17 @@
 ReadJoypad::
-; CHS: the joypad as VBlank read it (SampleJoypadVBlank), not the hardware.
-; Commented out: adding the presses VBlank kept since the last call (the two
-; bytes were taken with interrupts off).
-; 	di
-; 	ldh a, [hJoyVBlankPressed]
-; 	ld c, a
-; 	xor a
-; 	ldh [hJoyVBlankPressed], a
+; CHS: the joypad as VBlank read it (SampleJoypadVBlank), not the hardware:
+; with one reader, the buttons pressed since the last call can be added to
+; hJoyPressed. A screen that takes frames to draw (the DFS) would otherwise
+; miss a tap, or take a release and press again for a held button and repeat
+; it (JoypadLowSensitivity). The two bytes are taken with interrupts off.
+	di
+	ldh a, [hJoyVBlankPressed]
+	ld c, a
+	xor a
+	ldh [hJoyVBlankPressed], a
 	ldh a, [hJoyVBlankLast]
 	ld b, a
-; 	ei
+	ei
 
 	and %1111
 	cp PAD_BUTTONS ; soft reset
@@ -24,7 +26,7 @@ ReadJoypad::
 	ldh [hJoyReleased], a
 	ld a, d
 	and b
-; 	or c ; CHS: and the presses VBlank saw since the last call
+	or c ; CHS: and the presses VBlank saw since the last call
 	ldh [hJoyPressed], a
 	ld a, b
 	ldh [hJoyLast], a
