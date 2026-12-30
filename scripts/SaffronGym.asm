@@ -2,7 +2,7 @@ SaffronGym_Script:
 	ld hl, wCurrentMapScriptFlags
 	bit BIT_CUR_MAP_LOADED_2, [hl]
 	res BIT_CUR_MAP_LOADED_2, [hl]
-	jr nz, .LoadNames
+	call nz, .LoadNames ; CHS: was jr, which skipped the script for a frame: A then talked to Sabrina again, before her post-battle script
 	call EnableAutoTextBoxDrawing
 	ld hl, SaffronGym_TrainerHeaders
 	ld de, SaffronGym_ScriptPointers
