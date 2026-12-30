@@ -19,12 +19,12 @@ JoypadLowSensitivity::
 	and a ; get all currently pressed buttons or only newly pressed buttons?
 	ldh a, [hJoyPressed] ; newly pressed buttons
 	jr z, .storeButtonState
-	push bc
-	ldh a, [hJoyPressed] ; CHS: with a tap that ended between two calls
-	ld b, a
+; 	push bc
+; 	ldh a, [hJoyPressed] ; CHS: with a tap that ended between two calls (off, see SampleJoypadVBlank)
+; 	ld b, a
 	ldh a, [hJoyHeld] ; all currently pressed buttons
-	or b
-	pop bc
+; 	or b
+; 	pop bc
 .storeButtonState
 	ldh [hJoy5], a
 	ldh a, [hJoyPressed] ; newly pressed buttons
