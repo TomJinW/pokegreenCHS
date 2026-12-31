@@ -654,7 +654,7 @@ PlaceMonNamesOptionText:
 ChsVersionText:
 ; CHS: CHS8's v (two bytes): the font's bold Ｖ ($69) is among the text box
 ; tiles that the save prompt takes and does not restore
-	db "v010@"
+	db "v090@"
 
 ; $21, $eb: CHS8's ◀ (charmap CHS8 would also make the hanzi 8x8)
 MonNamesChineseText:
